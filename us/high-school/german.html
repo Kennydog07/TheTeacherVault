@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>German Vocabulary &amp; Grammar Practice | The Teacher Vault USA</title>
+<meta name="description" content="Free high school German practice: vocabulary, grammar, reading and translation across five everyday themes, for German 1 to German 3 and test review.">
+<link rel="canonical" href="https://theteachervault.com/us/high-school/german">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/high-school/german">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/revision-apps/gcse-german">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/us/high-school/german">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/high-school/german">
+<meta property="og:type" content="website">
+<meta property="og:title" content="German Vocabulary &amp; Grammar Practice | The Teacher Vault USA">
+<meta property="og:description" content="Free high school German practice: vocabulary, grammar, reading and translation across five everyday themes, for German 1 to German 3 and test review.">
+<meta property="og:url" content="https://theteachervault.com/us/high-school/german">
+<meta property="og:image" content="https://theteachervault.com/images/gcse-german.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="German Vocabulary &amp; Grammar Practice | The Teacher Vault USA">
+<meta name="twitter:description" content="Free high school German practice: vocabulary, grammar, reading and translation across five everyday themes, for German 1 to German 3 and test review.">
+<meta name="twitter:image" content="https://theteachervault.com/images/gcse-german.jpg">
+<style>
+  :root{
+    --bg:#0b1220; --surface: rgba(255,255,255,.06); --surface2: rgba(255,255,255,.10);
+    --card: rgba(255,255,255,.08); --border: rgba(255,255,255,.14);
+    --text:#eaf0ff; --muted: rgba(234,240,255,.70);
+    --primary:#7c3aed; --good:#22c55e; --danger:#ef4444;
+    --shadow: 0 14px 40px rgba(0,0,0,.35); --radius: 18px;
+  }
+  [data-theme="light"]{
+    --bg:#f5f7fb; --surface:#ffffff; --surface2:#f0f3f9; --card:#ffffff; --border:#e6e9ef;
+    --text:#0f172a; --muted:#64748b; --primary:#4f46e5; --good:#16a34a; --danger:#dc2626;
+    --shadow: 0 14px 40px rgba(15,23,42,.10);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(1200px 800px at 10% 0%, rgba(124,58,237,.35), transparent 60%),
+      radial-gradient(900px 700px at 90% 10%, rgba(34,197,94,.25), transparent 55%),
+      radial-gradient(800px 600px at 50% 100%, rgba(59,130,246,.20), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    padding: 28px 16px 60px;
+  }
+  .wrap{ max-width: 1100px; margin: 0 auto; }
+  .topbar{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom: 18px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .logo{ width:58px; height:58px; border-radius:12px; object-fit:cover; display:block; box-shadow:var(--shadow); }
+  h1{ margin:0; font-size: 22px; letter-spacing: .2px; }
+  .subtitle{ margin:2px 0 0; color:var(--muted); font-size: 13px; }
+  .toggle{ display:flex; align-items:center; gap:10px; background: var(--card); border: 1px solid var(--border);
+           padding: 10px 12px; border-radius: 999px; cursor:pointer; user-select:none; }
+  .toggle span{ font-size: 13px; color: var(--muted); }
+
+  .container{ background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+              box-shadow: var(--shadow); overflow:hidden; }
+  .header{ padding: 18px 18px 12px; border-bottom: 1px solid var(--border);
+           background: linear-gradient(180deg, var(--surface2), transparent); }
+  .headerTitle{ font-size: 16px; margin:0; }
+  .headerMeta{ margin:6px 0 0; color:var(--muted); font-size: 13px; line-height:1.4; }
+
+  .content{ padding: 16px 18px 18px; }
+  .grid{ display:grid; grid-template-columns: 1.25fr .75fr; gap: 14px; }
+  @media (max-width: 960px){ .grid{ grid-template-columns: 1fr; } }
+
+  .card{ background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px; }
+  .card h3{ margin: 0 0 10px; font-size: 15px; }
+  .small{ color:var(--muted); font-size: 12px; margin: 0; line-height:1.35; }
+
+  .row{ display:flex; gap: 10px; flex-wrap:wrap; align-items:flex-end; }
+  .field{ min-width: 200px; flex:1; }
+  label{ font-size: 12px; color: var(--muted); display:block; margin-bottom: 6px; }
+  select{
+    width:100%; background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 12px; font-size: 14px; outline:none;
+  }
+  option{ color: #111827; }
+
+  button{ border: 0; border-radius: 14px; padding: 12px 14px; font-size: 14px; cursor:pointer;
+          transition: transform .05s ease, opacity .15s ease; }
+  button:active{ transform: translateY(1px); }
+  .btnPrimary{ background: linear-gradient(135deg, var(--primary), #60a5fa); color:white; }
+  .btnSecondary{ background: transparent; border: 1px solid var(--border); color: var(--text); }
+
+  .pills{ display:flex; gap: 10px; flex-wrap:wrap; margin-bottom: 12px; }
+  .pill{ padding: 8px 10px; border-radius: 999px; font-size: 12px; color: var(--muted);
+         background: rgba(255,255,255,.06); border: 1px solid var(--border); }
+
+  .questionCard{ background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px; }
+  .qText{ font-size: 18px; margin: 2px 0 10px; line-height:1.4; }
+  .qMeta{ color: var(--muted); font-size: 13px; margin: 0 0 6px; }
+
+  .opt{ display:flex; gap: 12px; align-items:flex-start; padding: 12px; border-radius: 14px; border: 1px solid var(--border);
+        background: rgba(255,255,255,.04); margin: 10px 0; cursor:pointer; }
+  .opt:hover{ background: rgba(255,255,255,.06); }
+  .opt.correctOpt{ border-color: rgba(34,197,94,.6); }
+  .opt.wrongOpt{ border-color: rgba(239,68,68,.6); }
+  .opt input{ margin-top: 4px; transform: scale(1.1); }
+
+  .feedback{ margin-top: 12px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); background: rgba(255,255,255,.05); }
+  .feedback.good{ border-color: rgba(34,197,94,.55); }
+  .feedback.bad{ border-color: rgba(239,68,68,.55); }
+
+  .footerRow{ display:flex; justify-content:space-between; align-items:center; gap: 12px; flex-wrap:wrap; margin-top: 14px; }
+
+  .kpiBox{ display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 10px; }
+  .kpi{ background: rgba(255,255,255,.05); border: 1px solid var(--border); border-radius: 16px; padding: 12px; }
+  .kpi .value{ font-size: 22px; font-weight: 700; margin:0; }
+  .kpi .label{ color: var(--muted); font-size: 12px; margin:4px 0 0; }
+
+  .muted{ color: var(--muted); }
+  .hidden{ display:none; }
+
+  .domainRow{ display:flex; justify-content:space-between; align-items:center; gap:10px; margin: 8px 0; font-size: 13px; }
+  .bar{ flex:1; height:10px; border-radius:999px; background: rgba(255,255,255,.12); overflow:hidden; border:1px solid var(--border); }
+  .bar > div{ height:100%; background: var(--primary); }
+
+  @media print {
+    .topbar, #home { display: none !important; }
+    button:not(.chalk-print-button) { display: none !important; }
+    .container { background: #fff !important; border-color: #ddd !important; box-shadow: none !important; }
+    .container, .container * { color: #000 !important; }
+    .card { background: #fff !important; border-color: #ddd !important; }
+  }
+</style>
+<style>/* chalk-print-button-standalone-css: self-contained styles for pages that don't load the sitewide styles.css */
+.chalk-print-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 12px 22px; border: none; border-radius: 10px; cursor: pointer;
+  font-family: 'Permanent Marker', cursive, sans-serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  color: #f5f2e8;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 35%),
+    linear-gradient(180deg, #726755 0%, #726755 22%, #5f564a 26%, #4a4238 60%, #332d26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.12) inset, 0 -3px 6px rgba(0,0,0,0.35) inset,
+    0 6px 0 #332d26, 0 10px 16px rgba(0,0,0,0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+.chalk-print-button::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: 4px; height: 6px; border-radius: 999px;
+  background: rgba(245,242,232,0.28); filter: blur(1px); pointer-events: none;
+}
+.chalk-print-button__icon { font-size: 1.1em; line-height: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+.chalk-print-button__label { font-weight: 400; text-transform: uppercase; }
+.chalk-print-button:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 1px 0 rgba(255,255,255,0.14) inset, 0 -3px 6px rgba(0,0,0,0.35) inset, 0 8px 0 #332d26, 0 14px 20px rgba(0,0,0,0.5); }
+.chalk-print-button:active { transform: translateY(3px) rotate(0deg); box-shadow: 0 1px 0 rgba(255,255,255,0.1) inset, 0 -2px 4px rgba(0,0,0,0.35) inset, 0 2px 0 #332d26, 0 3px 6px rgba(0,0,0,0.4); }
+.chalk-print-button:focus-visible { outline: 3px solid #e2c680; outline-offset: 3px; }
+.chalk-print-button--wide { padding-left: 30px; padding-right: 30px; }
+@media (prefers-reduced-motion: reduce) { .chalk-print-button { transition: none; } .chalk-print-button:hover, .chalk-print-button:active { transform: none; } }
+@media print { .chalk-print-button { display: none !important; } }
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<nav class="us-bar" aria-label="The Teacher Vault USA" style="position:relative;z-index:60;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(16px,3vw);background:#40111d;color:#f5f2e8;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><a href="/us/" style="color:#f5f2e8;text-decoration:none;">The Teacher Vault <span style="color:#e2c680;">USA</span></a><span aria-hidden="true" style="opacity:.5;">/</span><a href="/us/high-school/" style="color:#e2c680;">High School</a><a href="/revision-apps/gcse-german" data-tv-region="uk" style="margin-left:auto;color:#f5f2e8;opacity:.85;">Switch to UK</a></nav>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">
+      <img class="logo" alt="The Teacher Vault" src="/images/logo.png">
+      <div>
+        <h1>German Vocabulary &amp; Grammar Practice</h1>
+        <p class="subtitle">Vocabulary, grammar and translation practice across five everyday themes</p>
+      </div>
+    </div>
+    <div class="toggle" id="themeToggle" onclick="toggleTheme()">
+      <span id="themeLabel">Dark</span>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <p class="headerTitle" style="font-weight:700;">Practice German</p>
+      <p class="headerMeta">Choose a theme and a skill focus, then start a session. The app tracks your weakest theme so you know what to practice next. Nothing here leaves your browser.</p>
+      <button type="button" class="chalk-print-button" data-print-btn aria-label="Print this resource" style="margin-top:12px;">
+        <span class="chalk-print-button__icon" aria-hidden="true">🖨️</span>
+        <span class="chalk-print-button__label">Print</span>
+      </button>
+    </div>
+
+    <div class="content">
+
+      <!-- HOME -->
+      <div id="home">
+        <div class="grid">
+          <div class="card">
+            <h3>Start a session</h3>
+            <div class="row">
+              <div class="field">
+                <label>Theme</label>
+                <select id="themeSelect"></select>
+              </div>
+              <div class="field">
+                <label>Skill focus</label>
+                <select id="skillSelect"></select>
+              </div>
+            </div>
+            <div class="row" style="margin-top:10px;">
+              <div class="field">
+                <label>Difficulty</label>
+                <select id="diffSelect">
+                  <option value="mixed">Mixed</option>
+                  <option value="Easy">Easy</option>
+                  <option value="Medium">Medium</option>
+                  <option value="Hard">Hard</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Questions</label>
+                <select id="countSelect">
+                  <option value="10">10</option>
+                  <option value="20">20</option>
+                  <option value="30">30</option>
+                </select>
+              </div>
+            </div>
+            <div class="footerRow">
+              <button class="btnPrimary" onclick="startQuiz()">Start session</button>
+              <button class="btnSecondary" onclick="resetProgress()">Reset progress</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Your progress</h3>
+            <div class="kpiBox">
+              <div class="kpi"><p class="value" id="kpiSessions">0</p><p class="label">Sessions completed</p></div>
+              <div class="kpi"><p class="value" id="kpiAccuracy">0%</p><p class="label">Average accuracy</p></div>
+            </div>
+            <p class="small" style="margin-bottom:6px;"><strong>Progress by theme</strong> (lowest first)</p>
+            <div id="themeProgress"><p class="small">No progress yet — complete a session to see your weakest themes.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUIZ -->
+      <div id="quiz" class="hidden">
+        <div class="pills">
+          <div class="pill" id="pillProgress">Question 1 of 10</div>
+          <div class="pill" id="pillScore">Score: 0</div>
+          <div class="pill" id="pillTheme">Theme</div>
+        </div>
+
+        <div class="questionCard">
+          <div class="qMeta" id="qMeta"></div>
+          <div class="qText" id="qText"></div>
+          <div id="optionsArea"></div>
+          <div id="feedbackArea" class="feedback hidden"></div>
+          <div class="footerRow">
+            <button class="btnSecondary" onclick="goHome()">Quit</button>
+            <div class="row" style="min-width:0;">
+              <button id="submitBtn" class="btnPrimary" onclick="submitAnswer()">Submit</button>
+              <button id="nextBtn" class="btnPrimary hidden" onclick="nextQuestion()">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div id="result" class="hidden">
+        <div class="card">
+          <h3>Session complete</h3>
+          <p id="finalScore" style="font-size:18px;margin:6px 0 12px;"></p>
+          <p class="small" style="margin-bottom:6px;"><strong>This session by theme</strong></p>
+          <div id="sessionThemeBreakdown"></div>
+          <div class="footerRow">
+            <button class="btnSecondary" onclick="goHome()">Back to home</button>
+            <button class="btnPrimary" onclick="startQuiz()">Start another session</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <p class="small" style="text-align:center;margin-top:16px;">Free high school German practice from The Teacher Vault. Works offline once loaded — no account, no data leaves your device.</p>
+</div>
+
+<script>
+/* ============================================================
+   GCSE German Revision — The Teacher Vault
+   Self-contained: question bank + logic below, no external calls.
+   Themes follow the standard GCSE German specification themes.
+   ============================================================ */
+
+const THEMES = {
+  identity: "Identity & Culture",
+  local:    "Local Area, Vacation & Travel",
+  school:   "School",
+  future:   "Future Aspirations, Study & Work",
+  global:   "International & Global Dimension"
+};
+const SKILLS = {
+  vocab:    "Vocabulary",
+  grammar:  "Grammar",
+  reading:  "Reading & Translation"
+};
+
+const QUESTIONS = [
+  // ---------------- Identity & Culture ----------------
+  { theme:"identity", skill:"vocab", difficulty:"Easy", q:"What does “die Familie” mean?",
+    options:["Family","Friend","School","Weather"], correct:0, explain:"“Die Familie” means “family”." },
+  { theme:"identity", skill:"vocab", difficulty:"Easy", q:"What is the German word for “friend” (male)?",
+    options:["der Freund","die Freundin","der Bruder","der Onkel"], correct:0, explain:"“Der Freund” is a male friend (or boyfriend); “die Freundin” is female." },
+  { theme:"identity", skill:"vocab", difficulty:"Easy", q:"What does “das Handy” mean?",
+    options:["Mobile phone","Handbag","Hand","Handwriting"], correct:0, explain:"“Das Handy” means “mobile phone” in German." },
+  { theme:"identity", skill:"vocab", difficulty:"Medium", q:"What does “die Persönlichkeit” mean?",
+    options:["Personality","Person","Personal trainer","Population"], correct:0, explain:"“Die Persönlichkeit” means “personality”." },
+  { theme:"identity", skill:"vocab", difficulty:"Medium", q:"What does “die Geschwister” mean?",
+    options:["Siblings","Grandparents","Cousins","Neighbors"], correct:0, explain:"“Die Geschwister” means “siblings” (brothers and sisters)." },
+  { theme:"identity", skill:"grammar", difficulty:"Easy", q:"Choose the correct form: “Er ___ Max.” (heißen)",
+    options:["heißt","heiße","heißen","heißst"], correct:0, explain:"With “er/sie/es”, the verb “heißen” becomes “heißt”." },
+  { theme:"identity", skill:"grammar", difficulty:"Easy", q:"“Ich bin vierzehn Jahre ___.”",
+    options:["alt","jung","neu","stark"], correct:0, explain:"To give your age in German, you say “Jahre alt” — years old." },
+  { theme:"identity", skill:"grammar", difficulty:"Medium", q:"“Das ist ___ Bruder.” (my — masculine, nominative)",
+    options:["mein","meine","meinen","meiner"], correct:0, explain:"“Bruder” is masculine, and in the nominative case “mein” (not meine/meinen) is correct." },
+  { theme:"identity", skill:"grammar", difficulty:"Medium", q:"What is the plural of “das Kind”?",
+    options:["die Kinder","die Kinden","die Kindern","die Kinds"], correct:0, explain:"The plural of “das Kind” is “die Kinder”." },
+  { theme:"identity", skill:"grammar", difficulty:"Hard", q:"Which sentence has correct verb-second word order?",
+    options:["Ich spiele gern Fußball.","Ich gern spiele Fußball.","Spiele ich gern Fußball.","Gern ich spiele Fußball."], correct:0, explain:"In a normal statement, the conjugated verb is the second element: “Ich spiele gern Fußball.”" },
+  { theme:"identity", skill:"reading", difficulty:"Medium", q:"Translate: “Meine Mutter ist Ärztin und mein Vater ist Lehrer.”",
+    options:["My mother is a doctor and my father is a teacher.","My mother is a teacher and my father is a doctor.","My sister is a doctor and my brother is a teacher.","My mother works in a school."], correct:0, explain:"“Ärztin” = doctor (female), “Lehrer” = teacher (male)." },
+  { theme:"identity", skill:"reading", difficulty:"Hard", q:"What does “Er sieht seinem Vater ähnlich” mean?",
+    options:["He looks like his father.","He sees his father often.","He disagrees with his father.","He lives with his father."], correct:0, explain:"“Ähnlich sehen” means “to look like/resemble”." },
+
+  // ---------------- Local Area, Vacation & Travel ----------------
+  { theme:"local", skill:"vocab", difficulty:"Easy", q:"What does “das Rathaus” mean?",
+    options:["Town hall","Restaurant","Railway station","Rat house"], correct:0, explain:"“Das Rathaus” means “town hall”." },
+  { theme:"local", skill:"vocab", difficulty:"Easy", q:"What does “der Strand” mean?",
+    options:["Beach","Street","Stranger","Stream"], correct:0, explain:"“Der Strand” means “beach”." },
+  { theme:"local", skill:"vocab", difficulty:"Medium", q:"What does “übernachten” mean?",
+    options:["To stay overnight","To eat dinner","To travel by night train","To arrive"], correct:0, explain:"“Übernachten” means “to stay overnight/spend the night”." },
+  { theme:"local", skill:"vocab", difficulty:"Medium", q:"What does “die Fahrkarte” mean?",
+    options:["Ticket","Car","Map","Passport"], correct:0, explain:"“Die Fahrkarte” means a travel ticket." },
+  { theme:"local", skill:"vocab", difficulty:"Medium", q:"What does “das Ausland” mean?",
+    options:["Abroad","Countryside","Island","Border"], correct:0, explain:"“Das Ausland” means “abroad/foreign countries”." },
+  { theme:"local", skill:"grammar", difficulty:"Medium", q:"“Ich fahre ___ Schweiz.” (to Switzerland)",
+    options:["in die","nach die","zu der","in der"], correct:0, explain:"Countries that take an article, like “die Schweiz”, use “in die” for motion towards them." },
+  { theme:"local", skill:"grammar", difficulty:"Medium", q:"“Ich ___ nach Berlin gefahren.” (perfect tense)",
+    options:["bin","habe","hatte","war"], correct:0, explain:"Verbs of motion like “fahren” use “sein” in the perfect tense: “Ich bin gefahren.”" },
+  { theme:"local", skill:"grammar", difficulty:"Hard", q:"“Das Hotel ist ___ als das andere.” (billig — comparative)",
+    options:["billiger","billigst","mehr billig","billige"], correct:0, explain:"The comparative of “billig” is formed by adding “-er”: “billiger”." },
+  { theme:"local", skill:"reading", difficulty:"Medium", q:"Translate: “Wir fahren jedes Jahr nach Spanien.”",
+    options:["We go to Spain every year.","We went to Spain last year.","We are flying to Spain today.","We would like to go to Spain."], correct:0, explain:"“Jedes Jahr” means “every year”, and the present tense here describes a regular habit." },
+  { theme:"local", skill:"reading", difficulty:"Hard", q:"Translate: “Letztes Jahr sind wir nach Italien geflogen und haben am Strand entspannt.”",
+    options:["Last year we flew to Italy and relaxed on the beach.","Next year we will fly to Italy and relax on the beach.","We are flying to Italy this year to relax.","We flew to Italy but did not relax."], correct:0, explain:"“Letztes Jahr” = last year; “sind geflogen” and “haben entspannt” are both perfect tense." },
+  { theme:"local", skill:"reading", difficulty:"Medium", q:"What does “Es hat mir gut gefallen” mean?",
+    options:["I liked it.","I didn't like it.","It was expensive.","It was far away."], correct:0, explain:"“Es hat mir gut gefallen” is an idiomatic way of saying “I liked it.”" },
+
+  // ---------------- School ----------------
+  { theme:"school", skill:"vocab", difficulty:"Easy", q:"What does “das Fach” mean?",
+    options:["Subject","Face","Homework","Teacher"], correct:0, explain:"“Das Fach” means “subject” (school subject)." },
+  { theme:"school", skill:"vocab", difficulty:"Easy", q:"What does “die Pause” mean?",
+    options:["Break","Pause button","Lesson","Test"], correct:0, explain:"“Die Pause” means “break” (as in a school break)." },
+  { theme:"school", skill:"vocab", difficulty:"Easy", q:"What does “die Hausaufgaben” mean?",
+    options:["Homework","House rules","Housework","Timetable"], correct:0, explain:"“Die Hausaufgaben” means “homework”." },
+  { theme:"school", skill:"vocab", difficulty:"Medium", q:"What does “streng” mean?",
+    options:["Strict","Strong","Stressed","Straight"], correct:0, explain:"“Streng” means “strict”." },
+  { theme:"school", skill:"vocab", difficulty:"Medium", q:"What does “die Prüfung” mean?",
+    options:["Exam/test","Practice","Proof","Problem"], correct:0, explain:"“Die Prüfung” means “exam” or “test”." },
+  { theme:"school", skill:"grammar", difficulty:"Easy", q:"“Ich ___ meine Hausaufgaben machen.” (müssen)",
+    options:["muss","mag","kann","will"], correct:0, explain:"“Müssen” (must/have to) becomes “muss” with “ich”." },
+  { theme:"school", skill:"grammar", difficulty:"Hard", q:"“Ich denke, dass Mathe schwierig ___.” (subordinate clause)",
+    options:["ist","ist es","es ist","sein"], correct:0, explain:"After “dass”, the verb goes to the end of the clause: “..., dass Mathe schwierig ist.”" },
+  { theme:"school", skill:"grammar", difficulty:"Medium", q:"“Englisch ist ___ als Kunst.” (interessant — comparative)",
+    options:["interessanter","interessantester","mehr interessant","interessant"], correct:0, explain:"The comparative of “interessant” is “interessanter”." },
+  { theme:"school", skill:"grammar", difficulty:"Easy", q:"“___ Schule beginnt um acht Uhr.” (correct article for “die Schule”)",
+    options:["Die","Der","Das","Den"], correct:0, explain:"“Schule” is feminine, so the nominative article is “die”." },
+  { theme:"school", skill:"reading", difficulty:"Medium", q:"Translate: “In der Schule tragen wir eine Schuluniform, aber ich mag sie nicht.”",
+    options:["At school we wear a school uniform, but I don't like it.","At school we don't wear a uniform.","I like our school uniform a lot.","We used to wear a uniform at school."], correct:0, explain:"“Tragen” = to wear; “aber ich mag sie nicht” = but I don't like it." },
+  { theme:"school", skill:"reading", difficulty:"Easy", q:"What does “Ich habe eine gute Note in Mathe bekommen” mean?",
+    options:["I got a good grade in math.","I lost my math book.","I have a math test tomorrow.","I don't like math."], correct:0, explain:"“Eine gute Note bekommen” means “to get a good grade”." },
+
+  // ---------------- Future Aspirations, Study & Work ----------------
+  { theme:"future", skill:"vocab", difficulty:"Medium", q:"What does “der Beruf” mean?",
+    options:["Job/profession","Berry","Report","Bureau"], correct:0, explain:"“Der Beruf” means “job” or “profession”." },
+  { theme:"future", skill:"vocab", difficulty:"Medium", q:"What does “die Ausbildung” mean?",
+    options:["Training/apprenticeship","Education building","Exhibition","Award"], correct:0, explain:"“Die Ausbildung” means vocational training or an apprenticeship." },
+  { theme:"future", skill:"vocab", difficulty:"Hard", q:"What does “das Gehalt” mean?",
+    options:["Salary","Behavior","Content","Container"], correct:0, explain:"“Das Gehalt” means “salary”." },
+  { theme:"future", skill:"vocab", difficulty:"Hard", q:"What does “sich bewerben” mean?",
+    options:["To apply (for a job)","To behave","To prove oneself","To move"], correct:0, explain:"“Sich bewerben (um)” means “to apply (for)”." },
+  { theme:"future", skill:"grammar", difficulty:"Easy", q:"“Ich ___ studieren.” (future tense with werden)",
+    options:["werde","werdet","wird","werden wir"], correct:0, explain:"With “ich”, the future auxiliary “werden” becomes “werde”." },
+  { theme:"future", skill:"grammar", difficulty:"Medium", q:"Which sentence correctly uses “zu” with an infinitive?",
+    options:["Es ist wichtig, hart zu arbeiten.","Es ist wichtig, zu hart arbeiten.","Es ist wichtig hart arbeiten zu.","Es ist wichtig, hart arbeiten."], correct:0, explain:"“Zu” goes directly before the infinitive at the end of the clause: “..., hart zu arbeiten.”" },
+  { theme:"future", skill:"grammar", difficulty:"Hard", q:"“Wenn ich Geld hätte, ___ ich reisen.” (conditional)",
+    options:["würde","werde","hätte","war"], correct:0, explain:"The conditional “würde” pairs with the subjunctive “hätte” to mean “If I had money, I would travel.”" },
+  { theme:"future", skill:"grammar", difficulty:"Medium", q:"“Ich habe ein Praktikum ___.” (machen — perfect tense)",
+    options:["gemacht","gemachen","macht","machte"], correct:0, explain:"The past participle of “machen” is “gemacht”." },
+  { theme:"future", skill:"reading", difficulty:"Medium", q:"Translate: “Nach der Schule möchte ich an der Universität studieren.”",
+    options:["After school I would like to study at university.","I studied at university last year.","I don't want to go to university.","I am currently at university."], correct:0, explain:"“Nach der Schule” = after school; “möchte” = would like to." },
+  { theme:"future", skill:"reading", difficulty:"Hard", q:"What does “Er hat viel Erfahrung in diesem Bereich” mean?",
+    options:["He has a lot of experience in this field.","He has never worked in this field.","He wants experience in this field.","He is studying this field at school."], correct:0, explain:"“Erfahrung” means “experience”, and “Bereich” means “field/area”." },
+
+  // ---------------- International & Global Dimension ----------------
+  { theme:"global", skill:"vocab", difficulty:"Easy", q:"What does “die Umwelt” mean?",
+    options:["Environment","World","Weather","Universe"], correct:0, explain:"“Die Umwelt” means “environment”." },
+  { theme:"global", skill:"vocab", difficulty:"Medium", q:"What does “der Müll” mean?",
+    options:["Trash/waste","Mill","Mud","Metal"], correct:0, explain:"“Der Müll” means “trash” or “waste”." },
+  { theme:"global", skill:"vocab", difficulty:"Medium", q:"What does “die Armut” mean?",
+    options:["Poverty","Army","Arm","Argument"], correct:0, explain:"“Die Armut” means “poverty”." },
+  { theme:"global", skill:"vocab", difficulty:"Easy", q:"What does “das Klima” mean?",
+    options:["Climate","Weather forecast","Season","Temperature"], correct:0, explain:"“Das Klima” means “climate”." },
+  { theme:"global", skill:"grammar", difficulty:"Medium", q:"“Man ___ weniger Plastik benutzen.” (sollen)",
+    options:["sollte","soll gewesen","sollen","solltest"], correct:0, explain:"“Sollte” (should) with “man” expresses a general recommendation." },
+  { theme:"global", skill:"grammar", difficulty:"Hard", q:"“___ es regnet, gehen wir spazieren.” (although)",
+    options:["Obwohl","Weil","Wenn","Und"], correct:0, explain:"“Obwohl” means “although” and sends the verb to the end of its clause." },
+  { theme:"global", skill:"grammar", difficulty:"Hard", q:"“Das ist das ___ Problem.” (groß — superlative)",
+    options:["größte","größer","groß","größten"], correct:0, explain:"“The superlative of “groß” is “größte” (with the appropriate adjective ending here)." },
+  { theme:"global", skill:"reading", difficulty:"Medium", q:"Translate: “Wir müssen die Umwelt schützen.”",
+    options:["We must protect the environment.","We must not damage the environment.","We protected the environment last year.","We want to study the environment."], correct:0, explain:"“Müssen” = must; “schützen” = to protect." },
+  { theme:"global", skill:"reading", difficulty:"Hard", q:"Translate: “Viele Menschen auf der Welt haben keinen Zugang zu sauberem Wasser.”",
+    options:["Many people in the world do not have access to clean water.","Many people in the world waste clean water.","Clean water is available everywhere in the world.","Few people in the world need clean water."], correct:0, explain:"“Keinen Zugang zu” means “no access to”, and “sauberem Wasser” means “clean water”." },
+  { theme:"global", skill:"reading", difficulty:"Easy", q:"What does “Wir sollten mehr recyceln” mean?",
+    options:["We should recycle more.","We recycle everything already.","We should stop recycling.","Recycling is too expensive."], correct:0, explain:"“Wir sollten mehr X” means “we should do more of X”." }
+];
+
+const PROGRESS_KEY = "tv_gcse_german_progress_v1";
+const THEME_KEY = "tv_gcse_german_theme";
+
+function setTheme(theme){
+  document.documentElement.setAttribute("data-theme", theme);
+  document.getElementById("themeLabel").textContent = theme === "light" ? "Light" : "Dark";
+  localStorage.setItem(THEME_KEY, theme);
+}
+function toggleTheme(){
+  const cur = localStorage.getItem(THEME_KEY) || "dark";
+  setTheme(cur === "dark" ? "light" : "dark");
+}
+(function initTheme(){ setTheme(localStorage.getItem(THEME_KEY) || "dark"); })();
+
+function loadProgress(){
+  const blank = { sessions:0, totalCorrect:0, totalAnswered:0, themes:{} };
+  try {
+    const raw = JSON.parse(localStorage.getItem(PROGRESS_KEY));
+    return raw || blank;
+  } catch(e){ return blank; }
+}
+function saveProgress(p){ localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); }
+
+function populateSelects(){
+  const themeSel = document.getElementById("themeSelect");
+  themeSel.innerHTML = '<option value="all">All / Mixed</option>' +
+    Object.keys(THEMES).map(function(k){ return '<option value="' + k + '">' + THEMES[k] + '</option>'; }).join("");
+
+  const skillSel = document.getElementById("skillSelect");
+  skillSel.innerHTML = '<option value="all">All / Mixed</option>' +
+    Object.keys(SKILLS).map(function(k){ return '<option value="' + k + '">' + SKILLS[k] + '</option>'; }).join("");
+}
+populateSelects();
+
+function updateHomeKPIs(){
+  const p = loadProgress();
+  document.getElementById("kpiSessions").textContent = p.sessions;
+  const acc = p.totalAnswered ? Math.round((p.totalCorrect / p.totalAnswered) * 100) : 0;
+  document.getElementById("kpiAccuracy").textContent = acc + "%";
+
+  const rows = Object.keys(p.themes).map(function(k){
+    const d = p.themes[k];
+    const themeAcc = d.answered ? Math.round((d.correct / d.answered) * 100) : 0;
+    return { key:k, acc:themeAcc, answered:d.answered };
+  }).filter(function(r){ return r.answered > 0; });
+  rows.sort(function(a,b){ return a.acc - b.acc; });
+
+  const container = document.getElementById("themeProgress");
+  if(!rows.length){
+    container.innerHTML = '<p class="small">No progress yet — complete a session to see your weakest themes.</p>';
+    return;
+  }
+  container.innerHTML = rows.map(function(r){
+    return '<div class="domainRow"><span>' + THEMES[r.key] + '</span>' +
+      '<div class="bar"><div style="width:' + r.acc + '%;"></div></div>' +
+      '<span>' + r.acc + '%</span></div>';
+  }).join("");
+}
+
+function resetProgress(){
+  if(!confirm("Reset all saved progress on this device?")) return;
+  localStorage.removeItem(PROGRESS_KEY);
+  updateHomeKPIs();
+}
+
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+
+function buildPool(){
+  const theme = document.getElementById("themeSelect").value;
+  const skill = document.getElementById("skillSelect").value;
+  const diff = document.getElementById("diffSelect").value;
+
+  let pool = QUESTIONS.slice();
+  if(theme !== "all") pool = pool.filter(function(q){ return q.theme === theme; });
+  if(skill !== "all") pool = pool.filter(function(q){ return q.skill === skill; });
+  if(diff !== "mixed") pool = pool.filter(function(q){ return q.difficulty === diff; });
+  return pool;
+}
+
+let state = null;
+
+function startQuiz(){
+  const count = parseInt(document.getElementById("countSelect").value, 10);
+  let pool = buildPool();
+  if(!pool.length){
+    alert("No questions match that combination yet — try a different theme, skill or difficulty.");
+    return;
+  }
+  pool = shuffle(pool).slice(0, Math.min(count, pool.length));
+
+  state = { questions: pool, index: 0, score: 0, answered:false, sessionThemes: {} };
+  showScreen("quiz");
+  renderQuestion();
+}
+
+function showScreen(which){
+  ["home","quiz","result"].forEach(function(id){
+    document.getElementById(id).classList.toggle("hidden", id !== which);
+  });
+  if(which === "home") updateHomeKPIs();
+}
+function goHome(){ showScreen("home"); }
+
+function renderQuestion(){
+  const q = state.questions[state.index];
+  document.getElementById("pillProgress").textContent = "Question " + (state.index+1) + " of " + state.questions.length;
+  document.getElementById("pillScore").textContent = "Score: " + state.score;
+  document.getElementById("pillTheme").textContent = THEMES[q.theme];
+
+  document.getElementById("qMeta").textContent = SKILLS[q.skill] + " · " + q.difficulty;
+  document.getElementById("qText").textContent = q.q;
+
+  const optionsArea = document.getElementById("optionsArea");
+  optionsArea.innerHTML = q.options.map(function(opt, i){
+    return '<label class="opt" data-i="' + i + '"><input type="radio" name="opt" value="' + i + '"><span>' + opt + '</span></label>';
+  }).join("");
+
+  document.getElementById("feedbackArea").classList.add("hidden");
+  document.getElementById("submitBtn").classList.remove("hidden");
+  document.getElementById("nextBtn").classList.add("hidden");
+  state.answered = false;
+}
+
+function submitAnswer(){
+  if(state.answered) return;
+  const checked = document.querySelector('input[name="opt"]:checked');
+  if(!checked){ alert("Choose an answer first."); return; }
+  state.answered = true;
+  const q = state.questions[state.index];
+  const chosen = parseInt(checked.value, 10);
+  const correct = chosen === q.correct;
+
+  document.querySelectorAll(".opt").forEach(function(el){
+    const i = parseInt(el.getAttribute("data-i"), 10);
+    if(i === q.correct) el.classList.add("correctOpt");
+    else if(i === chosen) el.classList.add("wrongOpt");
+  });
+
+  const fb = document.getElementById("feedbackArea");
+  fb.classList.remove("hidden","good","bad");
+  fb.classList.add(correct ? "good" : "bad");
+  fb.textContent = (correct ? "Correct. " : "Not quite. ") + q.explain;
+
+  if(correct) state.score++;
+
+  if(!state.sessionThemes[q.theme]) state.sessionThemes[q.theme] = { correct:0, answered:0 };
+  state.sessionThemes[q.theme].answered++;
+  if(correct) state.sessionThemes[q.theme].correct++;
+
+  const p = loadProgress();
+  if(!p.themes[q.theme]) p.themes[q.theme] = { correct:0, answered:0 };
+  p.themes[q.theme].answered++;
+  if(correct) p.themes[q.theme].correct++;
+  p.totalAnswered++;
+  if(correct) p.totalCorrect++;
+  saveProgress(p);
+
+  document.getElementById("submitBtn").classList.add("hidden");
+  document.getElementById("nextBtn").classList.remove("hidden");
+}
+
+function nextQuestion(){
+  state.index++;
+  if(state.index >= state.questions.length) finishQuiz();
+  else renderQuestion();
+}
+
+function finishQuiz(){
+  const p = loadProgress();
+  p.sessions++;
+  saveProgress(p);
+
+  const pct = Math.round((state.score / state.questions.length) * 100);
+  document.getElementById("finalScore").textContent = "You scored " + state.score + " out of " + state.questions.length + " (" + pct + "%).";
+
+  const rows = Object.keys(state.sessionThemes).map(function(k){
+    const d = state.sessionThemes[k];
+    const acc = Math.round((d.correct / d.answered) * 100);
+    return '<div class="domainRow"><span>' + THEMES[k] + '</span>' +
+      '<div class="bar"><div style="width:' + acc + '%;"></div></div>' +
+      '<span>' + d.correct + '/' + d.answered + '</span></div>';
+  }).join("");
+  document.getElementById("sessionThemeBreakdown").innerHTML = rows || '<p class="small">No theme data for this session.</p>';
+
+  showScreen("result");
+}
+
+updateHomeKPIs();
+</script>
+<script>/* chalk-print-button-standalone-js: this page doesn't load script.js, so wire the print button directly */
+document.querySelectorAll("[data-print-btn]").forEach(function (btn) {
+  btn.addEventListener("click", function () { window.print(); });
+});
+</script>
+<section style="max-width:960px;margin:24px auto;padding:20px;border-radius:16px;background:#fff;border:1px solid #ddd8cc;color:#1f2933;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><h2 style="margin:0 0 8px;color:#5c1a2b;">For parents &amp; teachers</h2><p style="margin:0 0 8px;"><strong>Standards:</strong> ACTFL World-Readiness Standards: Interpretive Communication (reading), Presentational Communication (translation) and Cultures. Vocabulary themes (identity, local area and travel, school, future plans, the wider world) suit German 1 to German 3.</p><p style="margin:0;"><a href="/us/high-school/" style="color:#5c1a2b;font-weight:700;">More high school practice &rarr;</a></p></section>
+</body>
+</html>

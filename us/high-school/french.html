@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>French Vocabulary &amp; Grammar Practice | The Teacher Vault USA</title>
+<meta name="description" content="Free high school French practice: vocabulary, grammar, reading and translation across five everyday themes, for French 1 to French 3 and test review.">
+<link rel="canonical" href="https://theteachervault.com/us/high-school/french">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/high-school/french">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/revision-apps/gcse-french">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/us/high-school/french">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/high-school/french">
+<meta property="og:type" content="website">
+<meta property="og:title" content="French Vocabulary &amp; Grammar Practice | The Teacher Vault USA">
+<meta property="og:description" content="Free high school French practice: vocabulary, grammar, reading and translation across five everyday themes, for French 1 to French 3 and test review.">
+<meta property="og:url" content="https://theteachervault.com/us/high-school/french">
+<meta property="og:image" content="https://theteachervault.com/images/gcse-french.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="French Vocabulary &amp; Grammar Practice | The Teacher Vault USA">
+<meta name="twitter:description" content="Free high school French practice: vocabulary, grammar, reading and translation across five everyday themes, for French 1 to French 3 and test review.">
+<meta name="twitter:image" content="https://theteachervault.com/images/gcse-french.jpg">
+<style>
+  :root{
+    --bg:#0b1220; --surface: rgba(255,255,255,.06); --surface2: rgba(255,255,255,.10);
+    --card: rgba(255,255,255,.08); --border: rgba(255,255,255,.14);
+    --text:#eaf0ff; --muted: rgba(234,240,255,.70);
+    --primary:#7c3aed; --good:#22c55e; --danger:#ef4444;
+    --shadow: 0 14px 40px rgba(0,0,0,.35); --radius: 18px;
+  }
+  [data-theme="light"]{
+    --bg:#f5f7fb; --surface:#ffffff; --surface2:#f0f3f9; --card:#ffffff; --border:#e6e9ef;
+    --text:#0f172a; --muted:#64748b; --primary:#4f46e5; --good:#16a34a; --danger:#dc2626;
+    --shadow: 0 14px 40px rgba(15,23,42,.10);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(1200px 800px at 10% 0%, rgba(124,58,237,.35), transparent 60%),
+      radial-gradient(900px 700px at 90% 10%, rgba(34,197,94,.25), transparent 55%),
+      radial-gradient(800px 600px at 50% 100%, rgba(59,130,246,.20), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    padding: 28px 16px 60px;
+  }
+  .wrap{ max-width: 1100px; margin: 0 auto; }
+  .topbar{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom: 18px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .logo{ width:58px; height:58px; border-radius:12px; object-fit:cover; display:block; box-shadow:var(--shadow); }
+  h1{ margin:0; font-size: 22px; letter-spacing: .2px; }
+  .subtitle{ margin:2px 0 0; color:var(--muted); font-size: 13px; }
+  .toggle{ display:flex; align-items:center; gap:10px; background: var(--card); border: 1px solid var(--border);
+           padding: 10px 12px; border-radius: 999px; cursor:pointer; user-select:none; }
+  .toggle span{ font-size: 13px; color: var(--muted); }
+
+  .container{ background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+              box-shadow: var(--shadow); overflow:hidden; }
+  .header{ padding: 18px 18px 12px; border-bottom: 1px solid var(--border);
+           background: linear-gradient(180deg, var(--surface2), transparent); }
+  .headerTitle{ font-size: 16px; margin:0; }
+  .headerMeta{ margin:6px 0 0; color:var(--muted); font-size: 13px; line-height:1.4; }
+
+  .content{ padding: 16px 18px 18px; }
+  .grid{ display:grid; grid-template-columns: 1.25fr .75fr; gap: 14px; }
+  @media (max-width: 960px){ .grid{ grid-template-columns: 1fr; } }
+
+  .card{ background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px; }
+  .card h3{ margin: 0 0 10px; font-size: 15px; }
+  .small{ color:var(--muted); font-size: 12px; margin: 0; line-height:1.35; }
+
+  .row{ display:flex; gap: 10px; flex-wrap:wrap; align-items:flex-end; }
+  .field{ min-width: 200px; flex:1; }
+  label{ font-size: 12px; color: var(--muted); display:block; margin-bottom: 6px; }
+  select{
+    width:100%; background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 12px; font-size: 14px; outline:none;
+  }
+  option{ color: #111827; }
+
+  button{ border: 0; border-radius: 14px; padding: 12px 14px; font-size: 14px; cursor:pointer;
+          transition: transform .05s ease, opacity .15s ease; }
+  button:active{ transform: translateY(1px); }
+  .btnPrimary{ background: linear-gradient(135deg, var(--primary), #60a5fa); color:white; }
+  .btnSecondary{ background: transparent; border: 1px solid var(--border); color: var(--text); }
+
+  .pills{ display:flex; gap: 10px; flex-wrap:wrap; margin-bottom: 12px; }
+  .pill{ padding: 8px 10px; border-radius: 999px; font-size: 12px; color: var(--muted);
+         background: rgba(255,255,255,.06); border: 1px solid var(--border); }
+
+  .questionCard{ background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px; }
+  .qText{ font-size: 18px; margin: 2px 0 10px; line-height:1.4; }
+  .qMeta{ color: var(--muted); font-size: 13px; margin: 0 0 6px; }
+
+  .opt{ display:flex; gap: 12px; align-items:flex-start; padding: 12px; border-radius: 14px; border: 1px solid var(--border);
+        background: rgba(255,255,255,.04); margin: 10px 0; cursor:pointer; }
+  .opt:hover{ background: rgba(255,255,255,.06); }
+  .opt.correctOpt{ border-color: rgba(34,197,94,.6); }
+  .opt.wrongOpt{ border-color: rgba(239,68,68,.6); }
+  .opt input{ margin-top: 4px; transform: scale(1.1); }
+
+  .feedback{ margin-top: 12px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); background: rgba(255,255,255,.05); }
+  .feedback.good{ border-color: rgba(34,197,94,.55); }
+  .feedback.bad{ border-color: rgba(239,68,68,.55); }
+
+  .footerRow{ display:flex; justify-content:space-between; align-items:center; gap: 12px; flex-wrap:wrap; margin-top: 14px; }
+
+  .kpiBox{ display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 10px; }
+  .kpi{ background: rgba(255,255,255,.05); border: 1px solid var(--border); border-radius: 16px; padding: 12px; }
+  .kpi .value{ font-size: 22px; font-weight: 700; margin:0; }
+  .kpi .label{ color: var(--muted); font-size: 12px; margin:4px 0 0; }
+
+  .muted{ color: var(--muted); }
+  .hidden{ display:none; }
+
+  .domainRow{ display:flex; justify-content:space-between; align-items:center; gap:10px; margin: 8px 0; font-size: 13px; }
+  .bar{ flex:1; height:10px; border-radius:999px; background: rgba(255,255,255,.12); overflow:hidden; border:1px solid var(--border); }
+  .bar > div{ height:100%; background: var(--primary); }
+
+  @media print {
+    .topbar, #home { display: none !important; }
+    button:not(.chalk-print-button) { display: none !important; }
+    .container { background: #fff !important; border-color: #ddd !important; box-shadow: none !important; }
+    .container, .container * { color: #000 !important; }
+    .card { background: #fff !important; border-color: #ddd !important; }
+  }
+</style>
+<style>/* chalk-print-button-standalone-css: self-contained styles for pages that don't load the sitewide styles.css */
+.chalk-print-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 12px 22px; border: none; border-radius: 10px; cursor: pointer;
+  font-family: 'Permanent Marker', cursive, sans-serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  color: #f5f2e8;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 35%),
+    linear-gradient(180deg, #726755 0%, #726755 22%, #5f564a 26%, #4a4238 60%, #332d26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.12) inset, 0 -3px 6px rgba(0,0,0,0.35) inset,
+    0 6px 0 #332d26, 0 10px 16px rgba(0,0,0,0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+.chalk-print-button::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: 4px; height: 6px; border-radius: 999px;
+  background: rgba(245,242,232,0.28); filter: blur(1px); pointer-events: none;
+}
+.chalk-print-button__icon { font-size: 1.1em; line-height: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+.chalk-print-button__label { font-weight: 400; text-transform: uppercase; }
+.chalk-print-button:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 1px 0 rgba(255,255,255,0.14) inset, 0 -3px 6px rgba(0,0,0,0.35) inset, 0 8px 0 #332d26, 0 14px 20px rgba(0,0,0,0.5); }
+.chalk-print-button:active { transform: translateY(3px) rotate(0deg); box-shadow: 0 1px 0 rgba(255,255,255,0.1) inset, 0 -2px 4px rgba(0,0,0,0.35) inset, 0 2px 0 #332d26, 0 3px 6px rgba(0,0,0,0.4); }
+.chalk-print-button:focus-visible { outline: 3px solid #e2c680; outline-offset: 3px; }
+.chalk-print-button--wide { padding-left: 30px; padding-right: 30px; }
+@media (prefers-reduced-motion: reduce) { .chalk-print-button { transition: none; } .chalk-print-button:hover, .chalk-print-button:active { transform: none; } }
+@media print { .chalk-print-button { display: none !important; } }
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<nav class="us-bar" aria-label="The Teacher Vault USA" style="position:relative;z-index:60;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(16px,3vw);background:#40111d;color:#f5f2e8;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><a href="/us/" style="color:#f5f2e8;text-decoration:none;">The Teacher Vault <span style="color:#e2c680;">USA</span></a><span aria-hidden="true" style="opacity:.5;">/</span><a href="/us/high-school/" style="color:#e2c680;">High School</a><a href="/revision-apps/gcse-french" data-tv-region="uk" style="margin-left:auto;color:#f5f2e8;opacity:.85;">Switch to UK</a></nav>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">
+      <img class="logo" alt="The Teacher Vault" src="/images/logo.png">
+      <div>
+        <h1>French Vocabulary &amp; Grammar Practice</h1>
+        <p class="subtitle">Vocabulary, grammar and translation practice across five everyday themes</p>
+      </div>
+    </div>
+    <div class="toggle" id="themeToggle" onclick="toggleTheme()">
+      <span id="themeLabel">Dark</span>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <p class="headerTitle" style="font-weight:700;">Practice French</p>
+      <p class="headerMeta">Choose a theme and a skill focus, then start a session. The app tracks your weakest theme so you know what to practice next. Nothing here leaves your browser.</p>
+      <button type="button" class="chalk-print-button" data-print-btn aria-label="Print this resource" style="margin-top:12px;">
+        <span class="chalk-print-button__icon" aria-hidden="true">🖨️</span>
+        <span class="chalk-print-button__label">Print</span>
+      </button>
+    </div>
+
+    <div class="content">
+
+      <!-- HOME -->
+      <div id="home">
+        <div class="grid">
+          <div class="card">
+            <h3>Start a session</h3>
+            <div class="row">
+              <div class="field">
+                <label>Theme</label>
+                <select id="themeSelect"></select>
+              </div>
+              <div class="field">
+                <label>Skill focus</label>
+                <select id="skillSelect"></select>
+              </div>
+            </div>
+            <div class="row" style="margin-top:10px;">
+              <div class="field">
+                <label>Difficulty</label>
+                <select id="diffSelect">
+                  <option value="mixed">Mixed</option>
+                  <option value="Easy">Easy</option>
+                  <option value="Medium">Medium</option>
+                  <option value="Hard">Hard</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Questions</label>
+                <select id="countSelect">
+                  <option value="10">10</option>
+                  <option value="20">20</option>
+                  <option value="30">30</option>
+                </select>
+              </div>
+            </div>
+            <div class="footerRow">
+              <button class="btnPrimary" onclick="startQuiz()">Start session</button>
+              <button class="btnSecondary" onclick="resetProgress()">Reset progress</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Your progress</h3>
+            <div class="kpiBox">
+              <div class="kpi"><p class="value" id="kpiSessions">0</p><p class="label">Sessions completed</p></div>
+              <div class="kpi"><p class="value" id="kpiAccuracy">0%</p><p class="label">Average accuracy</p></div>
+            </div>
+            <p class="small" style="margin-bottom:6px;"><strong>Progress by theme</strong> (lowest first)</p>
+            <div id="themeProgress"><p class="small">No progress yet — complete a session to see your weakest themes.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUIZ -->
+      <div id="quiz" class="hidden">
+        <div class="pills">
+          <div class="pill" id="pillProgress">Question 1 of 10</div>
+          <div class="pill" id="pillScore">Score: 0</div>
+          <div class="pill" id="pillTheme">Theme</div>
+        </div>
+
+        <div class="questionCard">
+          <div class="qMeta" id="qMeta"></div>
+          <div class="qText" id="qText"></div>
+          <div id="optionsArea"></div>
+          <div id="feedbackArea" class="feedback hidden"></div>
+          <div class="footerRow">
+            <button class="btnSecondary" onclick="goHome()">Quit</button>
+            <div class="row" style="min-width:0;">
+              <button id="submitBtn" class="btnPrimary" onclick="submitAnswer()">Submit</button>
+              <button id="nextBtn" class="btnPrimary hidden" onclick="nextQuestion()">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div id="result" class="hidden">
+        <div class="card">
+          <h3>Session complete</h3>
+          <p id="finalScore" style="font-size:18px;margin:6px 0 12px;"></p>
+          <p class="small" style="margin-bottom:6px;"><strong>This session by theme</strong></p>
+          <div id="sessionThemeBreakdown"></div>
+          <div class="footerRow">
+            <button class="btnSecondary" onclick="goHome()">Back to home</button>
+            <button class="btnPrimary" onclick="startQuiz()">Start another session</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <p class="small" style="text-align:center;margin-top:16px;">Free high school French practice from The Teacher Vault. Works offline once loaded — no account, no data leaves your device.</p>
+</div>
+
+<script>
+/* ============================================================
+   GCSE French Revision — The Teacher Vault
+   Self-contained: question bank + logic below, no external calls.
+   Themes follow the standard GCSE French specification themes.
+   ============================================================ */
+
+const THEMES = {
+  identity: "Identity & Culture",
+  local:    "Local Area, Vacation & Travel",
+  school:   "School",
+  future:   "Future Aspirations, Study & Work",
+  global:   "International & Global Dimension"
+};
+const SKILLS = {
+  vocab:    "Vocabulary",
+  grammar:  "Grammar",
+  reading:  "Reading & Translation"
+};
+
+const QUESTIONS = [
+  // ---------------- Identity & Culture ----------------
+  { theme:"identity", skill:"vocab", difficulty:"Easy", q:"What does “la famille” mean?",
+    options:["Family","Friend","School","Weather"], correct:0, explain:"“La famille” means “family”." },
+  { theme:"identity", skill:"vocab", difficulty:"Easy", q:"What is the French word for a female friend?",
+    options:["une amie","un ami","une sœur","une cousine"], correct:0, explain:"“Une amie” is a female friend; “un ami” is male." },
+  { theme:"identity", skill:"vocab", difficulty:"Easy", q:"What does “le portable” mean?",
+    options:["Mobile phone","Laptop bag","Portable radio","Wallet"], correct:0, explain:"“Le portable” means “mobile phone” in everyday French." },
+  { theme:"identity", skill:"vocab", difficulty:"Medium", q:"What does “la personnalité” mean?",
+    options:["Personality","Person","Personal trainer","Population"], correct:0, explain:"“La personnalité” means “personality”." },
+  { theme:"identity", skill:"vocab", difficulty:"Medium", q:"What does “les frères et sœurs” mean?",
+    options:["Siblings","Grandparents","Cousins","Neighbors"], correct:0, explain:"“Les frères et sœurs” literally means “brothers and sisters”, i.e. siblings." },
+  { theme:"identity", skill:"grammar", difficulty:"Easy", q:"Choose the correct form: “Il ___ Marc.” (s'appeler)",
+    options:["s'appelle","s'appelles","m'appelle","t'appelles"], correct:0, explain:"With “il/elle”, the reflexive verb “s'appeler” becomes “s'appelle”." },
+  { theme:"identity", skill:"grammar", difficulty:"Easy", q:"“J'ai quatorze ___.” (to give your age)",
+    options:["ans","années","ages","an"], correct:0, explain:"To give your age in French, you use “ans”: “J'ai quatorze ans” — I am fourteen." },
+  { theme:"identity", skill:"grammar", difficulty:"Medium", q:"“C'est ___ frère.” (my — masculine)",
+    options:["mon","ma","mes","son"], correct:0, explain:"“Frère” is masculine singular, so “mon” is correct (not “ma” or “mes”)." },
+  { theme:"identity", skill:"grammar", difficulty:"Medium", q:"What is the plural of “l'enfant”?",
+    options:["les enfants","les enfantes","les enfant","les enfance"], correct:0, explain:"The plural of “l'enfant” is “les enfants”." },
+  { theme:"identity", skill:"grammar", difficulty:"Hard", q:"Which sentence has correct word order?",
+    options:["Je joue souvent au foot.","Je souvent joue au foot.","Joue je souvent au foot.","Souvent je joue au foot."], correct:0, explain:"Adverbs of frequency like “souvent” usually come after the conjugated verb: “Je joue souvent au foot.”" },
+  { theme:"identity", skill:"reading", difficulty:"Medium", q:"Translate: “Ma mère est médecin et mon père est professeur.”",
+    options:["My mother is a doctor and my father is a teacher.","My mother is a teacher and my father is a doctor.","My sister is a doctor and my brother is a teacher.","My mother works in a school."], correct:0, explain:"“Médecin” = doctor, “professeur” = teacher." },
+  { theme:"identity", skill:"reading", difficulty:"Hard", q:"What does “Il ressemble beaucoup à son père” mean?",
+    options:["He looks a lot like his father.","He often visits his father.","He disagrees with his father.","He lives with his father."], correct:0, explain:"“Ressembler à” means “to look like/resemble”." },
+
+  // ---------------- Local Area, Vacation & Travel ----------------
+  { theme:"local", skill:"vocab", difficulty:"Easy", q:"What does “l'hôtel de ville” mean?",
+    options:["Town hall","Hotel","Downtown","Tourist office"], correct:0, explain:"“L'hôtel de ville” means “town hall”." },
+  { theme:"local", skill:"vocab", difficulty:"Easy", q:"What does “la plage” mean?",
+    options:["Beach","Mountain","Plaza","Countryside"], correct:0, explain:"“La plage” means “beach”." },
+  { theme:"local", skill:"vocab", difficulty:"Medium", q:"What does “passer la nuit” mean?",
+    options:["To spend the night","To have dinner","To take a night train","To arrive early"], correct:0, explain:"“Passer la nuit” means “to spend the night”." },
+  { theme:"local", skill:"vocab", difficulty:"Medium", q:"What does “le billet” mean?",
+    options:["Ticket","Wallet","Suitcase","Passport"], correct:0, explain:"“Le billet” means a travel ticket." },
+  { theme:"local", skill:"vocab", difficulty:"Medium", q:"What does “à l'étranger” mean?",
+    options:["Abroad","In the countryside","On an island","Near the border"], correct:0, explain:"“À l'étranger” means “abroad/overseas”." },
+  { theme:"local", skill:"grammar", difficulty:"Medium", q:"“Je vais ___ Suisse.” (to Switzerland)",
+    options:["en","à","au","dans"], correct:0, explain:"Feminine countries like “la Suisse” use “en” for “to/in”: “en Suisse”." },
+  { theme:"local", skill:"grammar", difficulty:"Medium", q:"“Je ___ allé à Paris.” (perfect tense)",
+    options:["suis","ai","avais","étais"], correct:0, explain:"“Aller” takes “être” in the perfect tense: “Je suis allé(e).”" },
+  { theme:"local", skill:"grammar", difficulty:"Hard", q:"“Cet hôtel est ___ que l'autre.” (cher — comparative)",
+    options:["plus cher","plus chère","le plus cher","aussi cher"], correct:0, explain:"“Hôtel” is masculine, and the comparative “more expensive than” is “plus cher que”." },
+  { theme:"local", skill:"reading", difficulty:"Medium", q:"Which sentence has correct word order?",
+    options:["Nous partons demain en vacances.","Nous demain partons en vacances.","Partons nous demain en vacances.","En vacances nous partons demain."], correct:0, explain:"“Nous partons demain en vacances” follows natural subject-verb-time-place order." },
+  { theme:"local", skill:"reading", difficulty:"Hard", q:"Translate: “L'année dernière, nous sommes allés en Italie et nous avons profité de la plage.”",
+    options:["Last year we went to Italy and enjoyed the beach.","Next year we will go to Italy to enjoy the beach.","We are going to Italy this year for the beach.","We went to Italy but didn't enjoy it."], correct:0, explain:"“L'année dernière” = last year; both verbs are in the perfect tense." },
+  { theme:"local", skill:"reading", difficulty:"Medium", q:"What does “Ça m'a beaucoup plu” mean?",
+    options:["I liked it a lot.","I didn't like it at all.","It was very expensive.","It was far away."], correct:0, explain:"“Ça m'a plu” is an idiomatic way of saying “I liked it” (from “plaire”)." },
+
+  // ---------------- School ----------------
+  { theme:"school", skill:"vocab", difficulty:"Easy", q:"What does “la matière” mean?",
+    options:["Subject","Material","Homework","Teacher"], correct:0, explain:"“La matière” means “subject” (school subject)." },
+  { theme:"school", skill:"vocab", difficulty:"Easy", q:"What does “la récréation” mean?",
+    options:["Recess","Recreation center","Lesson","Test"], correct:0, explain:"“La récréation” means “break” (as in a school break)." },
+  { theme:"school", skill:"vocab", difficulty:"Easy", q:"What does “les devoirs” mean?",
+    options:["Homework","House rules","Duties","Timetable"], correct:0, explain:"“Les devoirs” means “homework”." },
+  { theme:"school", skill:"vocab", difficulty:"Medium", q:"What does “sévère” mean?",
+    options:["Strict","Serious","Stressed","Severe illness"], correct:0, explain:"“Sévère” means “strict”." },
+  { theme:"school", skill:"vocab", difficulty:"Medium", q:"What does “l'examen” mean?",
+    options:["Exam/test","Example","Proof","Problem"], correct:0, explain:"“L'examen” means “exam” or “test”." },
+  { theme:"school", skill:"grammar", difficulty:"Easy", q:"“Je ___ faire mes devoirs.” (devoir)",
+    options:["dois","dois faire","doit","devons"], correct:0, explain:"“Devoir” (must/have to) becomes “dois” with “je”." },
+  { theme:"school", skill:"grammar", difficulty:"Hard", q:"Which word correctly completes: “___ école commence à huit heures.”",
+    options:["L'","La","Le","Les"], correct:0, explain:"“École” begins with a vowel sound, so the article elides to “L'école”." },
+  { theme:"school", skill:"grammar", difficulty:"Medium", q:"“L'anglais est ___ que l'art.” (intéressant — comparative)",
+    options:["plus intéressant","plus intéressante","le plus intéressant","aussi intéressant"], correct:0, explain:"“Anglais” is masculine, so “plus intéressant que” is correct." },
+  { theme:"school", skill:"grammar", difficulty:"Medium", q:"Which sentence is correct? (que + indicative for stating an opinion)",
+    options:["Je pense que les maths sont difficiles.","Je pense que les maths soient difficiles.","Je pense les maths sont difficiles.","Je pense que les maths est difficiles."], correct:0, explain:"After “je pense que” (a positive opinion), the indicative is used: “sont”, not the subjunctive." },
+  { theme:"school", skill:"reading", difficulty:"Medium", q:"Translate: “À l'école, nous portons un uniforme, mais je ne l'aime pas.”",
+    options:["At school we wear a uniform, but I don't like it.","At school we don't wear a uniform.","I like our school uniform a lot.","We used to wear a uniform at school."], correct:0, explain:"“Porter” = to wear; “mais je ne l'aime pas” = but I don't like it." },
+  { theme:"school", skill:"reading", difficulty:"Easy", q:"What does “J'ai eu une bonne note en maths” mean?",
+    options:["I got a good grade in math.","I lost my math book.","I have a math test tomorrow.","I don't like math."], correct:0, explain:"“Avoir une bonne note” means “to get a good grade”." },
+
+  // ---------------- Future Aspirations, Study & Work ----------------
+  { theme:"future", skill:"vocab", difficulty:"Medium", q:"What does “le métier” mean?",
+    options:["Job/profession","Meter","Report","Material"], correct:0, explain:"“Le métier” means “job” or “profession”." },
+  { theme:"future", skill:"vocab", difficulty:"Medium", q:"What does “la formation” mean?",
+    options:["Training","Formation (shape)","Exhibition","Award"], correct:0, explain:"“La formation” means “training” (professional/vocational)." },
+  { theme:"future", skill:"vocab", difficulty:"Hard", q:"What does “le salaire” mean?",
+    options:["Salary","Sale","Content","Container"], correct:0, explain:"“Le salaire” means “salary”." },
+  { theme:"future", skill:"vocab", difficulty:"Hard", q:"What does “postuler” mean?",
+    options:["To apply (for a job)","To post something","To publish","To move house"], correct:0, explain:"“Postuler (à/pour)” means “to apply (for)”." },
+  { theme:"future", skill:"grammar", difficulty:"Easy", q:"“Je ___ étudier à l'université.” (near future with aller)",
+    options:["vais","va","allons","irai"], correct:0, explain:"With “je”, the near future auxiliary “aller” becomes “vais”: “je vais étudier”." },
+  { theme:"future", skill:"grammar", difficulty:"Medium", q:"Which sentence correctly uses an infinitive construction?",
+    options:["Il est important de travailler dur.","Il est important travailler dur.","Il est important à travailler dur.","Il est important travaillant dur."], correct:0, explain:"The impersonal construction “il est important de” is followed directly by an infinitive." },
+  { theme:"future", skill:"grammar", difficulty:"Hard", q:"“Si j'avais de l'argent, je ___ voyager.” (conditional)",
+    options:["voudrais","veux","voulais","voudrai"], correct:0, explain:"After “si + imperfect”, the main clause uses the conditional: “je voudrais voyager” — I would want to travel." },
+  { theme:"future", skill:"grammar", difficulty:"Medium", q:"“J'ai ___ un stage.” (faire — perfect tense)",
+    options:["fait","faisé","fais","faisait"], correct:0, explain:"The past participle of “faire” is irregular: “fait”." },
+  { theme:"future", skill:"reading", difficulty:"Medium", q:"Translate: “Après le lycée, je voudrais étudier à l'université.”",
+    options:["After school I would like to study at university.","I studied at university last year.","I don't want to go to university.","I am currently at university."], correct:0, explain:"“Après le lycée” = after school/sixth form; “je voudrais” = I would like to." },
+  { theme:"future", skill:"reading", difficulty:"Hard", q:"What does “Il a beaucoup d'expérience dans ce domaine” mean?",
+    options:["He has a lot of experience in this field.","He has never worked in this field.","He wants experience in this field.","He is studying this field at school."], correct:0, explain:"“Expérience” means “experience”, and “domaine” means “field/area”." },
+
+  // ---------------- International & Global Dimension ----------------
+  { theme:"global", skill:"vocab", difficulty:"Easy", q:"What does “l'environnement” mean?",
+    options:["Environment","World","Weather","Universe"], correct:0, explain:"“L'environnement” means “environment”." },
+  { theme:"global", skill:"vocab", difficulty:"Medium", q:"What does “les déchets” mean?",
+    options:["Trash/waste","Decorations","Details","Debts"], correct:0, explain:"“Les déchets” means “trash” or “waste”." },
+  { theme:"global", skill:"vocab", difficulty:"Medium", q:"What does “la pauvreté” mean?",
+    options:["Poverty","Poultry","Priority","Population"], correct:0, explain:"“La pauvreté” means “poverty”." },
+  { theme:"global", skill:"vocab", difficulty:"Easy", q:"What does “le climat” mean?",
+    options:["Climate","Weather forecast","Season","Temperature"], correct:0, explain:"“Le climat” means “climate”." },
+  { theme:"global", skill:"grammar", difficulty:"Medium", q:"“On ___ utiliser moins de plastique.” (devoir — should)",
+    options:["devrait","doit été","doivent","devrais"], correct:0, explain:"“Devrait” (conditional of devoir, with “on”) expresses “should”." },
+  { theme:"global", skill:"grammar", difficulty:"Hard", q:"“___ il pleuve, nous sortons.” (although — triggers subjunctive)",
+    options:["Bien que","Parce que","Quand","Et"], correct:0, explain:"“Bien que” means “although” and is followed by the subjunctive: “bien qu'il pleuve”." },
+  { theme:"global", skill:"grammar", difficulty:"Hard", q:"“C'est ___ problème.” (the biggest)",
+    options:["le plus grand","le grand plus","plus grand","le grandest"], correct:0, explain:"“Grand” is a common adjective placed before the noun, so the superlative is “le plus grand problème”." },
+  { theme:"global", skill:"reading", difficulty:"Medium", q:"Translate: “Nous devons protéger l'environnement.”",
+    options:["We must protect the environment.","We must not damage the environment.","We protected the environment last year.","We want to study the environment."], correct:0, explain:"“Devoir” = must; “protéger” = to protect." },
+  { theme:"global", skill:"reading", difficulty:"Hard", q:"Translate: “Beaucoup de gens dans le monde n'ont pas accès à l'eau potable.”",
+    options:["Many people in the world do not have access to clean water.","Many people in the world waste clean water.","Clean water is available everywhere in the world.","Few people in the world need clean water."], correct:0, explain:"“N'ont pas accès à” means “do not have access to”, and “l'eau potable” means “drinking/clean water”." },
+  { theme:"global", skill:"reading", difficulty:"Easy", q:"What does “Nous devrions recycler plus” mean?",
+    options:["We should recycle more.","We recycle everything already.","We should stop recycling.","Recycling is too expensive."], correct:0, explain:"“Nous devrions” + infinitive means “we should do X”." }
+];
+
+const PROGRESS_KEY = "tv_gcse_french_progress_v1";
+const THEME_KEY = "tv_gcse_french_theme";
+
+function setTheme(theme){
+  document.documentElement.setAttribute("data-theme", theme);
+  document.getElementById("themeLabel").textContent = theme === "light" ? "Light" : "Dark";
+  localStorage.setItem(THEME_KEY, theme);
+}
+function toggleTheme(){
+  const cur = localStorage.getItem(THEME_KEY) || "dark";
+  setTheme(cur === "dark" ? "light" : "dark");
+}
+(function initTheme(){ setTheme(localStorage.getItem(THEME_KEY) || "dark"); })();
+
+function loadProgress(){
+  const blank = { sessions:0, totalCorrect:0, totalAnswered:0, themes:{} };
+  try {
+    const raw = JSON.parse(localStorage.getItem(PROGRESS_KEY));
+    return raw || blank;
+  } catch(e){ return blank; }
+}
+function saveProgress(p){ localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); }
+
+function populateSelects(){
+  const themeSel = document.getElementById("themeSelect");
+  themeSel.innerHTML = '<option value="all">All / Mixed</option>' +
+    Object.keys(THEMES).map(function(k){ return '<option value="' + k + '">' + THEMES[k] + '</option>'; }).join("");
+
+  const skillSel = document.getElementById("skillSelect");
+  skillSel.innerHTML = '<option value="all">All / Mixed</option>' +
+    Object.keys(SKILLS).map(function(k){ return '<option value="' + k + '">' + SKILLS[k] + '</option>'; }).join("");
+}
+populateSelects();
+
+function updateHomeKPIs(){
+  const p = loadProgress();
+  document.getElementById("kpiSessions").textContent = p.sessions;
+  const acc = p.totalAnswered ? Math.round((p.totalCorrect / p.totalAnswered) * 100) : 0;
+  document.getElementById("kpiAccuracy").textContent = acc + "%";
+
+  const rows = Object.keys(p.themes).map(function(k){
+    const d = p.themes[k];
+    const themeAcc = d.answered ? Math.round((d.correct / d.answered) * 100) : 0;
+    return { key:k, acc:themeAcc, answered:d.answered };
+  }).filter(function(r){ return r.answered > 0; });
+  rows.sort(function(a,b){ return a.acc - b.acc; });
+
+  const container = document.getElementById("themeProgress");
+  if(!rows.length){
+    container.innerHTML = '<p class="small">No progress yet — complete a session to see your weakest themes.</p>';
+    return;
+  }
+  container.innerHTML = rows.map(function(r){
+    return '<div class="domainRow"><span>' + THEMES[r.key] + '</span>' +
+      '<div class="bar"><div style="width:' + r.acc + '%;"></div></div>' +
+      '<span>' + r.acc + '%</span></div>';
+  }).join("");
+}
+
+function resetProgress(){
+  if(!confirm("Reset all saved progress on this device?")) return;
+  localStorage.removeItem(PROGRESS_KEY);
+  updateHomeKPIs();
+}
+
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+
+function buildPool(){
+  const theme = document.getElementById("themeSelect").value;
+  const skill = document.getElementById("skillSelect").value;
+  const diff = document.getElementById("diffSelect").value;
+
+  let pool = QUESTIONS.slice();
+  if(theme !== "all") pool = pool.filter(function(q){ return q.theme === theme; });
+  if(skill !== "all") pool = pool.filter(function(q){ return q.skill === skill; });
+  if(diff !== "mixed") pool = pool.filter(function(q){ return q.difficulty === diff; });
+  return pool;
+}
+
+let state = null;
+
+function startQuiz(){
+  const count = parseInt(document.getElementById("countSelect").value, 10);
+  let pool = buildPool();
+  if(!pool.length){
+    alert("No questions match that combination yet — try a different theme, skill or difficulty.");
+    return;
+  }
+  pool = shuffle(pool).slice(0, Math.min(count, pool.length));
+
+  state = { questions: pool, index: 0, score: 0, answered:false, sessionThemes: {} };
+  showScreen("quiz");
+  renderQuestion();
+}
+
+function showScreen(which){
+  ["home","quiz","result"].forEach(function(id){
+    document.getElementById(id).classList.toggle("hidden", id !== which);
+  });
+  if(which === "home") updateHomeKPIs();
+}
+function goHome(){ showScreen("home"); }
+
+function renderQuestion(){
+  const q = state.questions[state.index];
+  document.getElementById("pillProgress").textContent = "Question " + (state.index+1) + " of " + state.questions.length;
+  document.getElementById("pillScore").textContent = "Score: " + state.score;
+  document.getElementById("pillTheme").textContent = THEMES[q.theme];
+
+  document.getElementById("qMeta").textContent = SKILLS[q.skill] + " · " + q.difficulty;
+  document.getElementById("qText").textContent = q.q;
+
+  const optionsArea = document.getElementById("optionsArea");
+  optionsArea.innerHTML = q.options.map(function(opt, i){
+    return '<label class="opt" data-i="' + i + '"><input type="radio" name="opt" value="' + i + '"><span>' + opt + '</span></label>';
+  }).join("");
+
+  document.getElementById("feedbackArea").classList.add("hidden");
+  document.getElementById("submitBtn").classList.remove("hidden");
+  document.getElementById("nextBtn").classList.add("hidden");
+  state.answered = false;
+}
+
+function submitAnswer(){
+  if(state.answered) return;
+  const checked = document.querySelector('input[name="opt"]:checked');
+  if(!checked){ alert("Choose an answer first."); return; }
+  state.answered = true;
+  const q = state.questions[state.index];
+  const chosen = parseInt(checked.value, 10);
+  const correct = chosen === q.correct;
+
+  document.querySelectorAll(".opt").forEach(function(el){
+    const i = parseInt(el.getAttribute("data-i"), 10);
+    if(i === q.correct) el.classList.add("correctOpt");
+    else if(i === chosen) el.classList.add("wrongOpt");
+  });
+
+  const fb = document.getElementById("feedbackArea");
+  fb.classList.remove("hidden","good","bad");
+  fb.classList.add(correct ? "good" : "bad");
+  fb.textContent = (correct ? "Correct. " : "Not quite. ") + q.explain;
+
+  if(correct) state.score++;
+
+  if(!state.sessionThemes[q.theme]) state.sessionThemes[q.theme] = { correct:0, answered:0 };
+  state.sessionThemes[q.theme].answered++;
+  if(correct) state.sessionThemes[q.theme].correct++;
+
+  const p = loadProgress();
+  if(!p.themes[q.theme]) p.themes[q.theme] = { correct:0, answered:0 };
+  p.themes[q.theme].answered++;
+  if(correct) p.themes[q.theme].correct++;
+  p.totalAnswered++;
+  if(correct) p.totalCorrect++;
+  saveProgress(p);
+
+  document.getElementById("submitBtn").classList.add("hidden");
+  document.getElementById("nextBtn").classList.remove("hidden");
+}
+
+function nextQuestion(){
+  state.index++;
+  if(state.index >= state.questions.length) finishQuiz();
+  else renderQuestion();
+}
+
+function finishQuiz(){
+  const p = loadProgress();
+  p.sessions++;
+  saveProgress(p);
+
+  const pct = Math.round((state.score / state.questions.length) * 100);
+  document.getElementById("finalScore").textContent = "You scored " + state.score + " out of " + state.questions.length + " (" + pct + "%).";
+
+  const rows = Object.keys(state.sessionThemes).map(function(k){
+    const d = state.sessionThemes[k];
+    const acc = Math.round((d.correct / d.answered) * 100);
+    return '<div class="domainRow"><span>' + THEMES[k] + '</span>' +
+      '<div class="bar"><div style="width:' + acc + '%;"></div></div>' +
+      '<span>' + d.correct + '/' + d.answered + '</span></div>';
+  }).join("");
+  document.getElementById("sessionThemeBreakdown").innerHTML = rows || '<p class="small">No theme data for this session.</p>';
+
+  showScreen("result");
+}
+
+updateHomeKPIs();
+</script>
+<script>/* chalk-print-button-standalone-js: this page doesn't load script.js, so wire the print button directly */
+document.querySelectorAll("[data-print-btn]").forEach(function (btn) {
+  btn.addEventListener("click", function () { window.print(); });
+});
+</script>
+<section style="max-width:960px;margin:24px auto;padding:20px;border-radius:16px;background:#fff;border:1px solid #ddd8cc;color:#1f2933;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><h2 style="margin:0 0 8px;color:#5c1a2b;">For parents &amp; teachers</h2><p style="margin:0 0 8px;"><strong>Standards:</strong> ACTFL World-Readiness Standards: Interpretive Communication (reading), Presentational Communication (translation) and Cultures. Vocabulary themes (identity, local area and travel, school, future plans, the wider world) suit French 1 to French 3.</p><p style="margin:0;"><a href="/us/high-school/" style="color:#5c1a2b;font-weight:700;">More high school practice &rarr;</a></p></section>
+</body>
+</html>

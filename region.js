@@ -86,7 +86,16 @@
     "/revision-apps/ks3-geography-map-skills": "/us/grades-6-8/geography-map-skills",
     "/revision-apps/ks3-geography-population": "/us/grades-6-8/geography-population",
     "/revision-apps/ks3-geography-rivers": "/us/grades-6-8/geography-rivers",
-    "/revision-apps/ks3-geography-weather": "/us/grades-6-8/geography-weather"
+    "/revision-apps/ks3-geography-weather": "/us/grades-6-8/geography-weather",
+    "/quick-notes/macbeth": "/us/high-school/macbeth",
+    "/quick-notes/romeo-and-juliet": "/us/high-school/romeo-and-juliet",
+    "/quick-notes/lord-of-the-flies": "/us/high-school/lord-of-the-flies",
+    "/quick-notes/animal-farm": "/us/high-school/animal-farm",
+    "/quick-notes/christmas-carol": "/us/high-school/a-christmas-carol",
+    "/quick-notes/jekyll-and-hyde": "/us/high-school/jekyll-and-hyde",
+    "/revision-apps/gcse-maths": "/us/high-school/math",
+    "/revision-apps/gcse-french": "/us/high-school/french",
+    "/revision-apps/gcse-german": "/us/high-school/german"
   };
 
   var SHARED = [

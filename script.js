@@ -105,7 +105,7 @@ function renderNewsletterCTA(container, url) {
     '<div class="container">' +
       '<div class="newsletter-cta__panel">' +
         '<h2>Get New Free Resources</h2>' +
-        '<p class="lede">New teacher tools, classroom resources and pupil revision materials from The Teacher Vault &mdash; straight to your inbox.</p>' +
+        '<p class="lede">' + (window.TVRegion && window.TVRegion.current === "us" ? 'New teacher tools, classroom resources and student practice materials' : 'New teacher tools, classroom resources and pupil revision materials') + ' from The Teacher Vault &mdash; straight to your inbox.</p>' +
         '<a href="' + (url || NEWSLETTER_URL) + '" class="btn btn--primary newsletter-cta__btn" aria-label="Subscribe to The Teacher Vault newsletter to get free teacher and pupil resources">Get Free Resources</a>' +
         '<p class="newsletter-cta__note">Free resources &bull; No spam &bull; Unsubscribe anytime</p>' +
       '</div>' +
@@ -261,7 +261,7 @@ const NAV_LINKS_US = [
         heading: "Middle & High School",
         items: [
           { href: "/us/grades-6-8/", label: "Middle School (Grades 6–8)" },
-          { href: "/us/#high-school", label: "High School (Grades 9–12)" }
+          { href: "/us/high-school/", label: "High School (Grades 9–12)" }
         ]
       }
     ]
@@ -453,7 +453,7 @@ function renderFooter() {
       '<div class="footer-grid">' +
         '<div class="footer-col">' +
           chalkLogo("footer") +
-          '<p class="footer-desc">Practical tools for teachers. Free revision resources for students.</p>' +
+          '<p class="footer-desc">Practical tools for teachers. ' + (isUsEdition() ? 'Free study resources for students.' : 'Free revision resources for students.') + '</p>' +
           '<p class="gumroad-note">Free apps open or download directly from this site. Pro tools are sold through The Teacher Vault store on Gumroad.</p>' +
         '</div>' +
         '<div class="footer-col">' +
