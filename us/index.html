@@ -49,6 +49,12 @@
   .us-grade__status { display: inline-block; padding: 3px 10px; border-radius: 999px; background: rgba(245,242,232,0.1); color: var(--chalk-white); font-size: 0.78rem; font-weight: 700; }
   .us-grade__status--live { background: var(--free-bg); color: var(--free-text); }
   #tools, #ai, #grades { scroll-margin-top: 80px; }
+  .us-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px; }
+  .us-tool { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: var(--radius-lg); background: var(--board-green-light); border: 1px solid rgba(245,242,232,0.16); color: var(--chalk-white); text-decoration: none; }
+  .us-tool:hover { border-color: var(--gold-light); }
+  .us-tool span { font-size: 1.5rem; line-height: 1; }
+  .us-tool strong { color: var(--gold-light); font-size: 1.05rem; }
+  .us-tool small { color: var(--chalk-dim); font-size: 0.92rem; }
 </style>
 </head>
 <body data-page="us-home">
@@ -87,9 +93,19 @@
       <div class="section-head">
         <span class="eyebrow">Free today</span>
         <h2>Teacher tools for any classroom</h2>
-        <p class="lede">These work the same whatever curriculum you follow. Open one and use it straight away.</p>
+        <p class="lede">Report card comments, lesson plans, feedback, rubrics, warm-ups and classroom helpers. Open one and use it straight away.</p>
       </div>
-      <div class="card-grid" id="usToolsGrid"></div>
+      <div class="us-tools">
+        <a class="us-tool" href="/us/report-writer"><span aria-hidden="true">📝</span><strong>Report Writer</strong><small>Turn rough notes into clear report card comments.</small></a>
+        <a class="us-tool" href="/us/lesson-planner"><span aria-hidden="true">🗂️</span><strong>Lesson Planner</strong><small>Objectives, activities and timings for a lesson in minutes.</small></a>
+        <a class="us-tool" href="/us/feedback-fixer"><span aria-hidden="true">💬</span><strong>Feedback Fixer</strong><small>Specific, encouraging written feedback.</small></a>
+        <a class="us-tool" href="/us/rubric-generator"><span aria-hidden="true">📏</span><strong>Rubric Generator</strong><small>A grading rubric from your assignment brief.</small></a>
+        <a class="us-tool" href="/us/teacher-tools/random-student-picker"><span aria-hidden="true">🎲</span><strong>Random Name Picker</strong><small>Pick students at random with a fun reveal.</small></a>
+        <a class="us-tool" href="/us/teacher-tools/seating-plan-maker"><span aria-hidden="true">🪑</span><strong>Seating Chart Maker</strong><small>Drag students into seats and print the plan.</small></a>
+        <a class="us-tool" href="/us/teacher-tools/exit-ticket-maker"><span aria-hidden="true">🎟️</span><strong>Exit Ticket Maker</strong><small>3-2-1s, self-assessment and quick checks.</small></a>
+        <a class="us-tool" href="/us/teacher-tools/do-now-generator"><span aria-hidden="true">⏱️</span><strong>Do Now Generator</strong><small>An instant bell-ringer for any subject.</small></a>
+      </div>
+      <p style="margin-top:18px;"><a href="/us/teacher-tools/" class="btn btn--primary">See all teacher tools &rarr;</a></p>
     </div>
   </section>
 
@@ -156,11 +172,6 @@
 <script>
   document.getElementById("heroLogo").innerHTML = chalkLogo("lg");
   var pick = function (ids) { return ids.map(getAppById).filter(Boolean); };
-  renderCardGrid(document.getElementById("usToolsGrid"), pick([
-    "random-student-picker", "group-maker", "seating-plan-maker", "classroom-timer",
-    "traffic-lights", "retrieval-roulette", "vocabulary-builder", "success-criteria-builder",
-    "teacher-todo-board", "lesson-planner-lite", "report-writer-lite"
-  ]));
   renderCardGrid(document.getElementById("usAiGrid"), pick([
     "ai-explorers-what-is-ai", "ai-explorers-prompt-builder", "ai-explorers-ai-detective"
   ]));

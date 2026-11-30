@@ -238,10 +238,11 @@ const NAV_LINKS_US = [
     label: "Teachers",
     chalk: "yellow",
     children: [
-      { href: "/us/#tools", label: "Teacher Tools", chalk: "yellow" },
-      { href: "/teacher-apps/lesson-planner-lite", label: "Lesson Planner", chalk: "peach" },
-      { href: "/teacher-apps/report-writer-lite", label: "Report Card Comments", chalk: "gold" },
-      { href: "/teacher-apps/random-student-picker", label: "Random Name Picker", chalk: "sunshine" }
+      { href: "/us/teacher-tools/", label: "All Teacher Tools", chalk: "yellow" },
+      { href: "/us/report-writer", label: "Report Card Comments", chalk: "gold" },
+      { href: "/us/lesson-planner", label: "Lesson Planner", chalk: "peach" },
+      { href: "/us/feedback-fixer", label: "Feedback Fixer", chalk: "sunshine" },
+      { href: "/us/teacher-tools/random-student-picker", label: "Random Name Picker", chalk: "mint" }
     ]
   },
   {
@@ -460,7 +461,7 @@ function renderFooter() {
           '<h4>Explore</h4>' +
           (isUsEdition() ?
           '<ul>' +
-            '<li><a href="/us/#tools">Teacher Tools</a></li>' +
+            '<li><a href="/us/teacher-tools/">Teacher Tools</a></li>' +
             '<li><a href="/us/#grades">Grade Levels</a></li>' +
             '<li><a href="/us/#ai">AI Activities</a></li>' +
             '<li><a href="/us/">US Home</a></li>' +
