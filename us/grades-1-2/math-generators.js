@@ -1,5 +1,5 @@
 /* ==========================================================================
-   The Teacher Vault -- US edition (Grades 1-2) of GRADES 1&NDASH;2 Math Challenge question generators.
+   The Teacher Vault -- US edition (Grades 1-2) of Grades 1&ndash;2 Math Challenge question generators.
 
    Every generator returns { topic, html, choices, correctIndex, explanation }.
    `html` may contain small inline visual markup (object rows, SVG shapes,

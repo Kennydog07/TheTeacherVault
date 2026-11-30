@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Story Starter Generator | Grades 6–8 | The Teacher Vault USA</title>
+<meta name="description" content="A free Grades 6&ndash;8 story starter generator to spark creative writing ideas and overcome writer's block for Grades 6–8 students.">
+<link rel="canonical" href="https://theteachervault.com/us/grades-6-8/story-starter-generator">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/story-starter-generator">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/revision-apps/ks3-story-starter-generator">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/us/grades-6-8/story-starter-generator">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/story-starter-generator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Story Starter Generator | The Teacher Vault">
+<meta property="og:description" content="A free Grades 6&ndash;8 story starter generator to spark creative writing ideas and overcome writer's block for Grades 6–8 students.">
+<meta property="og:url" content="https://theteachervault.com/us/grades-6-8/story-starter-generator">
+<meta property="og:image" content="https://theteachervault.com/images/ks3-story-starter-generator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Story Starter Generator | The Teacher Vault">
+<meta name="twitter:description" content="A free Grades 6&ndash;8 story starter generator to spark creative writing ideas and overcome writer's block for Grades 6–8 students.">
+<meta name="twitter:image" content="https://theteachervault.com/images/ks3-story-starter-generator.jpg">
+<style>
+  :root{
+    --green:#5c1a2b;
+    --green-2:#742638;
+    --cream:#f6f1e7;
+    --ink:#17212b;
+    --gold:#d9a227;
+    --purple:#6d4aa5;
+    --blue:#2f6da5;
+    --card:#ffffff;
+    --line:#d8d2c8;
+    --muted:#6a737d;
+    --shadow:0 10px 28px rgba(20,33,43,.10);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:
+      radial-gradient(circle at 10% 10%, rgba(23,63,53,.06), transparent 30%),
+      linear-gradient(180deg,#faf8f3,#f3efe6);
+    color:var(--ink);
+  }
+  .app{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  header{
+    background:var(--green);
+    color:#fff;
+    padding:22px 24px;
+    box-shadow:0 3px 16px rgba(0,0,0,.18);
+  }
+  .header-wrap{
+    width:min(1120px,100%);
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:18px;
+  }
+  .logo{
+    width:96px;
+    height:96px;
+    border-radius:12px;
+    overflow:hidden;
+    flex:0 0 auto;
+    box-shadow:0 3px 12px rgba(0,0,0,.22);
+    background:#5c1a2b;
+  }
+  .logo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .title{min-width:0;overflow-wrap:anywhere}
+  .title h1{margin:0;font-size:clamp(26px,4vw,42px);line-height:1.05}
+  .title p{margin:7px 0 0;color:#e7f0ec;font-size:15px}
+  main{
+    width:min(1120px,94vw);
+    margin:26px auto 34px;
+    flex:1;
+  }
+  .year-strip{
+    background:var(--card);
+    border:1px solid var(--line);
+    box-shadow:var(--shadow);
+    border-radius:16px;
+    padding:16px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:14px;
+    align-items:center;
+  }
+  .year-strip strong{font-size:18px}
+  .year-buttons{display:flex;gap:10px;flex-wrap:wrap}
+  .year-btn{
+    border:0;
+    border-radius:10px;
+    padding:11px 20px;
+    font-weight:800;
+    color:#fff;
+    cursor:pointer;
+    transition:.15s transform,.15s opacity;
+  }
+  .year-btn:hover{transform:translateY(-1px)}
+  .year-btn.active{outline:4px solid rgba(23,63,53,.12);transform:translateY(-1px)}
+  .y7{background:#2f7d50}.y8{background:#d59710}.y9{background:#6e4ca2}
+  .intro{
+    margin:22px 0 14px;
+    display:grid;
+    grid-template-columns:1.4fr .6fr;
+    gap:18px;
+  }
+  .panel{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    padding:22px;
+  }
+  .panel h2,.panel h3{margin-top:0}
+  .tip{
+    background:#edf5f1;
+    border-left:5px solid var(--green-2);
+  }
+  .generator{
+    margin-top:18px;
+  }
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:14px;
+    margin-top:16px;
+  }
+  .story-card{
+    min-height:175px;
+    padding:18px;
+    border-radius:16px;
+    border:1px solid var(--line);
+    background:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+  }
+  .story-card .label{
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    font-weight:900;
+    margin-bottom:9px;
+  }
+  .story-card .value{
+    font-size:20px;
+    line-height:1.25;
+    font-weight:750;
+  }
+  .c1{border-top:6px solid #2f7d50}.c2{border-top:6px solid #2f6da5}
+  .c3{border-top:6px solid #b84c4c}.c4{border-top:6px solid #d59710}
+  .c5{border-top:6px solid #6e4ca2}
+  .challenge{
+    margin-top:18px;
+    padding:18px;
+    border-radius:14px;
+    background:#fff7df;
+    border:1px solid #efdca4;
+    font-weight:700;
+    font-size:18px;
+  }
+  .actions{
+    margin-top:18px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .btn{
+    border:0;
+    border-radius:10px;
+    padding:12px 18px;
+    font-weight:800;
+    cursor:pointer;
+    font-size:15px;
+  }
+  .primary{background:var(--green);color:#fff}
+  .secondary{background:#e9eee9;color:var(--green)}
+  .outline{background:#fff;border:1px solid #b8c0ba;color:var(--ink)}
+  .status{
+    min-height:24px;
+    margin-top:10px;
+    color:var(--green-2);
+    font-weight:700;
+    font-size:14px;
+  }
+  footer{
+    background:#102d27;
+    color:#dce8e3;
+    padding:16px;
+    text-align:center;
+    font-size:14px;
+  }
+  @media (max-width:900px){
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .intro{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    .header-wrap{align-items:flex-start}
+    .logo{width:72px;height:72px}
+    .cards{grid-template-columns:1fr}
+    .year-strip{align-items:flex-start}
+  }
+  @media print{
+    header,.year-strip,.intro,.actions,.status,footer{display:none!important}
+    body{background:#fff}
+    main{width:100%;margin:0}
+    .panel{box-shadow:none;border:none;padding:0}
+    .cards{grid-template-columns:1fr 1fr;gap:12px}
+    .story-card{break-inside:avoid;min-height:120px}
+    .challenge{border:1px solid #999;background:#fff}
+    .generator::before{
+      content:"The Teacher Vault - Grades 6&ndash;8 Story Starter";
+      display:block;
+      font-size:24px;
+      font-weight:800;
+      margin-bottom:18px;
+    }
+  }
+</style>
+<style>/* chalk-print-button-standalone-css: self-contained styles for pages that don't load the sitewide styles.css */
+.chalk-print-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 12px 22px; border: none; border-radius: 10px; cursor: pointer;
+  font-family: 'Permanent Marker', cursive, sans-serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  color: #f5f2e8;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 35%),
+    linear-gradient(180deg, #726755 0%, #726755 22%, #5f564a 26%, #4a4238 60%, #332d26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.12) inset, 0 -3px 6px rgba(0,0,0,0.35) inset,
+    0 6px 0 #332d26, 0 10px 16px rgba(0,0,0,0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+.chalk-print-button::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: 4px; height: 6px; border-radius: 999px;
+  background: rgba(245,242,232,0.28); filter: blur(1px); pointer-events: none;
+}
+.chalk-print-button__icon { font-size: 1.1em; line-height: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+.chalk-print-button__label { font-weight: 400; text-transform: uppercase; }
+.chalk-print-button:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 1px 0 rgba(255,255,255,0.14) inset, 0 -3px 6px rgba(0,0,0,0.35) inset, 0 8px 0 #332d26, 0 14px 20px rgba(0,0,0,0.5); }
+.chalk-print-button:active { transform: translateY(3px) rotate(0deg); box-shadow: 0 1px 0 rgba(255,255,255,0.1) inset, 0 -2px 4px rgba(0,0,0,0.35) inset, 0 2px 0 #332d26, 0 3px 6px rgba(0,0,0,0.4); }
+.chalk-print-button:focus-visible { outline: 3px solid #e2c680; outline-offset: 3px; }
+.chalk-print-button--wide { padding-left: 30px; padding-right: 30px; }
+@media (prefers-reduced-motion: reduce) { .chalk-print-button { transition: none; } .chalk-print-button:hover, .chalk-print-button:active { transform: none; } }
+@media print { .chalk-print-button { display: none !important; } }
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<nav class="us-bar" aria-label="The Teacher Vault USA" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(16px,3vw);background:#40111d;color:#f5f2e8;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><a href="/us/" style="color:#f5f2e8;text-decoration:none;">The Teacher Vault <span style="color:#e2c680;">USA</span></a><span aria-hidden="true" style="opacity:.5;">/</span><a href="/us/grades-6-8/" style="color:#e2c680;">Grades 6&ndash;8</a><a href="/revision-apps/ks3-story-starter-generator" data-tv-region="uk" style="margin-left:auto;color:#f5f2e8;opacity:.85;">Switch to UK</a></nav>
+<div class="app">
+<header>
+  <div class="header-wrap">
+    <div class="logo"><img src="/images/logo.png" alt="The Teacher Vault logo"></div>
+    <div class="title">
+      <h1>Story Starter Generator</h1>
+      <p>Quick creative writing ideas for Grades 6–8</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="year-strip">
+    <strong>Choose your grade:</strong>
+    <div class="year-buttons">
+      <button class="year-btn y7 active" data-year="7">Grade 6</button>
+      <button class="year-btn y8" data-year="8">Grade 7</button>
+      <button class="year-btn y9" data-year="9">Grade 8</button>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="panel">
+      <h2>Generate a story idea in seconds</h2>
+      <p>Choose your grade group, then generate a character, setting, problem, object and mood. Use them as the starting point for your own story.</p>
+    </div>
+    <div class="panel tip">
+      <h3>Writing tip</h3>
+      <p id="yearTip">Keep the opening clear. Introduce the character and setting before the main problem develops.</p>
+    </div>
+  </section>
+
+  <section class="panel generator">
+    <h2>Your story idea</h2>
+
+    <div class="cards">
+      <div class="story-card c1">
+        <div class="label">Character</div>
+        <div class="value" id="character">Click “Generate Story Idea”</div>
+      </div>
+      <div class="story-card c2">
+        <div class="label">Setting</div>
+        <div class="value" id="setting">—</div>
+      </div>
+      <div class="story-card c3">
+        <div class="label">Problem</div>
+        <div class="value" id="problem">—</div>
+      </div>
+      <div class="story-card c4">
+        <div class="label">Object</div>
+        <div class="value" id="object">—</div>
+      </div>
+      <div class="story-card c5">
+        <div class="label">Mood</div>
+        <div class="value" id="mood">—</div>
+      </div>
+    </div>
+
+    <div class="challenge" id="challenge">Your challenge: Write the opening 200 words of this story.</div>
+
+    <div class="actions">
+      <button class="btn primary" id="generateBtn">Generate Story Idea</button>
+      <button class="btn secondary" id="againBtn">Generate Again</button>
+      <button class="btn outline" id="copyBtn">Copy Idea</button>
+      <button class="chalk-print-button" id="printBtn" data-print-btn aria-label="Print this resource"><span class="chalk-print-button__icon" aria-hidden="true">🖨️</span><span class="chalk-print-button__label">Print</span></button>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+<section style="margin:24px 0;padding:20px;border-radius:16px;background:#fff;border:1px solid #ddd8cc;color:#1f2933;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><h2 style="margin:0 0 8px;color:#5c1a2b;">For parents &amp; teachers</h2><p style="margin:0 0 8px;"><strong>Standards:</strong> W.6.3, W.7.3, W.8.3 (write narratives using technique, detail and well-structured sequences).</p><p style="margin:0 0 8px;"><strong>Grade levels:</strong> choose Grade 6, Grade 7 or Grade 8 at the top of the page. Science uses metric units, as US science classes do.</p><p style="margin:0;"><a href="/us/grades-6-8/" style="color:#5c1a2b;font-weight:700;">More Grades 6&ndash;8 practice &rarr;</a></p></section>
+</main>
+
+<footer>The Teacher Vault — Practical tools and resources for teachers and students</footer>
+</div>
+
+<script>
+const data = {
+  7: {
+    tips: "Keep the opening clear. Introduce the character and setting before the main problem develops.",
+    challenge: "Your challenge: Write the opening 200 words of this story.",
+    character: [
+      "A nervous new student","A curious younger sister","A boy who never gives up","A girl with a secret talent",
+      "A friendly neighbor","A student on their first school trip","A child who loves solving puzzles","A shy soccer fan",
+      "A confident class captain","A new student from another town","A young inventor","A careful dog walker",
+      "A student who has lost something important","A beginner magician","A keen skateboarder","A student who hates being late",
+      "A brave older brother","A girl who keeps a diary","A child who notices unusual details","A student who loves maps",
+      "A helpful library volunteer","A boy who is afraid of the dark","A girl training for a race","A student with a broken watch",
+      "A child who finds everything interesting","A young musician","A student who always asks questions","A student who wants to prove themselves",
+      "A teenager visiting family","A child who is good at keeping calm"
+    ],
+    setting: [
+      "An empty railway station","A quiet school corridor","A beach just before sunset","A crowded town center",
+      "A small village in heavy rain","A classroom after everyone has left","A local park at dawn","A campsite beside a lake",
+      "A library during a power cut","A sports hall after a match","A bus stop late in the evening","A museum on a school trip",
+      "A windy cliff path","A garden full of strange footprints","A busy market","A ferry crossing rough water",
+      "A farm at night","A playground in winter","A shopping center just before closing","A forest path",
+      "A train carriage","A school canteen","A seaside arcade","A hidden attic",
+      "A soccer stadium","A riverside path","A small airport","A hotel corridor",
+      "A community center","A snow-covered street"
+    ],
+    problem: [
+      "Someone has disappeared","The lights suddenly go out","A door will not open","An important bag is missing",
+      "The wrong bus has been taken","A strange noise is getting closer","A message arrives from an unknown number","The group becomes separated",
+      "A storm is approaching","A map appears to be wrong","Someone is following them","The last train has been canceled",
+      "A valuable item has been lost","A friend is behaving strangely","A warning sign has been ignored","They cannot find the way back",
+      "A locked room has been discovered","A secret has been overheard","A phone battery is almost dead","An animal has escaped",
+      "A bridge is closed","Someone has left a mysterious note","A competition entry has gone missing","A key has snapped in a lock",
+      "A bag has been swapped by mistake","A bicycle has vanished","A fire alarm starts unexpectedly","The weather changes suddenly",
+      "A planned meeting does not happen","They realize they are in the wrong place"
+    ],
+    object: [
+      "A damaged mobile phone","A silver key","An old photograph","A torn map","A red backpack","A broken compass",
+      "A library card","A sealed envelope","A small flashlight","A train ticket","A missing shoe","A strange badge",
+      "A notebook","A cracked watch","A folded newspaper","A set of headphones","A blue umbrella","A wooden box",
+      "A memory stick","A handwritten list","A school blazer","A soccer scarf","A keyring","A disposable camera",
+      "A coin","A pair of gloves","A water bottle","A postcard","A whistle","A bus pass"
+    ],
+    mood: [
+      "Uneasy","Excited","Curious","Hopeful","Nervous","Mysterious","Cheerful","Tense","Calm","Surprised",
+      "Lonely","Adventurous","Suspicious","Confused","Determined","Worried","Playful","Peaceful","Awkward","Brave",
+      "Restless","Relieved","Strange","Optimistic","Uncertain","Energetic","Quiet","Impatient","Puzzling","Dramatic"
+    ]
+  },
+  8: {
+    tips: "Try to create atmosphere through specific details, actions and sensory description rather than explaining every feeling directly.",
+    challenge: "Your challenge: Write the opening 200 words, establishing atmosphere and hinting at the main problem.",
+    character: [
+      "A student hiding an embarrassing mistake","A teenager who is desperate to be believed","A young volunteer on their first shift","A student determined to win a competition",
+      "A student who has received a mysterious letter","A teenager traveling alone for the first time","A talented musician with stage fright","A child who suspects someone is lying",
+      "A new team captain","A student carrying someone else's secret","A teenager with an unusual hobby","A student returning somewhere they once feared",
+      "A young photographer","A student who notices patterns others miss","A teenager trying to impress a new friend","A student who has broken an important rule",
+      "A boy waiting for an important result","A girl who has promised not to tell","A student who hates surprises","A young runner training before sunrise",
+      "A teenager who thinks they are being watched","A student responsible for something valuable","A student who has recently moved house","A young actor before a performance",
+      "A teenager who has found something they should not have","A student refusing to give up","A student caught between two friends","A young traveller with the wrong ticket",
+      "A teenager who recognizes a stranger","A student with one chance to put things right"
+    ],
+    setting: [
+      "An underground parking lot","A coastal town during a storm","A deserted sports ground","A school science block after dark",
+      "A packed commuter train","A mountain hostel","An old cinema","A city square during a protest","A hotel lobby at midnight",
+      "A harbor before dawn","A highway service station","A music festival after the gates close","A flooded country lane","A theater backstage",
+      "A high-rise rooftop","A woodland campsite","An abandoned fairground","A crowded airport terminal","A silent hospital corridor",
+      "A local news office","A railway tunnel","A winter beach","A narrow alley behind a restaurant","A museum archive",
+      "A school roof","A ferry terminal","A half-finished building","A remote village hall","A sports center during a blackout","A late-night café"
+    ],
+    problem: [
+      "A trusted person cannot be contacted","A recording reveals something unexpected","A rumour begins to spread","The route home becomes impossible",
+      "A stranger seems to know their name","A deadline is only minutes away","Someone has taken the wrong bag","A carefully planned event starts to fail",
+      "A hidden message is discovered","A friend suddenly changes their story","A valuable object has been damaged","A false accusation is made",
+      "The building is unexpectedly locked","An important warning is dismissed","The power fails at the worst moment","A competition result seems suspicious",
+      "A private message is sent to the wrong person","A journey is interrupted","A photograph contains something unsettling","A promise becomes difficult to keep",
+      "Someone is waiting where they should not be","A missing person unexpectedly returns","An old mistake is discovered","A secret meeting is overheard",
+      "A storm cuts off communication","A stranger asks for help","The group receives conflicting instructions","A public announcement changes everything",
+      "A familiar place feels strangely different","A plan depends on someone who has not arrived"
+    ],
+    object: [
+      "A cracked phone","A brass key","A rain-stained letter","A disposable camera","A train timetable","A locked suitcase",
+      "A faded photograph","A scratched memory stick","A cheap silver necklace","A torn concert ticket","A handwritten receipt","A red notebook",
+      "A borrowed jacket","A damaged bicycle lock","A small voice recorder","A forgotten passport","A folded map","A sports medal",
+      "A stamped envelope","A broken pair of glasses","A plastic key card","A newspaper clipping","A school ID card","A pocket compass",
+      "A train station locker key","A wristband","A black umbrella","A paperback book","A set of keys","A sealed parcel"
+    ],
+    mood: [
+      "Foreboding","Excited","Uncomfortable","Suspicious","Urgent","Reflective","Tense","Melancholy","Defiant","Mysterious",
+      "Hopeful","Claustrophobic","Awkward","Determined","Unsettling","Restless","Bittersweet","Isolated","Anticipatory","Uneasy",
+      "Rebellious","Quietly threatening","Nostalgic","Anxious","Energetic","Secretive","Somber","Conflicted","Curious","Pressurised"
+    ]
+  },
+  9: {
+    tips: "Control what the reader knows. A strong opening can suggest conflict, establish a distinctive voice and leave an important question unanswered.",
+    challenge: "Your challenge: Write the opening 200 words using a controlled narrative voice and at least one deliberate structural choice.",
+    character: [
+      "A teenager who realizes they have misunderstood someone","A student whose reputation depends on one decision","A young person returning to a place linked with a difficult memory","A student who has discovered evidence of a lie",
+      "A teenager struggling to decide whom to trust","A student preparing to reveal an uncomfortable truth","A young person who has been given an unwanted responsibility","A student determined to expose unfairness",
+      "A teenager whose version of events may not be reliable","A student trying to repair a damaged friendship","A young person who recognizes a face from the past","A teenager forced to choose between loyalty and honesty",
+      "A student who has received an anonymous warning","A young person pretending to be more confident than they feel","A student who knows more than they admit","A teenager traveling to meet someone they have never met",
+      "A student facing the consequences of an impulsive decision","A young person who finds their memory of an event challenged","A teenager determined to keep control of a situation","A student who has one piece of information everyone else wants",
+      "A young person trying to leave unnoticed","A teenager convinced that an ordinary event has hidden meaning","A student who has made a promise they now regret","A student whose success has created an unexpected problem",
+      "A teenager who overhears a conversation about themselves","A young person protecting someone else","A student who suspects the official explanation is wrong","A teenager carrying a secret that is becoming harder to hide",
+      "A student whose plan relies on perfect timing","A young person who receives proof that changes what they believe"
+    ],
+    setting: [
+      "A nearly empty city station after midnight","A coastal road during severe weather","A courthouse waiting area","A school building during a weekend event",
+      "A high-rise apartment overlooking the city","A rural bus shelter in heavy fog","A crowded train during a service disruption","A hotel conference floor",
+      "A closed shopping precinct","A harbor during an evacuation warning","A hospital café before sunrise","A university open day",
+      "A highway bridge","A derelict warehouse beside new flats","A ferry deck in rough seas","A crowded public meeting",
+      "A backstage corridor minutes before a performance","A city library archive","A remote vacation cottage","A railway platform during a strike",
+      "A street just after a public celebration","A sports stadium long after the crowd has left","A school examination hall","A riverside underpass",
+      "An airport arrivals hall","A museum storage room","A narrow street during a heatwave","A mountain road blocked by snow",
+      "A local newspaper office","A quiet residential street at 3 a.m."
+    ],
+    problem: [
+      "Evidence appears to contradict a trusted account","A decision must be made before all the facts are known","Someone's identity is called into question","A private secret is about to become public",
+      "The character is blamed for something they did not do","A message suggests that a past event was misunderstood","A carefully maintained lie begins to collapse","Two people give completely different versions of the same event",
+      "A small mistake threatens serious consequences","A stranger offers information but demands something in return","A deadline forces the character to act too quickly","A friendship is tested by new evidence",
+      "A missing item connects several unrelated people","The character discovers that they have been deliberately misled","Someone appears to be manipulating events","A public announcement creates panic",
+      "A familiar person behaves as though they have never met","A document contains an impossible date","A recording seems to capture a conversation that never happened","A witness suddenly changes their statement",
+      "The character receives instructions from an unknown source","An ordinary journey becomes unexpectedly significant","A trusted institution refuses to explain something","An old photograph raises a new question",
+      "A promise conflicts with what the character believes is right","A person everyone thought had left suddenly returns","An important decision depends on incomplete information","The character realizes someone has been watching their routine",
+      "A public success hides a private failure","The character must decide whether to reveal what they know"
+    ],
+    object: [
+      "A phone containing one unsent message","A key with no obvious lock","A photograph with someone cut out","A train ticket dated tomorrow","A sealed legal-looking envelope","A damaged voice recorder",
+      "A memory stick with no label","A notebook with several pages removed","A watch stopped at a specific time","A hotel key card","A handwritten map","A school ID belonging to someone else",
+      "A newspaper clipping from years earlier","A broken pair of glasses","A ring engraved with initials","A locker key","A passport with a damaged page","A receipt showing an unexpected purchase",
+      "A borrowed coat with something in the pocket","A sealed parcel with no return address","A bus timetable covered in notes","A photograph taken from far away","A book containing handwritten annotations","A scratched security pass",
+      "A voice message saved under the wrong name","A stamped postcard never sent","A small metal box","A notebook full of crossed-out names","A flash drive hidden in a pencil case","A letter addressed to someone who does not exist"
+    ],
+    mood: [
+      "Foreboding","Ambiguous","Claustrophobic","Reflective","Paranoid","Melancholic","Tense","Disorientating","Restrained","Suspicious",
+      "Uneasy","Urgent","Bittersweet","Brooding","Detached","Hostile","Uncertain","Secretive","Oppressive","Defiant",
+      "Nostalgic","Cautiously hopeful","Ironic","Conflicted","Bleak","Intimate","Unsettling","Anticipatory","Morally tense","Quietly threatening"
+    ]
+  }
+};
+
+let currentYear = 7;
+let currentIdea = null;
+
+function pick(arr){
+  return arr[Math.floor(Math.random()*arr.length)];
+}
+
+function generateIdea(){
+  const d = data[currentYear];
+  currentIdea = {
+    character:pick(d.character),
+    setting:pick(d.setting),
+    problem:pick(d.problem),
+    object:pick(d.object),
+    mood:pick(d.mood)
+  };
+  document.getElementById("character").textContent = currentIdea.character;
+  document.getElementById("setting").textContent = currentIdea.setting;
+  document.getElementById("problem").textContent = currentIdea.problem;
+  document.getElementById("object").textContent = currentIdea.object;
+  document.getElementById("mood").textContent = currentIdea.mood;
+  document.getElementById("challenge").textContent = d.challenge;
+  document.getElementById("status").textContent = "";
+}
+
+function ideaText(){
+  if(!currentIdea) return "";
+  return `The Teacher Vault - Grades 6&ndash;8 Story Starter Generator
+Grade ${currentYear - 1}
+
+Character: ${currentIdea.character}
+Setting: ${currentIdea.setting}
+Problem: ${currentIdea.problem}
+Object: ${currentIdea.object}
+Mood: ${currentIdea.mood}
+
+${data[currentYear].challenge}`;
+}
+
+document.querySelectorAll(".year-btn").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    currentYear = Number(btn.dataset.year);
+    document.querySelectorAll(".year-btn").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("yearTip").textContent = data[currentYear].tips;
+    document.getElementById("challenge").textContent = data[currentYear].challenge;
+    generateIdea();
+  });
+});
+
+document.getElementById("generateBtn").addEventListener("click",generateIdea);
+document.getElementById("againBtn").addEventListener("click",generateIdea);
+
+document.getElementById("copyBtn").addEventListener("click", async ()=>{
+  if(!currentIdea) generateIdea();
+  const text = ideaText();
+  try{
+    await navigator.clipboard.writeText(text);
+    document.getElementById("status").textContent = "Story idea copied.";
+  }catch(e){
+    const ta=document.createElement("textarea");
+    ta.value=text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+    document.getElementById("status").textContent = "Story idea copied.";
+  }
+});
+
+document.getElementById("printBtn").addEventListener("click",()=>{
+  if(!currentIdea) generateIdea();
+  window.print();
+});
+
+generateIdea();
+</script>
+</body>
+</html>

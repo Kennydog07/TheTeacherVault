@@ -1,5 +1,5 @@
 /* ==========================================================================
-   THE TEACHER VAULT — GRADES 3-5 MATH QUESTION GENERATORS
+   THE TEACHER VAULT — Grades 3-5 MATH QUESTION GENERATORS
    Shared by year-6-sats-maths.html and arithmetic-trainer.html.
    Every question is computed from randomised inputs, so the displayed
    answer is always mathematically guaranteed to be correct — nothing

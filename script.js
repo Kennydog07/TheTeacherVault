@@ -260,7 +260,7 @@ const NAV_LINKS_US = [
       {
         heading: "Middle & High School",
         items: [
-          { href: "/us/#grades-6-8", label: "Middle School (Grades 6–8)" },
+          { href: "/us/grades-6-8/", label: "Middle School (Grades 6–8)" },
           { href: "/us/#high-school", label: "High School (Grades 9–12)" }
         ]
       }

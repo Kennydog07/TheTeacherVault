@@ -1,5 +1,5 @@
 /* ==========================================================================
-   The Teacher Vault -- US edition (Grades 1-2) of GRADES 1&NDASH;2 Phonics Practice word bank.
+   The Teacher Vault -- US edition (Grades 1-2) of Grades 1&ndash;2 Phonics Practice word bank.
 
    Levels are our own difficulty grouping (Starter / Building / Confident),
    NOT official government phonics phase labels -- the task spec is explicit

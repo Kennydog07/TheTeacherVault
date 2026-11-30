@@ -1,4 +1,4 @@
-// The Teacher Vault -- GRADES 3-5 Fractions Challenge question generators.
+// The Teacher Vault -- Grades 3-5 Fractions Challenge question generators.
 // Every question is computed from randomised inputs and independently
 // verifiable; nothing is hardcoded. All fractions are simplified using a
 // real GCD, and no generator can produce a zero denominator.

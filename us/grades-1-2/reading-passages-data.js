@@ -1,5 +1,5 @@
 /* ==========================================================================
-   The Teacher Vault -- US edition (Grades 1-2) of GRADES 1&NDASH;2 Reading Comprehension passage bank.
+   The Teacher Vault -- US edition (Grades 1-2) of Grades 1&ndash;2 Reading Comprehension passage bank.
    All passages are 100% original (no copyrighted extracts). Grade 1 passages
    stay short with familiar vocabulary and mostly retrieval questions; Grade 2
    passages are longer and use a wider mix of question types, including more

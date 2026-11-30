@@ -1,4 +1,4 @@
-// The Teacher Vault -- GRADES 3-5 Reading Comprehension passage bank.
+// The Teacher Vault -- Grades 3-5 Reading Comprehension passage bank.
 // 30 original passages (none shared with inference-detective.html) covering
 // eight genres, testing seven reading skills: retrieval, inference,
 // vocabulary, prediction, summarizing, language, sequencing.

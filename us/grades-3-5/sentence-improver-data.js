@@ -1,4 +1,4 @@
-// The Teacher Vault -- GRADES 3-5 Sentence Improver starter sentence bank.
+// The Teacher Vault -- Grades 3-5 Sentence Improver starter sentence bank.
 // Every sentence is broken into slots (article, adjective, noun, verb,
 // detail) so the student's own choices can be reassembled live into a real
 // sentence, alongside a separately hand-written "improved example" for

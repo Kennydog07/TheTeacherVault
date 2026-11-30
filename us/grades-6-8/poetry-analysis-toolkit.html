@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poetry Analysis Toolkit | Grades 6–8 | The Teacher Vault USA</title>
+<meta name="description" content="A free Grades 6&ndash;8 poetry analysis toolkit — practical support for reading, analyzing and writing about poetry for Grades 6–8.">
+<link rel="canonical" href="https://theteachervault.com/us/grades-6-8/poetry-analysis-toolkit">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/poetry-analysis-toolkit">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/revision-apps/ks3-poetry-analysis-toolkit">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/us/grades-6-8/poetry-analysis-toolkit">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/poetry-analysis-toolkit">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Poetry Analysis Toolkit — The Teacher Vault">
+<meta property="og:description" content="A free Grades 6&ndash;8 poetry analysis toolkit — practical support for reading, analyzing and writing about poetry for Grades 6–8.">
+<meta property="og:url" content="https://theteachervault.com/us/grades-6-8/poetry-analysis-toolkit">
+<meta property="og:image" content="https://theteachervault.com/images/ks3-poetry-analysis-toolkit.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poetry Analysis Toolkit — The Teacher Vault">
+<meta name="twitter:description" content="A free Grades 6&ndash;8 poetry analysis toolkit — practical support for reading, analyzing and writing about poetry for Grades 6–8.">
+<meta name="twitter:image" content="https://theteachervault.com/images/ks3-poetry-analysis-toolkit.jpg">
+<style>
+:root {
+  --green:#5c1a2b;
+  --green2:#742638;
+  --cream:#f7f3ea;
+  --paper:#fff;
+  --gold:#d1a545;
+  --ink:#1f2933;
+  --muted:#66706a;
+  --line:#ddd8cc;
+  --purple:#6a4c93;
+  --blue:#356b8c;
+  --red:#a33f45;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Segoe UI",Arial,sans-serif;
+  background:linear-gradient(180deg,#faf8f3,#f1ece2);
+  color:var(--ink);
+}
+header{
+  background:var(--green);
+  color:white;
+  border-bottom:4px solid var(--gold);
+  padding:18px 22px;
+}
+.head{
+  width:min(1120px,94vw);
+  margin:auto;
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+.logo{
+  width:78px;height:78px;border-radius:10px;overflow:hidden;
+  box-shadow:0 3px 12px rgba(0,0,0,.25);flex:0 0 auto;
+}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+h1{margin:0;font-size:clamp(26px,4vw,40px)}
+.subtitle{margin-top:6px;color:#e4eee9}
+main{width:min(1120px,94vw);margin:24px auto 36px}
+.intro,.panel{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 8px 24px rgba(20,30,25,.08);
+}
+.intro{padding:20px;margin-bottom:18px}
+.year-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 22px}
+.year-btn{
+  border:0;border-radius:10px;padding:11px 16px;font-weight:800;
+  color:white;cursor:pointer;
+}
+.year-btn[data-year="7"]{background:#2f7d50}
+.year-btn[data-year="8"]{background:#d59710}
+.year-btn[data-year="9"]{background:#6e4ca2}
+.year-btn.active{outline:4px solid rgba(23,63,53,.14)}
+.panel{padding:22px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px;
+}
+.card h3{margin-top:0;color:var(--green)}
+.item{
+  padding:10px 12px;
+  border-left:4px solid var(--gold);
+  background:#faf8f2;
+  border-radius:8px;
+  margin-bottom:9px;
+}
+.term{
+  display:grid;grid-template-columns:160px 1fr;gap:12px;
+  padding:10px 12px;border-bottom:1px solid #eee8dc;
+}
+.term:last-child{border-bottom:0}
+.term strong{color:var(--green)}
+.poem-box{
+  background:#f8f5ed;border:1px solid #e3ddcf;border-radius:12px;padding:18px;
+  white-space:pre-line;line-height:1.7;font-family:Georgia,serif;
+}
+.question{
+  margin:13px 0;padding:14px;border:1px solid var(--line);border-radius:10px
+}
+.answer{display:none;margin-top:10px;padding:10px;background:#eef5f1;border-left:4px solid var(--green2);border-radius:7px}
+.btn{
+  border:0;border-radius:9px;padding:10px 15px;font-weight:800;cursor:pointer
+}
+.primary{background:var(--green);color:white}
+.secondary{background:#e8eee9;color:var(--green)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+footer{
+  background:#102d27;color:#dbe6e1;text-align:center;padding:15px;font-size:14px
+}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.term{grid-template-columns:1fr}}
+@media print{
+  header,.intro,.year-tabs,.actions,.question button,footer{display:none!important}
+  body{background:#fff}
+  main{width:100%;margin:0}
+  .panel{box-shadow:none;border:none;padding:0}
+  .answer{display:block!important}
+}
+</style>
+<style>/* chalk-print-button-standalone-css: self-contained styles for pages that don't load the sitewide styles.css */
+.chalk-print-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 12px 22px; border: none; border-radius: 10px; cursor: pointer;
+  font-family: 'Permanent Marker', cursive, sans-serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  color: #f5f2e8;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 35%),
+    linear-gradient(180deg, #726755 0%, #726755 22%, #5f564a 26%, #4a4238 60%, #332d26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.12) inset, 0 -3px 6px rgba(0,0,0,0.35) inset,
+    0 6px 0 #332d26, 0 10px 16px rgba(0,0,0,0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+.chalk-print-button::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: 4px; height: 6px; border-radius: 999px;
+  background: rgba(245,242,232,0.28); filter: blur(1px); pointer-events: none;
+}
+.chalk-print-button__icon { font-size: 1.1em; line-height: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+.chalk-print-button__label { font-weight: 400; text-transform: uppercase; }
+.chalk-print-button:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 1px 0 rgba(255,255,255,0.14) inset, 0 -3px 6px rgba(0,0,0,0.35) inset, 0 8px 0 #332d26, 0 14px 20px rgba(0,0,0,0.5); }
+.chalk-print-button:active { transform: translateY(3px) rotate(0deg); box-shadow: 0 1px 0 rgba(255,255,255,0.1) inset, 0 -2px 4px rgba(0,0,0,0.35) inset, 0 2px 0 #332d26, 0 3px 6px rgba(0,0,0,0.4); }
+.chalk-print-button:focus-visible { outline: 3px solid #e2c680; outline-offset: 3px; }
+.chalk-print-button--wide { padding-left: 30px; padding-right: 30px; }
+@media (prefers-reduced-motion: reduce) { .chalk-print-button { transition: none; } .chalk-print-button:hover, .chalk-print-button:active { transform: none; } }
+@media print { .chalk-print-button { display: none !important; } }
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<nav class="us-bar" aria-label="The Teacher Vault USA" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(16px,3vw);background:#40111d;color:#f5f2e8;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><a href="/us/" style="color:#f5f2e8;text-decoration:none;">The Teacher Vault <span style="color:#e2c680;">USA</span></a><span aria-hidden="true" style="opacity:.5;">/</span><a href="/us/grades-6-8/" style="color:#e2c680;">Grades 6&ndash;8</a><a href="/revision-apps/ks3-poetry-analysis-toolkit" data-tv-region="uk" style="margin-left:auto;color:#f5f2e8;opacity:.85;">Switch to UK</a></nav>
+<header>
+  <div class="head">
+    <div class="logo"><img src="/images/logo.png" alt="The Teacher Vault logo"></div>
+    <div>
+      <h1>Poetry Analysis Toolkit</h1>
+      <div class="subtitle">Techniques, annotation practice and quick poetry analysis for Grades 6–8</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Choose your grade</h2>
+    <p>This mini resource helps students recognize poetic techniques, understand their effects and practice clear analysis using short original poems.</p>
+    <div class="year-tabs">
+      <button class="year-btn active" data-year="7">Grade 6</button>
+      <button class="year-btn" data-year="8">Grade 7</button>
+      <button class="year-btn" data-year="9">Grade 8</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="grid">
+      <div class="card">
+        <h3>Poetry Techniques</h3>
+        <div id="terms"></div>
+      </div>
+
+      <div class="card">
+        <h3>How to Analyze a Quote</h3>
+        <div class="item"><strong>1. Identify</strong><br>What technique or word choice has the poet used?</div>
+        <div class="item"><strong>2. Zoom In</strong><br>Choose a specific word or phrase.</div>
+        <div class="item"><strong>3. Explain</strong><br>What does it suggest or make the reader imagine?</div>
+        <div class="item"><strong>4. Link</strong><br>How does this connect to the poem's mood, theme or message?</div>
+      </div>
+
+      <div class="card">
+        <h3 id="poemTitle">Practice Poem</h3>
+        <div class="poem-box" id="poemText"></div>
+      </div>
+
+      <div class="card">
+        <h3>Annotation Prompts</h3>
+        <div id="prompts"></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <h3>Quick Analysis Questions</h3>
+      <div id="questions"></div>
+    </div>
+
+    <div class="actions">
+      <button class="chalk-print-button" data-print-btn onclick="window.print()" aria-label="Print this resource"><span class="chalk-print-button__icon" aria-hidden="true">🖨️</span><span class="chalk-print-button__label">Print</span></button>
+      <button class="btn secondary" id="newPoem">Show Another Poem</button>
+    </div>
+  </section>
+<section style="margin:24px 0;padding:20px;border-radius:16px;background:#fff;border:1px solid #ddd8cc;color:#1f2933;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><h2 style="margin:0 0 8px;color:#5c1a2b;">For parents &amp; teachers</h2><p style="margin:0 0 8px;"><strong>Standards:</strong> RL.6.4&ndash;RL.8.4 (figurative language, sound and word choice), RL.6.5&ndash;RL.8.5 (structure), L.6.5&ndash;L.8.5 (figurative language).</p><p style="margin:0 0 8px;"><strong>Grade levels:</strong> choose Grade 6, Grade 7 or Grade 8 at the top of the page. Science uses metric units, as US science classes do.</p><p style="margin:0;"><a href="/us/grades-6-8/" style="color:#5c1a2b;font-weight:700;">More Grades 6&ndash;8 practice &rarr;</a></p></section>
+</main>
+
+<footer>The Teacher Vault — Practical tools and resources for teachers and students</footer>
+
+<script>
+const content = {
+  7:{
+    terms:[
+      ["Simile","A comparison using 'like' or 'as'.","The moon was like a silver coin."],
+      ["Metaphor","A direct comparison where one thing is described as another.","The classroom was a zoo."],
+      ["Personification","Giving human qualities to something non-human.","The wind whispered through the trees."],
+      ["Alliteration","Repeated starting sounds in nearby words.","Wild winds whipped the water."],
+      ["Imagery","Language that creates a picture or sensory impression.","Golden light spilled across the field."],
+      ["Rhyme","Words with matching or similar end sounds.","light / night"]
+    ],
+    poems:[
+      {
+        title:"After the Rain",
+        text:`The playground shines beneath the sun,
+Puddles hold pieces of sky.
+A silver breeze slips through the gate,
+And wet leaves whisper as they dry.`,
+        prompts:[
+          "Underline one example of personification.",
+          "Circle a word that creates a clear image.",
+          "What mood does the poem create?",
+          "What does 'pieces of sky' suggest about the puddles?"
+        ],
+        questions:[
+          ["What technique is used in 'wet leaves whisper'?","Personification and alliteration are both used. 'Whisper' gives the leaves a human action, while the repeated 'w' sound creates a soft effect."],
+          ["What does 'Puddles hold pieces of sky' suggest?","It suggests that the puddles reflect the sky, making the ordinary playground seem beautiful after the rain."],
+          ["How does the poet create a peaceful mood?","Soft words such as 'silver', 'slips' and 'whisper' create a gentle, calm feeling."]
+        ]
+      },
+      {
+        title:"Night Bus",
+        text:`The bus hums softly through the dark,
+Past sleeping shops and silent streets.
+Windows glow like little moons,
+While rain taps time against the glass.`,
+        prompts:[
+          "Find the simile.",
+          "Underline one sound image.",
+          "Which words make the setting feel quiet?",
+          "What atmosphere is created?"
+        ],
+        questions:[
+          ["What is compared to 'little moons'?","The glowing windows are compared to little moons."],
+          ["What effect does 'rain taps time' create?","It makes the rain sound rhythmic and gentle, helping create a calm night-time atmosphere."],
+          ["Which words suggest quietness?","Words such as 'softly', 'sleeping' and 'silent' create a quiet mood."]
+        ]
+      }
+    ]
+  },
+  8:{
+    terms:[
+      ["Simile","A comparison using 'like' or 'as'.","The street curled like a ribbon."],
+      ["Metaphor","A direct comparison.","Time is a thief."],
+      ["Personification","Giving human qualities to non-human things.","The city refused to sleep."],
+      ["Enjambment","A sentence continues over the end of a line without punctuation.","Used to keep ideas flowing."],
+      ["Caesura","A strong pause within a line, often shown with punctuation.","I waited — nothing came."],
+      ["Semantic Field","A group of words linked by a shared idea.","battle, weapon, attack, defend"],
+      ["Contrast","Placing opposing ideas or images together.","light and darkness"],
+      ["Repetition","Repeating words or phrases for emphasis.","Never again. Never again."]
+    ],
+    poems:[
+      {
+        title:"City Dawn",
+        text:`Before the traffic finds its voice,
+the city stretches, half-awake.
+One window burns against the gray
+while empty pavements wait below.
+
+Then engines cough.
+Doors slam.
+Morning breaks the silence open.`,
+        prompts:[
+          "Find one example of personification.",
+          "What changes between the first and second sections?",
+          "What is the effect of the short lines near the end?",
+          "Which image is most striking and why?"
+        ],
+        questions:[
+          ["How is the city personified?","The city 'stretches' and is described as 'half-awake', making it seem like a person waking from sleep."],
+          ["Why does the poet use short lines such as 'Doors slam.'?","The short lines make the pace sharper and noisier, reflecting the sudden arrival of activity."],
+          ["What contrast structures the poem?","The poem contrasts the quiet, slow city before traffic with the loud, busy city after morning begins."]
+        ]
+      },
+      {
+        title:"The Old Pitch",
+        text:`Grass pushes through the painted lines.
+The goalposts lean, tired with rust.
+Once, Saturday voices filled this field;
+now only crows applaud the wind.`,
+        prompts:[
+          "Underline an example of personification.",
+          "What contrast is created between past and present?",
+          "What does the final line suggest?",
+          "How does the poet create a sense of loss?"
+        ],
+        questions:[
+          ["What does 'goalposts lean, tired with rust' suggest?","It personifies the goalposts and suggests age, neglect and decline."],
+          ["How is the past contrasted with the present?","The past is full of 'Saturday voices', while the present is empty apart from crows and wind."],
+          ["What is the effect of 'only crows applaud the wind'?","It replaces the old cheering crowd with crows, creating a lonely and slightly sad image."]
+        ]
+      }
+    ]
+  },
+  9:{
+    terms:[
+      ["Metaphor","A direct comparison used to shape meaning.","Memory is a locked room."],
+      ["Extended Metaphor","A metaphor developed across several lines or throughout a poem.","A journey used throughout a poem to represent life."],
+      ["Personification","Giving human qualities to non-human things.","The city swallowed the road."],
+      ["Enjambment","Meaning continues beyond the end of a line.","Can create flow, speed or uncertainty."],
+      ["Caesura","A strong internal pause.","Can interrupt rhythm or emphasize a shift."],
+      ["Volta","A noticeable turn or shift in idea, mood or argument.","Often changes how we understand the poem."],
+      ["Juxtaposition","Placing contrasting ideas or images closely together.","Celebration beside grief."],
+      ["Symbolism","An object or image represents a wider idea.","Light may symbolise hope."],
+      ["Tone","The speaker's attitude toward the subject.","Bitter, reflective, admiring, detached."],
+      ["Structure","How the poem is organized and develops.","Stanzas, line lengths, shifts, endings."]
+    ],
+    poems:[
+      {
+        title:"Departure Board",
+        text:`Names flicker above the platform,
+brief promises of elsewhere.
+People gather beneath them,
+dragging cases, children, goodbyes.
+
+My train turns from DELAYED to DUE.
+
+For everyone else,
+the board is information.
+For me,
+it is a door opening.`,
+        prompts:[
+          "Identify the structural shift in the poem.",
+          "What might the departure board symbolise?",
+          "How does the poet move from a public scene to a personal one?",
+          "What is the effect of the final metaphor?"
+        ],
+        questions:[
+          ["What is significant about the shift after 'DELAYED to DUE'?","The poem moves from observing a general public scene to the speaker's personal experience, creating a clear volta."],
+          ["What does the final metaphor 'a door opening' suggest?","It suggests opportunity, change and a new beginning. The journey means more to the speaker than simple travel."],
+          ["How does structure reinforce the speaker's feelings?","The later lines become shorter and more focused, narrowing attention from the crowd to the individual speaker and emphasizing the importance of the moment."]
+        ]
+      },
+      {
+        title:"Photograph",
+        text:`You are still laughing in the picture,
+caught in a summer that no longer exists.
+The sea behind you is permanently blue;
+your hand is permanently raised.
+
+I know what happened next.
+
+The photograph does not.`,
+        prompts:[
+          "What contrast is created between the photograph and the speaker?",
+          "Why is 'permanently' repeated?",
+          "Identify the volta.",
+          "How does the final line change the tone?"
+        ],
+        questions:[
+          ["What is the effect of repeating 'permanently'?","It emphasizes how the photograph freezes one moment, even though real life continued and changed."],
+          ["Why is 'I know what happened next' important?","It marks a shift from the happy image to the speaker's private knowledge, creating tension and sadness."],
+          ["How does the final line affect the reader?","It personifies the photograph as unaware, emphasizing the contrast between the fixed image and the speaker's painful knowledge of later events."]
+        ]
+      }
+    ]
+  }
+};
+
+let currentYear=7;
+let poemIndex={7:0,8:0,9:0};
+
+function render(){
+  const d=content[currentYear];
+  const p=d.poems[poemIndex[currentYear]];
+  document.getElementById("terms").innerHTML=d.terms.map(t=>`
+    <div class="term">
+      <strong>${t[0]}</strong>
+      <div>${t[1]}<br><span style="color:#66706a;font-size:.9em"><em>Example:</em> ${t[2]}</span></div>
+    </div>`).join("");
+  document.getElementById("poemTitle").textContent=p.title;
+  document.getElementById("poemText").textContent=p.text;
+  document.getElementById("prompts").innerHTML=p.prompts.map((x,i)=>`<div class="item"><strong>${i+1}.</strong> ${x}</div>`).join("");
+  document.getElementById("questions").innerHTML=p.questions.map((q,i)=>`
+    <div class="question">
+      <strong>${i+1}. ${q[0]}</strong>
+      <div style="margin-top:10px">
+        <button class="btn secondary" onclick="toggleAnswer(${i})">Show Answer</button>
+      </div>
+      <div class="answer" id="answer-${i}">${q[1]}</div>
+    </div>`).join("");
+}
+
+function toggleAnswer(i){
+  const el=document.getElementById("answer-"+i);
+  el.style.display=el.style.display==="block"?"none":"block";
+}
+
+document.querySelectorAll(".year-btn").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    currentYear=Number(btn.dataset.year);
+    document.querySelectorAll(".year-btn").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    render();
+  });
+});
+
+document.getElementById("newPoem").addEventListener("click",()=>{
+  const d=content[currentYear].poems;
+  poemIndex[currentYear]=(poemIndex[currentYear]+1)%d.length;
+  render();
+});
+
+render();
+</script>
+</body>
+</html>

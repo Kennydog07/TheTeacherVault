@@ -1,4 +1,4 @@
-// The Teacher Vault -- GRADES 3-5 SPaG Challenge question bank.
+// The Teacher Vault -- Grades 3-5 SPaG Challenge question bank.
 // Two parts: SENTENCE_BANK (tagged sentences used to generate "identify the
 // word class" questions programmatically, guaranteeing each sentence's
 // distractors are genuinely a different word class) and QUESTION_BANK

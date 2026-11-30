@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reading Comprehension Practice | Grades 6–8 | The Teacher Vault USA</title>
+<meta name="description" content="Free Grades 6&ndash;8 reading comprehension practice — passages and questions to build reading skills for Grades 6–8 students.">
+<link rel="canonical" href="https://theteachervault.com/us/grades-6-8/reading-comprehension">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/reading-comprehension">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/revision-apps/ks3-reading-comprehension-practice">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/us/grades-6-8/reading-comprehension">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/reading-comprehension">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reading Comprehension Practice — The Teacher Vault">
+<meta property="og:description" content="Free Grades 6&ndash;8 reading comprehension practice — passages and questions to build reading skills for Grades 6–8 students.">
+<meta property="og:url" content="https://theteachervault.com/us/grades-6-8/reading-comprehension">
+<meta property="og:image" content="https://theteachervault.com/images/ks3-reading-comprehension-practice.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reading Comprehension Practice — The Teacher Vault">
+<meta name="twitter:description" content="Free Grades 6&ndash;8 reading comprehension practice — passages and questions to build reading skills for Grades 6–8 students.">
+<meta name="twitter:image" content="https://theteachervault.com/images/ks3-reading-comprehension-practice.jpg">
+<style>
+  :root{
+    --tv-green-dark:#16302a;
+    --tv-green:#1f4a3a;
+    --tv-green-mid:#28624c;
+    --tv-gold:#c9a24b;
+    --tv-cream:#faf7f0;
+    --tv-paper:#ffffff;
+    --tv-ink:#232323;
+    --tv-muted:#5a6a63;
+    --tv-border:#dfe3de;
+    --tv-correct:#1e7d3c;
+    --tv-correct-bg:#e8f6ec;
+    --tv-wrong:#a4302b;
+    --tv-wrong-bg:#fbeceb;
+    --tv-focus:#2b6cb0;
+    --text-scale:1;
+    --radius:10px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:"Segoe UI", Verdana, Arial, sans-serif;
+    background:var(--tv-cream);
+    color:var(--tv-ink);
+    line-height:1.5;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  #appRoot{flex:1;display:flex;flex-direction:column;}
+  a{color:var(--tv-green-mid);}
+  button{font-family:inherit;cursor:pointer;}
+  button:focus-visible, a:focus-visible, [tabindex]:focus-visible{outline:3px solid var(--tv-focus);outline-offset:2px;}
+
+  /* ---------- Header / Branding ---------- */
+  header.brand{
+    background:linear-gradient(135deg,var(--tv-green-dark),var(--tv-green) 60%,var(--tv-green-mid));
+    color:#fff;
+    padding:1.1rem 1.5rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    flex-wrap:wrap;
+    border-bottom:4px solid var(--tv-gold);
+  }
+  .brand-mark{display:flex;align-items:center;gap:.75rem;}
+  .brand-badge{
+    width:64px;height:64px;border-radius:9px;
+    overflow:hidden;
+    flex-shrink:0;
+    box-shadow:0 2px 8px rgba(0,0,0,.22);
+    background:var(--tv-green-dark);
+  }
+  .brand-badge img{
+    width:100%;height:100%;object-fit:cover;display:block;
+  }
+  .brand-text .brand-name{
+    font-size:1.25rem;font-weight:700;letter-spacing:.5px;
+    text-transform:uppercase;
+  }
+  .brand-text .brand-tag{font-size:.8rem;color:#e4ddc9;}
+  .brand-page-title{font-size:1rem;font-weight:600;color:#f3efe0;text-align:right;}
+
+  /* ---------- Layout helpers ---------- */
+  main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:1.5rem;}
+  .screen{display:none;}
+  .screen.active{display:block;}
+
+  footer.site-footer{
+    background:var(--tv-green-dark);
+    color:#e9e5d6;
+    text-align:center;
+    padding:.9rem 1rem;
+    font-size:.85rem;
+  }
+
+  /* ---------- Title screen ---------- */
+  .title-card{
+    background:var(--tv-paper);
+    border:1px solid var(--tv-border);
+    border-radius:var(--radius);
+    padding:2.2rem 2rem;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(22,48,42,0.06);
+  }
+  .title-card h1{margin:.2rem 0 .4rem;font-size:1.9rem;color:var(--tv-green-dark);}
+  .title-card p.lead{color:var(--tv-muted);max-width:640px;margin:0 auto 1.6rem;font-size:1.02rem;}
+  .year-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1rem;
+    max-width:820px;
+    margin:0 auto;
+  }
+  .year-btn{
+    background:var(--tv-paper);
+    border:2px solid var(--tv-green);
+    border-radius:var(--radius);
+    padding:1.4rem 1rem;
+    color:var(--tv-green-dark);
+    text-align:left;
+    transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .year-btn:hover{background:#f1f7f3;box-shadow:0 4px 14px rgba(22,48,42,.12);transform:translateY(-2px);}
+  .year-btn .yb-title{font-size:1.25rem;font-weight:700;margin-bottom:.25rem;}
+  .year-btn .yb-sub{font-size:.85rem;color:var(--tv-muted);}
+  .about-box{
+    margin-top:2rem;text-align:left;background:#f4f1e6;border:1px solid #e7e0c9;
+    border-radius:var(--radius);padding:1rem 1.2rem;font-size:.88rem;color:#4a4534;
+  }
+
+  /* ---------- Passage list screen ---------- */
+  .list-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem;margin-bottom:1.25rem;}
+  .list-header h2{margin:0;color:var(--tv-green-dark);}
+  .back-link{background:none;border:none;color:var(--tv-green-mid);font-weight:600;padding:.4rem .2rem;}
+  .back-link:hover{text-decoration:underline;}
+  .passage-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;
+  }
+  .passage-card{
+    background:var(--tv-paper);border:1px solid var(--tv-border);border-radius:var(--radius);
+    padding:1.1rem 1.15rem;text-align:left;box-shadow:0 1px 4px rgba(0,0,0,.04);
+    transition:box-shadow .12s ease, transform .12s ease;
+  }
+  .passage-card:hover{box-shadow:0 5px 16px rgba(22,48,42,.13);transform:translateY(-2px);}
+  .genre-pill{
+    display:inline-block;background:#eef4ee;color:var(--tv-green);border:1px solid #cfe0d3;
+    font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.4px;
+    padding:.2rem .55rem;border-radius:20px;margin-bottom:.55rem;
+  }
+  .passage-card h3{margin:.1rem 0 .35rem;font-size:1.08rem;color:var(--tv-ink);}
+  .passage-card .meta{font-size:.8rem;color:var(--tv-muted);}
+
+  /* ---------- Activity screen ---------- */
+  .toolbar{
+    display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;
+    background:var(--tv-paper);border:1px solid var(--tv-border);border-radius:var(--radius);
+    padding:.75rem 1rem;margin-bottom:1.1rem;
+  }
+  .toolbar .tb-title{flex:1 1 260px;min-width:180px;}
+  .toolbar .tb-title h2{margin:0 0 .15rem;font-size:1.15rem;color:var(--tv-green-dark);}
+  .toolbar .tb-title .meta{font-size:.78rem;color:var(--tv-muted);}
+  .btn{
+    border-radius:7px;border:1px solid var(--tv-green);background:var(--tv-green);color:#fff;
+    padding:.5rem .8rem;font-size:.85rem;font-weight:600;white-space:nowrap;
+  }
+  .btn:hover{background:var(--tv-green-mid);}
+  .btn:disabled{opacity:.45;cursor:not-allowed;}
+  .btn.outline{background:#fff;color:var(--tv-green);}
+  .btn.outline:hover{background:#eef4ee;}
+  .btn.gold{background:var(--tv-gold);border-color:var(--tv-gold);color:#2b2405;}
+  .btn.gold:hover{background:#b8933c;}
+  .btn.small{padding:.32rem .55rem;font-size:.78rem;}
+  .icon-btn-group{display:inline-flex;border:1px solid var(--tv-green);border-radius:7px;overflow:hidden;}
+  .icon-btn-group button{border:none;background:#fff;color:var(--tv-green);padding:.45rem .65rem;font-weight:700;}
+  .icon-btn-group button:hover{background:#eef4ee;}
+  .icon-btn-group button + button{border-left:1px solid var(--tv-green);}
+
+  .activity-layout{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;align-items:start;}
+  @media (max-width:900px){.activity-layout{grid-template-columns:1fr;}}
+
+  .passage-panel{
+    background:var(--tv-paper);border:1px solid var(--tv-border);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;
+  }
+  @media (max-width:900px){.passage-panel{position:static;max-height:none;}}
+  .passage-panel .genre-pill{margin-bottom:.6rem;}
+  .passage-panel h3{margin:.1rem 0 .8rem;color:var(--tv-green-dark);font-size:1.3rem;}
+  .passage-text{font-size:calc(1rem * var(--text-scale));line-height:1.7;color:#2a2a2a;white-space:pre-line;}
+  .passage-text p{margin:0 0 1em;}
+
+  .questions-panel{display:flex;flex-direction:column;gap:1rem;}
+  .q-card{
+    background:var(--tv-paper);border:1px solid var(--tv-border);border-radius:var(--radius);
+    padding:1.05rem 1.15rem;font-size:calc(1rem * var(--text-scale));
+  }
+  .q-head{display:flex;align-items:baseline;gap:.55rem;margin-bottom:.5rem;flex-wrap:wrap;}
+  .q-num{font-weight:800;color:var(--tv-green-dark);font-size:1.02em;}
+  .skill-pill{
+    background:#f4f1e6;color:#6b5f2f;border:1px solid #e2d9b4;font-size:.68rem;font-weight:700;
+    text-transform:uppercase;letter-spacing:.3px;padding:.15rem .5rem;border-radius:20px;
+  }
+  .q-text{margin:.15rem 0 .75rem;font-weight:600;}
+  .options{display:flex;flex-direction:column;gap:.45rem;margin-bottom:.6rem;}
+  .opt-btn{
+    text-align:left;border:1px solid var(--tv-border);background:#fff;border-radius:7px;
+    padding:.55rem .75rem;font-size:.95em;color:var(--tv-ink);
+  }
+  .opt-btn:hover{border-color:var(--tv-green);background:#f6faf7;}
+  .opt-btn.selected{border-color:var(--tv-green);background:#eef4ee;}
+  .opt-btn.correct{border-color:var(--tv-correct);background:var(--tv-correct-bg);color:var(--tv-correct);font-weight:700;}
+  .opt-btn.wrong{border-color:var(--tv-wrong);background:var(--tv-wrong-bg);color:var(--tv-wrong);}
+  .feedback{font-size:.88em;font-weight:700;padding:.4rem .6rem;border-radius:6px;margin:.4rem 0;display:none;}
+  .feedback.show{display:block;}
+  .feedback.ok{background:var(--tv-correct-bg);color:var(--tv-correct);}
+  .feedback.no{background:var(--tv-wrong-bg);color:var(--tv-wrong);}
+  .explain{font-size:.86em;color:var(--tv-muted);background:#f7f6f0;border:1px dashed var(--tv-border);border-radius:6px;padding:.55rem .7rem;margin-top:.4rem;display:none;}
+  .explain.show{display:block;}
+  textarea.pupil-answer{
+    width:100%;min-height:70px;border:1px solid var(--tv-border);border-radius:7px;padding:.55rem;
+    font-family:inherit;font-size:.95em;resize:vertical;margin-bottom:.55rem;
+  }
+  .row-btns{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+  .self-mark{display:none;gap:.5rem;margin-top:.55rem;flex-wrap:wrap;}
+  .self-mark.show{display:flex;}
+  .self-mark button{border-radius:6px;padding:.4rem .65rem;font-size:.82em;font-weight:700;}
+  .sm-right{border:1px solid var(--tv-correct);background:#fff;color:var(--tv-correct);}
+  .sm-right.active{background:var(--tv-correct);color:#fff;}
+  .sm-wrong{border:1px solid var(--tv-wrong);background:#fff;color:var(--tv-wrong);}
+  .sm-wrong.active{background:var(--tv-wrong);color:#fff;}
+  .tf-row{display:flex;gap:.6rem;margin-bottom:.6rem;}
+  .tf-row .opt-btn{flex:1;text-align:center;font-weight:700;}
+
+  .score-panel{
+    background:var(--tv-green-dark);color:#fff;border-radius:var(--radius);
+    padding:1.1rem 1.2rem;position:sticky;bottom:0;
+  }
+  .score-panel h3{margin:0 0 .35rem;font-size:1.1rem;color:#fff;}
+  .score-panel .score-big{font-size:1.6rem;font-weight:800;color:var(--tv-gold);}
+  .score-panel .review-list{font-size:.85rem;margin-top:.5rem;color:#e9e5d6;}
+  .review-chip{
+    display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
+    color:#fff;border-radius:20px;padding:.15rem .55rem;margin:.15rem .25rem .15rem 0;font-size:.78rem;
+    text-decoration:none;cursor:pointer;
+  }
+  .review-chip:hover{background:rgba(255,255,255,.25);}
+
+  .nametag{margin-top:.35rem;font-size:.85rem;color:#dfe6e1;}
+
+  /* ---------- Print area (hidden on screen) ---------- */
+  #printArea{display:none;}
+
+  @media print{
+    #appRoot{display:none !important;}
+    #printArea{display:block !important;}
+    body{background:#fff;}
+    .print-page{padding:0;}
+    .print-header{border-bottom:2px solid #16302a;padding-bottom:.5rem;margin-bottom:1rem;}
+    .print-header .p-brand{font-weight:800;letter-spacing:.5px;color:#16302a;font-size:1rem;text-transform:uppercase;}
+    .print-header h1{margin:.2rem 0;font-size:1.3rem;color:#16302a;}
+    .print-fields{display:flex;gap:2rem;font-size:.92rem;margin:.6rem 0 1rem;}
+    .print-fields span{border-bottom:1px solid #333;display:inline-block;min-width:140px;}
+    .print-passage{font-size:.98rem;line-height:1.55;white-space:pre-line;margin-bottom:1.1rem;}
+    .print-q{margin-bottom:.85rem;page-break-inside:avoid;}
+    .print-q .pq-head{font-weight:700;margin-bottom:.2rem;}
+    .print-q .pq-skill{font-size:.72rem;text-transform:uppercase;color:#555;font-weight:700;margin-left:.4rem;}
+    .print-q ul{margin:.2rem 0 .3rem;padding-left:1.2rem;}
+    .print-answer{color:#16302a;font-weight:700;font-size:.9rem;margin-top:.2rem;background:#f2f6f2;padding:.3rem .5rem;border-left:3px solid #16302a;}
+    .print-line{border-bottom:1px solid #999;display:block;height:1.1rem;margin:.25rem 0;}
+  }
+</style>
+<style>/* chalk-print-button-standalone-css: self-contained styles for pages that don't load the sitewide styles.css */
+.chalk-print-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 12px 22px; border: none; border-radius: 10px; cursor: pointer;
+  font-family: 'Permanent Marker', cursive, sans-serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  color: #f5f2e8;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 35%),
+    linear-gradient(180deg, #726755 0%, #726755 22%, #5f564a 26%, #4a4238 60%, #332d26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.12) inset, 0 -3px 6px rgba(0,0,0,0.35) inset,
+    0 6px 0 #332d26, 0 10px 16px rgba(0,0,0,0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+.chalk-print-button::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: 4px; height: 6px; border-radius: 999px;
+  background: rgba(245,242,232,0.28); filter: blur(1px); pointer-events: none;
+}
+.chalk-print-button__icon { font-size: 1.1em; line-height: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+.chalk-print-button__label { font-weight: 400; text-transform: uppercase; }
+.chalk-print-button:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 1px 0 rgba(255,255,255,0.14) inset, 0 -3px 6px rgba(0,0,0,0.35) inset, 0 8px 0 #332d26, 0 14px 20px rgba(0,0,0,0.5); }
+.chalk-print-button:active { transform: translateY(3px) rotate(0deg); box-shadow: 0 1px 0 rgba(255,255,255,0.1) inset, 0 -2px 4px rgba(0,0,0,0.35) inset, 0 2px 0 #332d26, 0 3px 6px rgba(0,0,0,0.4); }
+.chalk-print-button:focus-visible { outline: 3px solid #e2c680; outline-offset: 3px; }
+.chalk-print-button--wide { padding-left: 30px; padding-right: 30px; }
+@media (prefers-reduced-motion: reduce) { .chalk-print-button { transition: none; } .chalk-print-button:hover, .chalk-print-button:active { transform: none; } }
+@media print { .chalk-print-button { display: none !important; } }
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<nav class="us-bar" aria-label="The Teacher Vault USA" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(16px,3vw);background:#40111d;color:#f5f2e8;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><a href="/us/" style="color:#f5f2e8;text-decoration:none;">The Teacher Vault <span style="color:#e2c680;">USA</span></a><span aria-hidden="true" style="opacity:.5;">/</span><a href="/us/grades-6-8/" style="color:#e2c680;">Grades 6&ndash;8</a><a href="/revision-apps/ks3-reading-comprehension-practice" data-tv-region="uk" style="margin-left:auto;color:#f5f2e8;opacity:.85;">Switch to UK</a></nav>
+
+<div id="appRoot">
+  <header class="brand">
+    <div class="brand-mark">
+      <div class="brand-badge"><img src="/images/logo.png" alt="The Teacher Vault logo"></div>
+      <div class="brand-text">
+        <div class="brand-name">The Teacher Vault</div>
+        <div class="brand-tag">Practical tools and resources for teachers and students</div>
+      </div>
+    </div>
+    <div class="brand-page-title">Grades 6&ndash;8 Reading Comprehension Practice</div>
+  </header>
+
+  <main>
+
+    <!-- ===================== SCREEN 1: TITLE ===================== -->
+    <section id="screen-title" class="screen active">
+      <div class="title-card">
+        <h1>Reading Comprehension Practice</h1>
+        <p class="lead">Ten original passages with comprehension questions covering retrieval, inference, vocabulary, evidence selection and writer's methods. Choose a grade group to begin.</p>
+        <div class="year-grid">
+          <button class="year-btn" onclick="goToYear(7)">
+            <div class="yb-title">Grade 6</div>
+            <div class="yb-sub">3 passages · fiction, non-fiction &amp; mystery</div>
+          </button>
+          <button class="year-btn" onclick="goToYear(8)">
+            <div class="yb-title">Grade 7</div>
+            <div class="yb-sub">3 passages · fiction, biography &amp; persuasive</div>
+          </button>
+          <button class="year-btn" onclick="goToYear(9)">
+            <div class="yb-title">Grade 8</div>
+            <div class="yb-sub">4 passages · fiction, non-fiction, adventure &amp; persuasive</div>
+          </button>
+        </div>
+        <div class="about-box">
+          Each passage takes around 10–15 minutes to complete and includes 8 questions with instant feedback, model answers and a printable worksheet. This resource works entirely offline once downloaded — no accounts, no personal data is stored, and nothing is sent anywhere.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SCREEN 2: PASSAGE LIST ===================== -->
+    <section id="screen-list" class="screen">
+      <div class="list-header">
+        <button class="back-link" onclick="goToTitle()">◀ Back to Grades</button>
+        <h2 id="listYearTitle">Grade 6 Passages</h2>
+        <span></span>
+      </div>
+      <div id="passageGrid" class="passage-grid"></div>
+    </section>
+
+    <!-- ===================== SCREEN 3: ACTIVITY ===================== -->
+    <section id="screen-activity" class="screen">
+      <div class="toolbar">
+        <div class="tb-title">
+          <h2 id="actTitle">Passage title</h2>
+          <div class="meta" id="actMeta">Genre · Grade</div>
+        </div>
+        <div class="icon-btn-group" aria-label="Text size controls">
+          <button onclick="changeTextSize(-1)" title="Decrease text size" aria-label="Decrease text size">A−</button>
+          <button onclick="changeTextSize(1)" title="Increase text size" aria-label="Increase text size">A+</button>
+        </div>
+        <button class="btn outline small" id="btnPrev" onclick="navPassage(-1)">◀ Previous Passage</button>
+        <button class="btn outline small" id="btnNext" onclick="navPassage(1)">Next Passage ▶</button>
+        <button class="btn outline small" onclick="goToList()">Choose Another</button>
+        <button class="chalk-print-button" data-print-btn onclick="printSheet(false)" aria-label="Print worksheet without answers"><span class="chalk-print-button__icon" aria-hidden="true">🖨️</span><span class="chalk-print-button__label">Print Worksheet</span></button>
+        <button class="chalk-print-button" data-print-btn onclick="printSheet(true)" aria-label="Print answer sheet"><span class="chalk-print-button__icon" aria-hidden="true">🖨️</span><span class="chalk-print-button__label">Print Answer Sheet</span></button>
+      </div>
+
+      <div class="activity-layout">
+        <div class="passage-panel">
+          <span class="genre-pill" id="actGenrePill">Genre</span>
+          <h3 id="actPassageTitle">Title</h3>
+          <div class="passage-text" id="actPassageText"></div>
+        </div>
+
+        <div class="questions-panel" id="questionsPanel">
+          <!-- questions injected here -->
+        </div>
+      </div>
+
+      <div class="score-panel" style="margin-top:1.3rem;">
+        <h3>Your Progress</h3>
+        <div>Score: <span class="score-big" id="scoreDisplay">0 / 8</span></div>
+        <div class="review-list" id="reviewList"></div>
+      </div>
+    </section>
+
+  <section style="margin:24px 0;padding:20px;border-radius:16px;background:#fff;border:1px solid #ddd8cc;color:#1f2933;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><h2 style="margin:0 0 8px;color:#5c1a2b;">For parents &amp; teachers</h2><p style="margin:0 0 8px;"><strong>Standards:</strong> RL.6.1&ndash;RL.8.3 and RI.6.1&ndash;RI.8.3 (evidence, central ideas, analysis), L.6.4&ndash;L.8.4 (vocabulary in context).</p><p style="margin:0 0 8px;"><strong>Grade levels:</strong> choose Grade 6, Grade 7 or Grade 8 at the top of the page. Science uses metric units, as US science classes do.</p><p style="margin:0;"><a href="/us/grades-6-8/" style="color:#5c1a2b;font-weight:700;">More Grades 6&ndash;8 practice &rarr;</a></p></section>
+</main>
+
+  <footer class="site-footer">The Teacher Vault — Practical tools and resources for teachers and students</footer>
+</div>
+
+<!-- ===================== PRINT AREA ===================== -->
+<div id="printArea"></div>
+
+<script>
+/* =========================================================================
+   DATA: 10 original passages, 8 questions each.
+   kind: 'mcq' | 'tf' | 'short'  (controls interaction)
+   skill: display label (Retrieval / Inference / Vocabulary / Evidence / Writer's Methods / Summary)
+   ========================================================================= */
+const PASSAGES = [
+
+// ---------------------------------------------------------------- YEAR 7
+{
+  id:'y7-lighthouse', year:7, genre:"Adventure Fiction",
+  title:"The Lighthouse Keeper's Secret",
+  text:`Maya had lived on the island of Gray Point for three years, but she had never been allowed inside the old lighthouse. Her grandfather kept the door locked with a heavy iron key that hung from his belt, and whenever she asked about it, he simply said, "Some things are best left where they are."
+
+One stormy evening, when the wind howled around the cottage and rain hammered against the windows, Grandfather did not come home for supper. Maya waited an hour, then two, growing more worried with every passing minute. When she finally pulled on her coat and stepped outside, she saw a faint light flickering at the top of the lighthouse — a light that should not have been there, because the lighthouse had not worked in decades.
+
+Her heart pounding, Maya crossed the rocky path toward the tower. The door, usually locked tight, stood open, swinging on its hinges in the wind. She hesitated only a moment before climbing the spiral staircase, her hand trailing along the cold stone wall. Near the top, she found her grandfather kneeling beside an old wooden chest, surrounded by yellowed letters and a cracked photograph.
+
+"I should have shown you sooner," he said quietly, not turning around. "This was your grandmother's. She was the lighthouse keeper here, long before you were born, and long before the automatic light replaced her." He lifted the photograph with trembling hands. "I come here every year on this date. I suppose I never wanted to share the memory with anyone — not even you."
+
+Maya sat down beside him on the dusty floorboards. Outside, the storm was beginning to ease, and the strange light above them flickered one last time before going dark. For the first time, she understood that the lighthouse had never been locked to keep her out. It had been locked to keep something precious safe.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"Who was the lighthouse keeper before the automatic light replaced her?",
+      options:["Maya's grandfather","Maya's grandmother","Maya herself","A stranger from the village"], correct:1,
+      explain:"The grandfather explains: \"She was the lighthouse keeper here, long before you were born... This was your grandmother's.\""},
+    {kind:'tf', skill:'Retrieval', text:"The lighthouse had been in working order for many years before this stormy evening.",
+      correct:false, explain:"The text states the light 'should not have been there, because the lighthouse had not worked in decades.'"},
+    {kind:'short', skill:'Retrieval', text:"Why did Maya go outside during the storm?",
+      model:"Because her grandfather had not come home for supper and she became worried about him."},
+    {kind:'mcq', skill:'Vocabulary', text:"In \"her hand trailing along the cold stone wall,\" what does trailing most likely mean?",
+      options:["slipping suddenly","dragging or moving lightly across a surface","banging loudly","pulling sharply away"], correct:1,
+      explain:"'Trailing' here means moving slowly and lightly across a surface, matching Maya's careful climb up the dark staircase."},
+    {kind:'short', skill:'Inference', text:"What can you infer about how Maya feels when she first sees the light in the lighthouse?",
+      model:"She feels frightened and uneasy — her 'heart pounding' and the description of a light 'that should not have been there' suggest fear and confusion."},
+    {kind:'mcq', skill:'Inference', text:"Why do you think the grandfather never told Maya about the lighthouse before?",
+      options:["He had simply forgotten about it","He wanted to keep the memory of Maya's grandmother private","The village council told him to keep it secret","He didn't think Maya would be interested"], correct:1,
+      explain:"This is supported by his words: \"I suppose I never wanted to share the memory with anyone — not even you.\""},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best shows that the lighthouse held deep emotional importance for the grandfather?",
+      options:["\"Some things are best left where they are.\"","\"I come here every year on this date.\"","\"The door, usually locked tight, stood open.\"","\"Maya had lived on the island of Gray Point for three years.\""], correct:1,
+      explain:"Returning every year on a specific date shows a private ritual of remembrance, revealing how emotionally significant the lighthouse is to him."},
+    {kind:'tf', skill:'Retrieval', text:"By the end of the passage, Maya believes the lighthouse was locked simply to keep her out.",
+      correct:false, explain:"The final line states she understood 'the lighthouse had never been locked to keep her out. It had been locked to keep something precious safe.'"}
+  ]
+},
+
+{
+  id:'y7-ants', year:7, genre:"Non-Fiction",
+  title:"Amazing Ants",
+  text:`Ants are among the most successful creatures on Earth. Scientists estimate that there are over twenty thousand different species of ant, living on every continent except Antarctica. Despite being tiny, ants are famous for their incredible strength: a single ant can carry an object up to fifty times its own body weight. If a human had the same relative strength, they could lift a car above their head with ease.
+
+One of the most remarkable things about ants is the way they work together. Each ant colony is a highly organized society, usually led by a queen whose only job is to lay eggs. Worker ants, which are all female, spend their lives building tunnels, searching for food, and protecting the nest. Male ants have a much simpler role: they exist mainly to mate with a queen, after which most of them die within days.
+
+Ants communicate using chemicals called pheromones. When a worker ant discovers a source of food, it leaves an invisible trail of pheromones on its way back to the nest. Other ants can detect this scent and follow the same path, which is why you often see ants moving in a neat line toward a picnic or a dropped cookie. If the food runs out, the trail eventually fades, and the ants stop following it.
+
+Perhaps the most surprising fact of all is that ants have existed for over one hundred million years — long before humans appeared on Earth. During that time, they have survived ice ages, volcanic eruptions and the extinction of the dinosaurs. Their success comes not from size or speed, but from cooperation. A single ant achieves very little on its own; a colony of thousands can build complex nests, farm fungus for food, and even go to war with rival colonies.
+
+Next time you see a line of ants crossing a sidewalk, remember that you are watching one of nature's oldest and most effective teams at work.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"According to the text, how many times its own body weight can an ant carry?",
+      options:["5 times","20 times","50 times","100 times"], correct:2,
+      explain:"The passage states: \"a single ant can carry an object up to fifty times its own body weight.\""},
+    {kind:'tf', skill:'Retrieval', text:"Ants have existed on Earth for longer than humans have.",
+      correct:true, explain:"The text says ants have existed 'for over one hundred million years — long before humans appeared on Earth.'"},
+    {kind:'short', skill:'Retrieval', text:"What is the queen ant's main job in the colony?",
+      model:"To lay eggs."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does the word pheromones mean, based on how it is used in the passage?",
+      options:["Tiny insects that live underground","Chemical scents used by ants to communicate","A type of food ants eat","Underground tunnels built by ants"], correct:1,
+      explain:"The text explains that ants \"communicate using chemicals called pheromones,\" leaving an invisible scent trail for others to follow."},
+    {kind:'short', skill:'Inference', text:"Why do ants stop following a scent trail once the food source runs out?",
+      model:"Because the pheromone trail fades over time when it is no longer being renewed, so there is nothing left for other ants to detect and follow."},
+    {kind:'mcq', skill:'Evidence', text:"Which sentence best supports the idea that ants survive through teamwork rather than individual ability?",
+      options:["\"Ants communicate using chemicals called pheromones.\"","\"A single ant achieves very little on its own; a colony of thousands can build complex nests...\"","\"Male ants have a much simpler role.\"","\"Ants are among the most successful creatures on Earth.\""], correct:1,
+      explain:"This sentence directly contrasts an individual ant's limited ability with what a cooperating colony can achieve."},
+    {kind:'mcq', skill:"Writer's Methods", text:"What is the writer's main purpose in this passage?",
+      options:["To persuade readers to avoid ants","To inform readers about ants' abilities and behavior","To tell an entertaining story about a single ant","To compare ants with other insects in detail"], correct:1,
+      explain:"The passage presents facts and explanations about ant behavior and biology, which is typical of an informative non-fiction text."},
+    {kind:'tf', skill:'Retrieval', text:"Male ants typically live for many years after mating.",
+      correct:false, explain:"The text states that after mating, 'most of them die within days.'"}
+  ]
+},
+
+{
+  id:'y7-willow', year:7, genre:"Mystery",
+  title:"The Mystery of Willow Cottage",
+  text:`Every villager knew that Willow Cottage had stood empty for as long as anyone could remember. Its windows were gray with dust, its garden overgrown with brambles, and its front gate hung crookedly on a single rusted hinge. Children dared each other to knock on the door, but nobody had ever been brave enough to actually try the handle.
+
+Tom had lived opposite the cottage his whole life, and he had grown used to its silence. That was why, on a quiet Tuesday afternoon, he was so surprised to see smoke curling from the chimney. He watched for a moment, certain his eyes were playing tricks on him, before running to fetch his sister, Priya.
+
+"It can't be smoke," Priya said, squinting across the road. "Nobody's lived there for fifty years."
+
+But the thin gray trail kept rising steadily into the sky, and as the two of them crept closer, they noticed something else: fresh footprints in the mud near the gate, far too small to belong to an adult. The curtains, once hanging in tatters, had been replaced with plain white cloth, drawn tightly shut.
+
+Tom reached out and knocked twice. For a long moment, nothing happened. Then, slowly, the door creaked open, revealing a girl about their own age, her clothes patched but clean, her eyes wary.
+
+"You shouldn't be here," she whispered, glancing nervously over her shoulder. "If he finds out I let anyone see me—" She stopped abruptly, as though she had already said too much.
+
+"Who's 'he'?" Priya asked gently. "Are you alright?"
+
+The girl opened her mouth to answer, but a floorboard creaked somewhere deep inside the cottage. Her face turned pale, and without another word, she shut the door firmly, leaving Tom and Priya standing on the step, staring at each other in stunned silence.
+
+"We have to find out what's going on in there," Tom said quietly. Priya nodded, her eyes still fixed on the darkened windows above.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"What first made Tom suspicious that something had changed at Willow Cottage?",
+      options:["The gate was open","He saw smoke from the chimney","He heard a scream","The girl called out his name"], correct:1,
+      explain:"He was \"surprised to see smoke curling from the chimney.\""},
+    {kind:'tf', skill:'Inference', text:"The girl who answered the door seemed happy and relaxed.",
+      correct:false, explain:"She is described as having 'wary' eyes and whispering nervously — the opposite of happy and relaxed."},
+    {kind:'short', skill:'Retrieval', text:"Besides the smoke, what evidence suggested someone was now living in the cottage?",
+      model:"Fresh, small footprints were found in the mud near the gate, and the old tattered curtains had been replaced with new white cloth."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does wary mean, as used to describe the girl's eyes?",
+      options:["Excited and eager","Cautious, as if expecting danger","Angry and aggressive","Confused and sleepy"], correct:1,
+      explain:"'Wary' means cautious or watchful, fitting the girl's nervous, guarded behavior."},
+    {kind:'short', skill:'Inference', text:"What can you infer about the girl's life inside the cottage, based on her words and behavior?",
+      model:"She seems frightened of someone referred to as 'he' and may be hidden away or controlled; her secrecy and fear suggest her situation is unsafe or troubling."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best shows that the girl feels she is in danger?",
+      options:["\"her clothes patched but clean\"","\"If he finds out I let anyone see me—\"","\"smoke curling from the chimney\"","\"the front gate hung crookedly\""], correct:1,
+      explain:"This unfinished, fearful sentence directly reveals her fear of being discovered by someone she is afraid of."},
+    {kind:'mcq', skill:"Writer's Methods", text:"What technique does the writer use at the end of the passage to create tension?",
+      options:["A happy, clear resolution","A detailed description of the weather","An abrupt interruption and cliffhanger ending","A flashback to Tom's childhood"], correct:2,
+      explain:"The door shutting suddenly, with the mystery unresolved, is a classic cliffhanger technique that leaves the reader wanting more."},
+    {kind:'tf', skill:'Retrieval', text:"Tom and Priya decide to ignore what they have seen and go home.",
+      correct:false, explain:"The passage ends with Tom saying, \"We have to find out what's going on in there,\" showing they intend to investigate further."}
+  ]
+},
+
+// ---------------------------------------------------------------- YEAR 8
+{
+  id:'y8-newboy', year:8, genre:"Fiction",
+  title:"The New Boy",
+  text:`Daniel stood at the edge of the playground, his new school sweater still stiff and unfamiliar, watching groups of students he didn't recognize laughing together in the September sunshine. He had moved schools twice in the last three years, and each time the same knot of dread settled in his stomach on the first day.
+
+"You're new, aren't you?" a voice said. Daniel turned to find a boy about his own age, hands in his pockets, regarding him with open curiosity rather than the wary suspicion Daniel had grown used to.
+
+"Yeah. Daniel." He offered a small, uncertain smile.
+
+"I'm Ola. You can sit with us at lunch if you want — nobody bites, mostly." Ola grinned, and something in Daniel's chest, tight since he'd walked through the gates that morning, loosened slightly.
+
+Lunch, however, brought a fresh test. Daniel sat awkwardly at the edge of a table crowded with unfamiliar faces, saying little, watching how the others spoke to one another, searching for the invisible rules that seemed to govern every new place he arrived at. When a boy called Marcus made a joke at his expense — something about his accent — Daniel felt his face burn and said nothing, staring hard at his tray.
+
+It was Ola who spoke first. "Leave it out, Marcus. He's been here five minutes." The words were light, almost teasing, but they landed exactly where they needed to. Marcus shrugged and let the subject drop, and the conversation moved on as though nothing had happened at all.
+
+Later, walking home alone, Daniel found himself thinking about the small moment more than anything else that had happened that day — not because it had been dramatic, but because nobody had ever stood up for him quite like that before. He didn't know yet whether he and Ola would become real friends, but for the first time in a long while, he allowed himself to imagine that this school might actually be different.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"How many times had Daniel moved schools before this one?",
+      options:["Once","Twice","Three times","He had never moved schools before"], correct:1,
+      explain:"The text states he \"had moved schools twice in the last three years.\""},
+    {kind:'tf', skill:'Inference', text:"Daniel felt completely comfortable and confident on his first day.",
+      correct:false, explain:"The passage describes 'the same knot of dread' settling in his stomach, showing he felt anxious, not confident."},
+    {kind:'short', skill:'Retrieval', text:"What did Marcus do that upset Daniel at lunch?",
+      model:"He made a joke mocking Daniel's accent in front of the other students at the table."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does the phrase \"something...loosened slightly\" suggest about Daniel's feelings after speaking to Ola?",
+      options:["He felt more anxious than before","He felt a little more relaxed and relieved","He felt suddenly angry","He felt bored by the conversation"], correct:1,
+      explain:"'Loosened' suggests the tightness of his anxiety easing slightly, meaning he felt a little more at ease."},
+    {kind:'short', skill:'Inference', text:"What can you infer about Ola's character from how he treats Daniel and Marcus?",
+      model:"Ola seems kind, confident and fair — he welcomes Daniel without judgement and is willing to gently stand up to Marcus, suggesting he is socially secure and well-liked."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best shows that Daniel has had difficult experiences at previous schools?",
+      options:["\"You're new, aren't you?\"","\"the wary suspicion Daniel had grown used to\"","\"Ola grinned\"","\"walking home alone\""], correct:1,
+      explain:"This phrase shows Daniel expected suspicion from new classmates, implying past experiences that were not welcoming."},
+    {kind:'mcq', skill:'Inference', text:"Why does the moment with Marcus mean more to Daniel than anything else that happened that day?",
+      options:["Because Marcus apologized to him afterward","Because it was the first time someone had defended him like that","Because his parents saw it happen","Because it happened during an important lesson"], correct:1,
+      explain:"The text explains it mattered because \"nobody had ever stood up for him quite like that before.\""},
+    {kind:'tf', skill:'Retrieval', text:"By the end of the passage, Daniel is certain that he and Ola will become close friends.",
+      correct:false, explain:"The text says, \"He didn't know yet whether he and Ola would become real friends,\" showing this is still uncertain."}
+  ]
+},
+
+{
+  id:'y8-aviator', year:8, genre:"Biography",
+  title:"Against All Odds",
+  text:`Eleanor Marsh was born in 1899 in a small fishing village on the Yorkshire coast, the youngest of six children in a family with little money and even less time for daydreams. From an early age, however, Eleanor was fascinated by the gulls that wheeled above the harbor, and she often told her mother that one day she, too, would learn to fly.
+
+At the time, this seemed an impossible ambition. Airplanes were still a novelty, dangerous and expensive, and flying was considered entirely unsuitable for a young woman from a working family. Eleanor left school at fourteen to work in a textile mill, spending long hours at the loom, but she saved every spare penny toward flying lessons she was not even sure she would ever be allowed to take.
+
+Her chance came in 1919, when a traveling aviator offered short flights to the public at a local fair. Eleanor spent almost all her savings on a single five-minute flight — and from the moment the airplane left the ground, she knew her life had changed. She badgered the pilot with questions until, half amused and half impressed by her persistence, he agreed to teach her.
+
+Eleanor trained in secret for two years, telling her family she was working extra shifts at the mill. She earned her pilot's license in 1922, becoming one of the first women in the region to do so. Newspapers at the time were sceptical, often more interested in her appearance than her skill, but Eleanor ignored the criticism and went on to compete in air races across the country, setting several regional speed records throughout the 1920s.
+
+She later became a flying instructor, determined to open the skies to other working-class women who, like her, had been told that flying was not for people like them. When asked in an interview why she had never given up, despite the years of secrecy, disapproval and financial struggle, Eleanor simply replied: "I had already decided. Everything after that was just detail."`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"What job did Eleanor do before she learned to fly?",
+      options:["Fisherman","Textile mill worker","Newspaper reporter","School teacher"], correct:1,
+      explain:"The text states she \"left school at fourteen to work in a textile mill.\""},
+    {kind:'tf', skill:'Retrieval', text:"Eleanor's family were wealthy and openly supported her flying lessons from the start.",
+      correct:false, explain:"Her family had 'little money' and she trained 'in secret,' telling them she was working extra shifts instead."},
+    {kind:'short', skill:'Retrieval', text:"How did Eleanor first experience flying?",
+      model:"She spent almost all her savings on a five-minute flight offered by a traveling aviator at a local fair."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does badgered mean in \"She badgered the pilot with questions\"?",
+      options:["Ignored completely","Persistently pestered or questioned","Thanked warmly","Avoided speaking to"], correct:1,
+      explain:"'Badgered' means to repeatedly and persistently pester someone, shown by her determination to be taught."},
+    {kind:'short', skill:'Inference', text:"What can you infer about Eleanor's personality from the way she pursued flying?",
+      model:"She is determined, persistent and courageous — willing to save money, train secretly, and ignore criticism in order to achieve her goal despite serious obstacles."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best shows that Eleanor faced prejudice because of her gender?",
+      options:["\"Newspapers at the time were sceptical, often more interested in her appearance than her skill\"","\"she often told her mother that one day she, too, would learn to fly\"","\"Eleanor trained in secret for two years\"","\"She later became a flying instructor\""], correct:0,
+      explain:"This shows that the press focused on her appearance rather than her genuine skill, revealing gender-based prejudice."},
+    {kind:'mcq', skill:'Inference', text:"Why did Eleanor decide to become a flying instructor later in life?",
+      options:["She could no longer fly herself","She wanted to help other working-class women access flying, as she had struggled to","Instructing paid more than air racing","She was forced to retire from racing"], correct:1,
+      explain:"The text says she was \"determined to open the skies to other working-class women who, like her, had been told that flying was not for people like them.\""},
+    {kind:'short', skill:'Inference', text:"What do you think Eleanor meant by \"I had already decided. Everything after that was just detail\"?",
+      model:"She meant that once she had firmly made up her mind to become a pilot, every obstacle that followed was simply something to work through rather than a reason to give up — her determination made the difficulties feel secondary."}
+  ]
+},
+
+{
+  id:'y8-plasticbags', year:8, genre:"Persuasive Writing",
+  title:"Ban Plastic Bags for Good",
+  text:`Imagine a beach so beautiful it appears on postcards — golden sand, clear water, gulls circling overhead. Now imagine that same beach littered with hundreds of plastic bags, tangled in seaweed and half-buried in the sand. Sadly, this is not imagination; it is reality in coastal areas across the world, and it is a reality we have the power to change.
+
+Plastic bags are used, on average, for just twelve minutes before being thrown away. Twelve minutes of convenience against centuries of pollution — because a single plastic bag can take up to a thousand years to decompose fully. During that time, it breaks down into smaller and smaller fragments, called microplastics, which are eaten by fish, birds and other wildlife, and which have now been found in our drinking water and even in human blood. If that does not convince you that plastic bags are a problem, nothing will.
+
+Some argue that banning plastic bags is inconvenient, or that responsible individuals can simply choose to recycle. But recycling is not the solution it appears to be: fewer than one in ten plastic bags are ever recycled, and the process itself uses significant energy and resources. The truth is that convenience for us today is creating a catastrophe for future generations, and for the countless animals who cannot speak up for themselves.
+
+The good news is that alternatives already exist and are working. Countries that have introduced bans or charges on plastic bags have seen usage fall by more than eighty per cent within a few years. Reusable bags, made from cotton or recycled materials, can be used thousands of times, making them cheaper and far kinder to the environment in the long run.
+
+We would never accept dumping trash directly onto our own doorsteps, so why do we accept it happening to our oceans and countryside? It is time for a complete ban on single-use plastic bags — not next year, not eventually, but now.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"According to the passage, how long is a plastic bag typically used before being thrown away?",
+      options:["2 minutes","12 minutes","1 hour","1 day"], correct:1,
+      explain:"The text states plastic bags \"are used, on average, for just twelve minutes before being thrown away.\""},
+    {kind:'tf', skill:'Retrieval', text:"The passage claims that most plastic bags are successfully recycled.",
+      correct:false, explain:"It states \"fewer than one in ten plastic bags are ever recycled.\""},
+    {kind:'short', skill:'Retrieval', text:"What happens to plastic bags over time as they break down?",
+      model:"They break down into smaller fragments called microplastics, which are eaten by wildlife and have been found in drinking water and even human blood."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does catastrophe mean in \"creating a catastrophe for future generations\"?",
+      options:["A small inconvenience","A disaster or major terrible event","A celebration","An improvement"], correct:1,
+      explain:"'Catastrophe' means a large-scale disaster, emphasizing the seriousness of the writer's warning."},
+    {kind:'short', skill:"Writer's Methods", text:"Why does the writer begin the passage by describing a beautiful beach and then a polluted one?",
+      model:"To create a strong, shocking contrast that engages the reader emotionally, making the problem feel vivid and real before presenting facts and arguments — a persuasive technique used to grab attention."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation is used as evidence that bans on plastic bags can be effective?",
+      options:["\"a beach so beautiful it appears on postcards\"","\"Countries that have introduced bans or charges on plastic bags have seen usage fall by more than eighty per cent\"","\"responsible individuals can simply choose to recycle\"","\"Twelve minutes of convenience against centuries of pollution\""], correct:1,
+      explain:"This statistic is used as direct evidence that bans genuinely reduce plastic bag use."},
+    {kind:'mcq', skill:"Writer's Methods", text:"Which persuasive technique is used in \"We would never accept dumping trash directly onto our own doorsteps, so why do we accept it happening to our oceans and countryside?\"",
+      options:["A statistic","A rhetorical question","A personal anecdote","A direct quotation from an expert"], correct:1,
+      explain:"This sentence asks a question designed to make the reader think, rather than genuinely seeking an answer — a rhetorical question."},
+    {kind:'short', skill:'Summary', text:"What is the writer's main argument in this passage?",
+      model:"That single-use plastic bags cause serious, long-lasting environmental harm, and that a complete ban should be introduced immediately rather than relying on recycling or individual choice."}
+  ]
+},
+
+// ---------------------------------------------------------------- YEAR 9
+{
+  id:'y9-attic', year:9, genre:"Fiction",
+  title:"The Attic",
+  text:`The house had been empty for six months before Grace's family moved in, and something of that emptiness still seemed to linger in its corners, no matter how much furniture they arranged to fill the rooms. It was the attic, though, that unsettled her most — a low, sloped space accessible only by a narrow pull-down ladder, which her father had explicitly forbidden her from exploring until it had been "properly checked."
+
+Naturally, Grace waited until a wet Sunday afternoon, when her parents were absorbed in unpacking boxes downstairs, before she crept up the ladder alone. Dust hung suspended in the thin light from a single grimy window, and the air held that particular staleness of a room that has not been disturbed in years. Old furniture crouched beneath dust sheets like sleeping animals, and in the far corner, half-hidden beneath a collapsed cardboard box, she noticed the corner of what appeared to be a trunk.
+
+The lock was rusted through, and it gave way easily beneath her fingers. Inside, she found not treasure, as some childish part of her had half hoped, but letters — dozens of them, tied in bundles with fraying ribbon, addressed to a name she did not recognize. The handwriting was elegant but hurried, as though the writer had always been racing against time, or against some deadline only they understood.
+
+Grace lifted the topmost bundle carefully, aware of a strange reluctance settling over her, as though she were trespassing on something that was not quite hers to disturb. She untied the ribbon and unfolded the first letter, and her eyes fell immediately on a single line, underlined twice in faded ink: "If you are reading this, then I did not manage to say it in person, and I am sorry for that above everything else."
+
+A floorboard groaned somewhere behind her. Grace spun round, heart hammering, half expecting to see someone standing in the doorway — but the attic was empty, exactly as it had been a moment before. Still, she found she could not shake the feeling that she was no longer entirely alone up there, and that the letters had been waiting, quite specifically, for her.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"What had Grace's father told her about the attic?",
+      options:["It was dangerous and would be demolished","She should not explore it until it had been \"properly checked\"","It was full of hidden treasure","It belonged to the neighbors"], correct:1,
+      explain:"He had \"explicitly forbidden her from exploring until it had been 'properly checked.'\""},
+    {kind:'tf', skill:'Retrieval', text:"Grace found gold and treasure inside the trunk.",
+      correct:false, explain:"She found letters, not treasure — the text says \"not treasure... but letters.\""},
+    {kind:'short', skill:'Retrieval', text:"What was written on the line Grace read that was underlined twice?",
+      model:"\"If you are reading this, then I did not manage to say it in person, and I am sorry for that above everything else.\""},
+    {kind:'mcq', skill:'Vocabulary', text:"What does linger mean in \"something of that emptiness still seemed to linger in its corners\"?",
+      options:["Disappear quickly","Remain or persist for longer than expected","Become louder","Move rapidly"], correct:1,
+      explain:"'Linger' means to remain or stay somewhere longer than expected, describing how the emptiness still felt present."},
+    {kind:'short', skill:'Inference', text:"What can you infer about Grace's feelings as she opens the trunk and reads the letter?",
+      model:"She feels a mixture of curiosity, unease and guilt — sensing she is intruding on something private and emotionally significant, rather than simply making an exciting discovery."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best shows that Grace feels she should not be looking through the letters?",
+      options:["\"Dust hung suspended in the thin light\"","\"aware of a strange reluctance settling over her, as though she were trespassing on something that was not quite hers to disturb\"","\"The lock was rusted through, and it gave way easily\"","\"A floorboard groaned somewhere behind her\""], correct:1,
+      explain:"This directly states her feeling of 'trespassing,' showing she senses she is intruding on something private."},
+    {kind:'mcq', skill:"Writer's Methods", text:"How does the writer create a tense atmosphere in the final paragraph?",
+      options:["By describing bright sunlight and cheerful sounds","Through a sudden sound, Grace's physical reaction, and an unresolved, unsettling ending","By explaining exactly who is in the attic","Through a long list of factual details"], correct:1,
+      explain:"The groaning floorboard, Grace's pounding heart, and the ambiguous, unresolved ending all build suspense and unease."},
+    {kind:'short', skill:"Writer's Methods", text:"Why might the writer have chosen to end the passage without revealing who is in the attic or who wrote the letters?",
+      model:"To create suspense and leave the reader wanting to know more, building tension and mystery rather than resolving it, encouraging the reader to keep imagining what might happen next."}
+  ]
+},
+
+{
+  id:'y9-deepsea', year:9, genre:"Non-Fiction",
+  title:"The Deep Sea: Earth's Final Frontier",
+  text:`More people have traveled into space than have visited the deepest parts of our own oceans. This single fact captures something remarkable about the deep sea: despite covering more than sixty per cent of the Earth's surface, it remains one of the least explored and least understood environments on the planet.
+
+The deep sea begins where sunlight can no longer penetrate the water, at a depth of around two hundred meters. Below this point, the ocean plunges into permanent darkness, extreme cold, and crushing pressure — conditions that would instantly kill an unprotected human. At the very bottom of the Mariana Trench, the deepest known point in any ocean, the pressure is more than a thousand times greater than at sea level, equivalent to the weight of fifty jumbo jets pressing down on a single person.
+
+Remarkably, life not only survives in these conditions but thrives in extraordinary and often bizarre forms. Anglerfish lure prey using a glowing appendage that dangles above their jaws like a fishing rod; giant tube worms cluster around scalding hydrothermal vents, surviving on chemicals rather than sunlight; and some species of jellyfish are effectively biologically immortal, capable of reverting to an earlier stage of life when injured or under stress. Scientists estimate that as much as ninety-five per cent of the ocean remains unexplored, meaning that thousands of species living in its depths have never been observed by human eyes.
+
+Exploring the deep sea presents extraordinary technical challenges. Submersibles must be built to withstand pressures that would crush a conventional submarine instantly, and even with modern technology, a single research expedition can cost millions of pounds and take years to plan. Despite this, the rewards of exploration are immense: deep-sea organisms have already contributed to medical breakthroughs, including treatments derived from unique proteins and enzymes found nowhere else on Earth.
+
+As technology continues to advance, scientists hope that the coming decades will reveal far more about this hidden world than has been discovered throughout the whole of human history combined. In many ways, the deep sea remains humanity's true final frontier — closer than outer space, yet still almost entirely unknown.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"At what depth does the deep sea officially begin, according to the passage?",
+      options:["20 meters","200 meters","2,000 meters","20,000 meters"], correct:1,
+      explain:"The text states the deep sea begins \"at a depth of around two hundred meters.\""},
+    {kind:'tf', skill:'Retrieval', text:"More people have visited the deepest parts of the ocean than have traveled into space.",
+      correct:false, explain:"The opening line states the opposite: \"More people have traveled into space than have visited the deepest parts of our own oceans.\""},
+    {kind:'short', skill:'Retrieval', text:"Name two adaptations of deep-sea creatures mentioned in the passage.",
+      model:"Any two of: anglerfish using a glowing lure to attract prey; giant tube worms surviving on chemicals near hydrothermal vents; jellyfish that can revert to an earlier life stage."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does thrives mean in \"life not only survives... but thrives\"?",
+      options:["Barely exists","Grows and develops very successfully","Disappears slowly","Remains completely still"], correct:1,
+      explain:"'Thrives' means to grow or develop very well, showing life does more than just survive in the deep sea — it flourishes."},
+    {kind:'short', skill:'Inference', text:"Why does the writer compare the ocean's pressure to \"the weight of fifty jumbo jets\"?",
+      model:"To help the reader visualize an extremely large, abstract figure by comparing it to something familiar and large-scale, emphasizing just how extreme the conditions are."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best supports the idea that the deep sea could benefit humans directly, beyond scientific curiosity?",
+      options:["\"the ocean plunges into permanent darkness, extreme cold, and crushing pressure\"","\"deep-sea organisms have already contributed to medical breakthroughs, including treatments derived from unique proteins and enzymes\"","\"Anglerfish lure prey using a glowing appendage\"","\"a single research expedition can cost millions of pounds\""], correct:1,
+      explain:"This directly links deep-sea life to real medical benefits for humans."},
+    {kind:'mcq', skill:"Writer's Methods", text:"What is the effect of opening the passage with the comparison to space travel?",
+      options:["It confuses the reader with irrelevant information","It immediately highlights how mysterious and unexplored the deep sea is, engaging the reader's interest","It suggests space travel is more important than ocean exploration","It provides a technical scientific definition"], correct:1,
+      explain:"This surprising comparison grabs attention and frames the deep sea as remarkably unexplored, hooking the reader from the start."},
+    {kind:'tf', skill:'Retrieval', text:"According to the passage, scientists have already explored and catalogued the vast majority of the ocean.",
+      correct:false, explain:"The text states \"as much as ninety-five per cent of the ocean remains unexplored.\""}
+  ]
+},
+
+{
+  id:'y9-mountain', year:9, genre:"Adventure",
+  title:"Trapped on the Mountain",
+  text:`The wind had been building for an hour before Sam finally admitted, to himself if not yet to the others, that they should have turned back long before now. What had begun as clear morning skies over the ridge had darkened with unnatural speed, and now visibility had dropped to barely a few meters in every direction. Snow drove sideways into his face, stinging any exposed skin, and the marker flags that should have guided them back down the mountain had vanished entirely beneath fresh drifts.
+
+"We need to find shelter," shouted Priya, barely audible over the wind. "Now, before it gets any worse."
+
+Sam scanned the featureless white slope, fighting down the rising panic in his chest. Somewhere below them, he knew, was a narrow rock overhang they had passed on the way up — if they could find it again, it might offer enough protection to survive until the storm passed. The trouble was that everything around them looked identical: the same blinding white, the same howling wind, the same disorientating absence of any landmark.
+
+He forced himself to think rather than simply react. The wind, he reasoned, had been blowing from the north-west all morning; if he kept it consistently against his left cheek, it should keep them heading roughly south-east, back the way they had come. It was not a perfect plan, but it was the only one he had.
+
+"This way," he called, and began moving carefully downhill, testing each step before committing his full weight, conscious that a hidden drop or unstable ledge could be fatal in these conditions. Priya followed close behind, gripping his jacket to avoid being separated in the whiteout.
+
+After what felt like an hour but was probably closer to fifteen minutes, a darker shape loomed suddenly out of the snow: the overhang, exactly where Sam had hoped it would be. Relief flooded through him as they scrambled beneath it, finally out of the direct force of the wind. It would be a long, cold wait until the storm passed, but for the first time since the weather had turned, Sam allowed himself to believe they might actually survive it.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"What method did Sam use to navigate through the storm?",
+      options:["A compass","Following the marker flags","Keeping the wind consistently against his left cheek","Following footprints in the snow"], correct:2,
+      explain:"He reasoned that \"if he kept it consistently against his left cheek, it should keep them heading roughly south-east.\""},
+    {kind:'tf', skill:'Retrieval', text:"The marker flags successfully guided Sam and Priya safely back down the mountain.",
+      correct:false, explain:"The text says \"the marker flags... had vanished entirely beneath fresh drifts.\""},
+    {kind:'short', skill:'Retrieval', text:"What were Sam and Priya searching for as shelter from the storm?",
+      model:"A narrow rock overhang that they had passed on the way up the mountain."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does disorientating mean in \"the same disorientating absence of any landmark\"?",
+      options:["Comforting and familiar","Causing confusion about direction or location","Exciting and thrilling","Extremely bright"], correct:1,
+      explain:"'Disorientating' means causing someone to lose their sense of direction or location, exactly what the featureless white slope does to Sam."},
+    {kind:'short', skill:'Inference', text:"What can you infer about Sam's character from the way he responds to the emergency?",
+      model:"He appears resourceful, level-headed and responsible under pressure — he suppresses his panic, thinks logically about navigation, tests the ground carefully, and takes charge to protect himself and Priya."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation best shows that Sam is trying to control his fear in order to act sensibly?",
+      options:["\"Snow drove sideways into his face\"","\"fighting down the rising panic in his chest... He forced himself to think rather than simply react\"","\"Relief flooded through him\"","\"the same blinding white\""], correct:1,
+      explain:"This shows him actively suppressing panic and deliberately choosing to think logically instead of reacting emotionally."},
+    {kind:'mcq', skill:"Writer's Methods", text:"How does the writer build tension in this passage?",
+      options:["Through short sentences, vivid sensory description of the storm, and a slow reveal of the shelter","By describing a calm, sunny day throughout","Through humorous dialogue between the characters","By explaining the ending before the characters reach it"], correct:0,
+      explain:"Sensory detail (wind, snow, cold), urgency in dialogue, and delayed relief all build tension effectively."},
+    {kind:'tf', skill:'Retrieval', text:"By the end of the passage, Sam and Priya have found shelter and Sam feels hopeful they will survive.",
+      correct:true, explain:"The text ends: \"Relief flooded through him... he allowed himself to believe they might actually survive it.\""}
+  ]
+},
+
+{
+  id:'y9-votingage', year:9, genre:"Persuasive Writing",
+  title:"Why the Voting Age Should Be Lowered to 16",
+  text:`At sixteen, a person in the UK can leave school, start a full-time job, pay income tax and national insurance, and in Scotland, get married. And yet, at a UK general election, that same sixteen-year-old is denied the single right that underpins almost every other decision made about how their taxes are spent, how their education is run, and how their future is shaped: the right to vote. This inconsistency is not just illogical — it is unjust, and it is long past time for it to change.
+
+Opponents of votes at sixteen frequently argue that young people lack the maturity or knowledge to make informed political decisions. This argument does not survive close examination. Research consistently shows that political attitudes are formed through habit and education rather than through some sudden switch that occurs on a person's eighteenth birthday. Furthermore, sixteen-year-olds already study politics, economics and citizenship in school, arguably giving many of them a more thorough and recent grounding in these subjects than older voters who left education decades ago.
+
+Scotland and Wales have already lowered the voting age to sixteen for local and devolved elections, providing a valuable case study. Turnout among first-time sixteen and seventeen-year-old voters in the Scottish independence referendum was notably high, and researchers found no evidence that these younger voters made less considered choices than their older counterparts. If anything, engaging citizens earlier appears to build lifelong voting habits, addressing the worrying long-term decline in turnout among young adults.
+
+Critics also warn that lowering the voting age could allow votes to be unfairly influenced by parents or teachers. Yet this argument could equally be applied to any voter who discusses politics with family, friends or colleagues — which is to say, nearly everyone. We do not disqualify adults from voting because they might be influenced by a conversation over dinner, so there is no logical reason to apply a different standard to sixteen-year-olds.
+
+The question, ultimately, is one of fairness. If we are prepared to tax young people's wages and shape their futures through policy, then we must be equally prepared to let them have a say in how those decisions are made.`,
+  questions:[
+    {kind:'mcq', skill:'Retrieval', text:"According to the passage, which two nations have already lowered the voting age to sixteen for local and devolved elections?",
+      options:["England and Northern Ireland","Scotland and Wales","Scotland and England","Wales and Northern Ireland"], correct:1,
+      explain:"The text states: \"Scotland and Wales have already lowered the voting age to sixteen for local and devolved elections.\""},
+    {kind:'tf', skill:'Retrieval', text:"The passage argues that sixteen-year-olds already hold significant legal responsibilities, such as paying tax.",
+      correct:true, explain:"The opening paragraph lists that at sixteen a person \"can leave school, start a full-time job, pay income tax and national insurance.\""},
+    {kind:'short', skill:'Retrieval', text:"What subjects does the passage say sixteen-year-olds already study in school that relate to politics?",
+      model:"Politics, economics and citizenship."},
+    {kind:'mcq', skill:'Vocabulary', text:"What does inconsistency mean in \"This inconsistency is not just illogical — it is unjust\"?",
+      options:["A fair and balanced system","A contradiction where things do not logically match up","A newly passed law","A type of election"], correct:1,
+      explain:"'Inconsistency' means a lack of logical agreement between two things — here, having adult responsibilities but no vote."},
+    {kind:'short', skill:'Inference', text:"Why does the writer mention that sixteen-year-olds can already pay income tax and get married in Scotland?",
+      model:"To show that society already treats sixteen-year-olds as capable of taking on serious adult responsibilities, making it seem inconsistent and unfair to deny them the right to vote."},
+    {kind:'mcq', skill:'Evidence', text:"Which quotation uses a real example as evidence to support lowering the voting age?",
+      options:["\"Turnout among first-time sixteen and seventeen-year-old voters in the Scottish independence referendum was notably high\"","\"At sixteen, a person in the UK can leave school\"","\"The question, ultimately, is one of fairness\"","\"we must be equally prepared to let them have a say\""], correct:0,
+      explain:"This references a specific real-world example (the Scottish independence referendum) as supporting evidence."},
+    {kind:'mcq', skill:"Writer's Methods", text:"How does the writer respond to opposing arguments in this passage?",
+      options:["By ignoring them completely","By acknowledging them directly and then explaining why they are flawed, using reasoning and evidence","By mocking people who disagree","By relying only on emotional appeals"], correct:1,
+      explain:"The writer raises counterarguments (about maturity and influence) directly, then challenges them with reasoning and evidence — a persuasive technique called counter-argument rebuttal."},
+    {kind:'short', skill:'Summary', text:"In your own words, summarize the writer's main argument.",
+      model:"The writer argues that since sixteen-year-olds already hold significant adult responsibilities and evidence from Scotland and Wales shows they vote responsibly, the voting age should be lowered to sixteen across the UK for the sake of fairness and democratic engagement."}
+  ]
+}
+
+];
+
+/* =========================================================================
+   STATE
+   ========================================================================= */
+let currentYear = null;
+let currentIndex = 0;         // index within the current year's passage list
+let textScale = 1;
+const answerState = {};       // { [passageId]: { [qIndex]: {...} } }
+
+function yearPassages(year){ return PASSAGES.filter(p => p.year === year); }
+
+function ensureState(passage){
+  if(!answerState[passage.id]){
+    const qs = {};
+    passage.questions.forEach((q, i) => {
+      if(q.kind === 'short'){
+        qs[i] = { revealed:false, mark:null }; // mark: true/false/null
+      } else {
+        qs[i] = { revealed:false, selected:null, everCorrect:false };
+      }
+    });
+    answerState[passage.id] = qs;
+  }
+  return answerState[passage.id];
+}
+
+/* =========================================================================
+   NAVIGATION
+   ========================================================================= */
+function showScreen(id){
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0, behavior:'instant' in window ? 'instant' : 'auto'});
+}
+
+function goToTitle(){ showScreen('screen-title'); }
+
+function goToYear(year){
+  currentYear = year;
+  renderPassageList();
+  showScreen('screen-list');
+}
+
+function goToList(){
+  renderPassageList();
+  showScreen('screen-list');
+}
+
+function renderPassageList(){
+  document.getElementById('listYearTitle').textContent = 'Grade ' + (currentYear - 1) + ' Passages';
+  const grid = document.getElementById('passageGrid');
+  grid.innerHTML = '';
+  const list = yearPassages(currentYear);
+  list.forEach((p, idx) => {
+    const words = p.text.trim().split(/\s+/).length;
+    const card = document.createElement('button');
+    card.className = 'passage-card';
+    card.innerHTML = `<span class="genre-pill">${escapeHTML(p.genre)}</span>
+      <h3>${escapeHTML(p.title)}</h3>
+      <div class="meta">~${words} words · 8 questions</div>`;
+    card.onclick = () => openPassage(currentYear, idx);
+    grid.appendChild(card);
+  });
+}
+
+function openPassage(year, idx){
+  currentYear = year;
+  currentIndex = idx;
+  renderActivity();
+  showScreen('screen-activity');
+}
+
+function navPassage(delta){
+  const list = yearPassages(currentYear);
+  const newIndex = currentIndex + delta;
+  if(newIndex < 0 || newIndex >= list.length) return;
+  currentIndex = newIndex;
+  renderActivity();
+}
+
+/* =========================================================================
+   TEXT SIZE
+   ========================================================================= */
+function changeTextSize(dir){
+  textScale = Math.min(1.6, Math.max(0.85, +(textScale + dir*0.1).toFixed(2)));
+  document.documentElement.style.setProperty('--text-scale', textScale);
+}
+
+/* =========================================================================
+   RENDER ACTIVITY SCREEN
+   ========================================================================= */
+function renderActivity(){
+  const list = yearPassages(currentYear);
+  const passage = list[currentIndex];
+  ensureState(passage);
+
+  document.getElementById('actTitle').textContent = passage.title;
+  document.getElementById('actMeta').textContent = `${passage.genre} · Grade ${passage.year - 1} · Passage ${currentIndex+1} of ${list.length}`;
+  document.getElementById('actGenrePill').textContent = passage.genre;
+  document.getElementById('actPassageTitle').textContent = passage.title;
+
+  const textHost = document.getElementById('actPassageText');
+  textHost.innerHTML = '';
+  passage.text.split(/\n\n+/).forEach(para => {
+    const p = document.createElement('p');
+    p.textContent = para;
+    textHost.appendChild(p);
+  });
+
+  document.getElementById('btnPrev').disabled = (currentIndex === 0);
+  document.getElementById('btnNext').disabled = (currentIndex === list.length - 1);
+
+  const qPanel = document.getElementById('questionsPanel');
+  qPanel.innerHTML = '';
+  passage.questions.forEach((q, i) => qPanel.appendChild(buildQuestionCard(passage, q, i)));
+
+  updateScore(passage);
+}
+
+function buildQuestionCard(passage, q, i){
+  const state = answerState[passage.id][i];
+  const card = document.createElement('div');
+  card.className = 'q-card';
+  card.id = `qcard-${passage.id}-${i}`;
+
+  const head = document.createElement('div');
+  head.className = 'q-head';
+  head.innerHTML = `<span class="q-num">Q${i+1}.</span> <span class="skill-pill">${escapeHTML(q.skill)}</span>`;
+  card.appendChild(head);
+
+  const qtext = document.createElement('div');
+  qtext.className = 'q-text';
+  qtext.textContent = q.text;
+  card.appendChild(qtext);
+
+  if(q.kind === 'mcq'){
+    const opts = document.createElement('div');
+    opts.className = 'options';
+    q.options.forEach((opt, oi) => {
+      const b = document.createElement('button');
+      b.className = 'opt-btn';
+      b.textContent = opt;
+      b.onclick = () => selectOption(passage, q, i, oi, opts);
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    if(state.selected !== null){ paintOptions(opts, q, state.selected); }
+  } else if(q.kind === 'tf'){
+    const row = document.createElement('div');
+    row.className = 'tf-row';
+    ['True','False'].forEach((label, oi) => {
+      const val = (oi === 0);
+      const b = document.createElement('button');
+      b.className = 'opt-btn';
+      b.textContent = label;
+      b.onclick = () => selectTF(passage, q, i, val, row);
+      row.appendChild(b);
+    });
+    card.appendChild(row);
+    if(state.selected !== null){ paintTF(row, q, state.selected); }
+  }
+
+  const feedback = document.createElement('div');
+  feedback.className = 'feedback';
+  feedback.id = `fb-${passage.id}-${i}`;
+  card.appendChild(feedback);
+  if(q.kind !== 'short' && state.selected !== null){
+    showFeedback(passage, q, i);
+  }
+
+  if(q.kind === 'short'){
+    const ta = document.createElement('textarea');
+    ta.className = 'pupil-answer';
+    ta.placeholder = 'Type your answer here (this is for your own thinking — check it against the model answer)...';
+    card.appendChild(ta);
+  }
+
+  const rowBtns = document.createElement('div');
+  rowBtns.className = 'row-btns';
+  const showBtn = document.createElement('button');
+  showBtn.className = 'btn outline small';
+  showBtn.textContent = state.revealed ? 'Hide Answer' : 'Show Answer';
+  showBtn.onclick = () => toggleReveal(passage, q, i, showBtn, explainBox, selfMark);
+  rowBtns.appendChild(showBtn);
+  card.appendChild(rowBtns);
+
+  const explainBox = document.createElement('div');
+  explainBox.className = 'explain' + (state.revealed ? ' show' : '');
+  explainBox.id = `ex-${passage.id}-${i}`;
+  if(q.kind === 'short'){
+    explainBox.innerHTML = `<strong>Model answer:</strong> ${escapeHTML(q.model)}`;
+  } else if(q.kind === 'mcq'){
+    explainBox.innerHTML = `<strong>Correct answer:</strong> ${escapeHTML(q.options[q.correct])}<br><strong>Why:</strong> ${escapeHTML(q.explain)}`;
+  } else if(q.kind === 'tf'){
+    explainBox.innerHTML = `<strong>Correct answer:</strong> ${q.correct ? 'True' : 'False'}<br><strong>Why:</strong> ${escapeHTML(q.explain)}`;
+  }
+  card.appendChild(explainBox);
+
+  let selfMark = null;
+  if(q.kind === 'short'){
+    selfMark = document.createElement('div');
+    selfMark.className = 'self-mark' + (state.revealed ? ' show' : '');
+    const rightBtn = document.createElement('button');
+    rightBtn.className = 'sm-right' + (state.mark === true ? ' active' : '');
+    rightBtn.textContent = '✓ I got this right';
+    rightBtn.onclick = () => setSelfMark(passage, i, true, selfMark);
+    const wrongBtn = document.createElement('button');
+    wrongBtn.className = 'sm-wrong' + (state.mark === false ? ' active' : '');
+    wrongBtn.textContent = '✗ I need to review this';
+    wrongBtn.onclick = () => setSelfMark(passage, i, false, selfMark);
+    selfMark.appendChild(rightBtn);
+    selfMark.appendChild(wrongBtn);
+    card.appendChild(selfMark);
+  }
+
+  return card;
+}
+
+function paintOptions(container, q, selectedIdx){
+  const btns = container.querySelectorAll('.opt-btn');
+  btns.forEach((b, oi) => {
+    b.classList.remove('selected','correct','wrong');
+    if(oi === selectedIdx) b.classList.add(oi === q.correct ? 'correct' : 'wrong');
+  });
+}
+function paintTF(container, q, selectedVal){
+  const btns = container.querySelectorAll('.opt-btn');
+  const selIdx = selectedVal ? 0 : 1;
+  btns.forEach((b, oi) => {
+    b.classList.remove('selected','correct','wrong');
+    if(oi === selIdx) b.classList.add(selectedVal === q.correct ? 'correct' : 'wrong');
+  });
+}
+
+function selectOption(passage, q, i, oi, container){
+  const state = answerState[passage.id][i];
+  state.selected = oi;
+  if(oi === q.correct) state.everCorrect = true;
+  paintOptions(container, q, oi);
+  showFeedback(passage, q, i);
+  updateScore(passage);
+}
+function selectTF(passage, q, i, val, container){
+  const state = answerState[passage.id][i];
+  state.selected = val;
+  if(val === q.correct) state.everCorrect = true;
+  paintTF(container, q, val);
+  showFeedback(passage, q, i);
+  updateScore(passage);
+}
+
+function showFeedback(passage, q, i){
+  const state = answerState[passage.id][i];
+  const fb = document.getElementById(`fb-${passage.id}-${i}`);
+  if(!fb) return;
+  const isCorrect = q.kind === 'mcq' ? (state.selected === q.correct) : (state.selected === q.correct);
+  fb.classList.add('show');
+  fb.classList.toggle('ok', isCorrect);
+  fb.classList.toggle('no', !isCorrect);
+  fb.textContent = isCorrect ? 'Correct! Well done.' : 'Try Again — have another look at the passage.';
+}
+
+function toggleReveal(passage, q, i, btn, explainBox, selfMark){
+  const state = answerState[passage.id][i];
+  state.revealed = !state.revealed;
+  btn.textContent = state.revealed ? 'Hide Answer' : 'Show Answer';
+  explainBox.classList.toggle('show', state.revealed);
+  if(q.kind === 'short' && selfMark){
+    selfMark.classList.toggle('show', state.revealed);
+  }
+  if(q.kind === 'mcq' || q.kind === 'tf'){
+    // Highlight the correct option too, without overriding student's own selection colors if already shown
+    const card = document.getElementById(`qcard-${passage.id}-${i}`);
+    const container = card.querySelector(q.kind === 'mcq' ? '.options' : '.tf-row');
+    if(container){
+      const btns = container.querySelectorAll('.opt-btn');
+      if(state.revealed){
+        const correctIdx = q.kind === 'mcq' ? q.correct : (q.correct ? 0 : 1);
+        btns[correctIdx].classList.add('correct');
+      }
+    }
+  }
+}
+
+function setSelfMark(passage, i, val, selfMarkEl){
+  const state = answerState[passage.id][i];
+  state.mark = val;
+  const [rightBtn, wrongBtn] = selfMarkEl.querySelectorAll('button');
+  rightBtn.classList.toggle('active', val === true);
+  wrongBtn.classList.toggle('active', val === false);
+  updateScore(passage);
+}
+
+/* =========================================================================
+   SCORING
+   ========================================================================= */
+function updateScore(passage){
+  const state = answerState[passage.id];
+  let correctCount = 0;
+  const incorrect = [];
+  passage.questions.forEach((q, i) => {
+    const s = state[i];
+    let isCorrect = false;
+    if(q.kind === 'short'){
+      isCorrect = (s.mark === true);
+    } else {
+      isCorrect = !!s.everCorrect;
+    }
+    if(isCorrect) correctCount++;
+    else incorrect.push(i+1);
+  });
+  document.getElementById('scoreDisplay').textContent = `${correctCount} / ${passage.questions.length}`;
+  const reviewEl = document.getElementById('reviewList');
+  if(incorrect.length === 0){
+    reviewEl.textContent = 'All questions answered correctly. Great work!';
+  } else {
+    reviewEl.innerHTML = 'Review these questions: ' + incorrect.map(n =>
+      `<a class="review-chip" onclick="scrollToQuestion('${passage.id}', ${n-1})">Q${n}</a>`
+    ).join('');
+  }
+}
+
+function scrollToQuestion(passageId, idx){
+  const el = document.getElementById(`qcard-${passageId}-${idx}`);
+  if(el) el.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+/* =========================================================================
+   PRINTING
+   ========================================================================= */
+function printSheet(withAnswers){
+  const list = yearPassages(currentYear);
+  const passage = list[currentIndex];
+  const area = document.getElementById('printArea');
+
+  let qHTML = '';
+  passage.questions.forEach((q, i) => {
+    qHTML += `<div class="print-q">
+      <div class="pq-head">Q${i+1}. ${escapeHTML(q.text)} <span class="pq-skill">(${escapeHTML(q.skill)})</span></div>`;
+    if(q.kind === 'mcq'){
+      qHTML += '<ul>' + q.options.map(o => `<li>${escapeHTML(o)}</li>`).join('') + '</ul>';
+      if(withAnswers){
+        qHTML += `<div class="print-answer">Answer: ${escapeHTML(q.options[q.correct])} — ${escapeHTML(q.explain)}</div>`;
+      }
+    } else if(q.kind === 'tf'){
+      qHTML += '<ul><li>True</li><li>False</li></ul>';
+      if(withAnswers){
+        qHTML += `<div class="print-answer">Answer: ${q.correct ? 'True' : 'False'} — ${escapeHTML(q.explain)}</div>`;
+      }
+    } else {
+      qHTML += '<span class="print-line"></span><span class="print-line"></span>';
+      if(withAnswers){
+        qHTML += `<div class="print-answer">Model answer: ${escapeHTML(q.model)}</div>`;
+      }
+    }
+    qHTML += '</div>';
+  });
+
+  area.innerHTML = `
+    <div class="print-page">
+      <div class="print-header">
+        <div class="p-brand">The Teacher Vault — Grades 6&ndash;8 Reading Comprehension Practice</div>
+        <h1>${escapeHTML(passage.title)} <span style="font-size:.8rem;font-weight:400;color:#555;">(${escapeHTML(passage.genre)}, Grade ${passage.year - 1})</span></h1>
+      </div>
+      <div class="print-fields">
+        <div>Name: <span>&nbsp;</span></div>
+        <div>Class: <span>&nbsp;</span></div>
+        <div>Date: <span>&nbsp;</span></div>
+      </div>
+      <div class="print-passage">${escapeHTML(passage.text)}</div>
+      <h2 style="color:#16302a;font-size:1.05rem;border-top:1px solid #ccc;padding-top:.6rem;">Questions</h2>
+      ${qHTML}
+      ${withAnswers ? '' : '<p style="font-size:.8rem;color:#666;margin-top:1rem;">Answers not included on this worksheet.</p>'}
+    </div>
+  `;
+
+  window.print();
+}
+
+/* =========================================================================
+   UTIL
+   ========================================================================= */
+function escapeHTML(str){
+  return String(str)
+    .replace(/&/g,'&amp;')
+    .replace(/</g,'&lt;')
+    .replace(/>/g,'&gt;');
+}
+
+/* Init */
+document.documentElement.style.setProperty('--text-scale', textScale);
+</script>
+</body>
+</html>

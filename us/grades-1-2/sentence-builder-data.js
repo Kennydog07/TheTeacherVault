@@ -1,5 +1,5 @@
 /* ==========================================================================
-   The Teacher Vault -- US edition (Grades 1-2) of Sentence Builder content bank (GRADES 1&NDASH;2, Years 1-2).
+   The Teacher Vault -- US edition (Grades 1-2) of Sentence Builder content bank (Grades 1&ndash;2, Years 1-2).
    Every item is hand-written and checked for grammatical correctness.
    `words` arrays join with a single space to exactly reproduce `sentence`
    (verified by a standalone Node script) -- punctuation is attached to the

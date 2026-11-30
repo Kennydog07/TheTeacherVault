@@ -1,4 +1,4 @@
-// The Teacher Vault -- GRADES 3-5 Creative Writing Generator content bank.
+// The Teacher Vault -- Grades 3-5 Creative Writing Generator content bank.
 // Every array is ordered roughly from simpler/more concrete ideas to more
 // abstract or sophisticated ones, so the year-level selector can offer a
 // gently increasing slice of each list without needing separate content

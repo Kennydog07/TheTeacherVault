@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math Skills Diagnostic Test | Grades 6–8 | The Teacher Vault USA</title>
+<meta name="description" content="A free Math skills diagnostic test to quickly identify gaps and starting points for Grades 6–8 students.">
+<link rel="canonical" href="https://theteachervault.com/us/grades-6-8/math-diagnostic">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/math-diagnostic">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/revision-apps/ks3-maths-diagnostics">
+<link rel="alternate" hreflang="en-GB" href="https://theteachervault.com/us/grades-6-8/math-diagnostic">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/grades-6-8/math-diagnostic">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Math Skills Diagnostic Test — The Teacher Vault">
+<meta property="og:description" content="A free Math skills diagnostic test to quickly identify gaps and starting points for Grades 6–8 students.">
+<meta property="og:url" content="https://theteachervault.com/us/grades-6-8/math-diagnostic">
+<meta property="og:image" content="https://theteachervault.com/images/ks3-maths-diagnostics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Math Skills Diagnostic Test — The Teacher Vault">
+<meta name="twitter:description" content="A free Math skills diagnostic test to quickly identify gaps and starting points for Grades 6–8 students.">
+<meta name="twitter:image" content="https://theteachervault.com/images/ks3-maths-diagnostics.jpg">
+<style>
+:root {
+  --green:#5c1a2b; --green2:#742638; --cream:#f7f3ea; --paper:#fff;
+  --gold:#d1a545; --ink:#1f2933; --muted:#66706a; --line:#ddd8cc;
+  --red:#a3444b; --blue:#356b8c; --purple:#6a4ca3;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:"Segoe UI",Arial,sans-serif;
+  background:linear-gradient(180deg,#faf8f3,#f1ece2);color:var(--ink)
+}
+header{
+  background:var(--green);color:#fff;border-bottom:4px solid var(--gold);padding:18px 22px
+}
+.head{
+  width:min(1120px,94vw);margin:auto;display:flex;gap:16px;align-items:center
+}
+.logo{width:78px;height:78px;border-radius:10px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.25);flex:0 0 auto}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+h1{margin:0;font-size:clamp(26px,4vw,40px)}
+.subtitle{margin-top:6px;color:#e4eee9}
+main{width:min(1120px,94vw);margin:24px auto 36px}
+.intro,.panel{
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 8px 24px rgba(20,30,25,.08)
+}
+.intro{padding:20px;margin-bottom:18px}
+.year-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}
+.year-btn{
+  border:0;border-radius:10px;padding:11px 16px;color:#fff;font-weight:800;cursor:pointer
+}
+.year-btn[data-year="7"]{background:#2f7d50}
+.year-btn[data-year="8"]{background:#d59710}
+.year-btn[data-year="9"]{background:#6e4ca2}
+.year-btn.active{outline:4px solid rgba(23,63,53,.14)}
+.panel{padding:22px}
+.test-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.card{border:1px solid var(--line);background:#fff;border-radius:14px;padding:18px}
+.card h3{margin-top:0;color:var(--green)}
+.question{border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.qmeta{font-size:.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.qtext{font-weight:800;margin:6px 0 10px}
+.answer-row{display:flex;gap:8px;flex-wrap:wrap}
+.answer-input{flex:1 1 180px;padding:10px 12px;border:1px solid #cbd3ce;border-radius:8px;font-size:1rem}
+.btn{border:0;border-radius:9px;padding:10px 15px;font-weight:800;cursor:pointer}
+.primary{background:var(--green);color:#fff}
+.secondary{background:#e8eee9;color:var(--green)}
+.feedback{margin-top:8px;min-height:20px;font-weight:700}
+.correct{color:#205c3a} .wrong{color:#8e3030}
+.summary-box{background:#f5f2e9;border-left:4px solid var(--gold);border-radius:10px;padding:14px;margin-bottom:12px}
+.skill-row{margin:12px 0}
+.skill-head{display:flex;justify-content:space-between;gap:10px;font-weight:800}
+.bar{height:10px;background:#ece7dd;border-radius:999px;overflow:hidden;margin-top:6px}
+.fill{height:100%;background:var(--green2);width:0}
+.band{font-size:.9rem;color:var(--muted);margin-top:4px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hidden{display:none}
+footer{background:#102d27;color:#dbe6e1;text-align:center;padding:15px;font-size:14px}
+@media(max-width:850px){.test-grid{grid-template-columns:1fr}}
+@media print{
+  header,.intro,.actions,footer,.answer-row button,.feedback{display:none!important}
+  body{background:#fff} main{width:100%;margin:0} .panel{box-shadow:none;border:none;padding:0}
+}
+</style>
+<style>/* chalk-print-button-standalone-css: self-contained styles for pages that don't load the sitewide styles.css */
+.chalk-print-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 12px 22px; border: none; border-radius: 10px; cursor: pointer;
+  font-family: 'Permanent Marker', cursive, sans-serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  color: #f5f2e8;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 35%),
+    linear-gradient(180deg, #726755 0%, #726755 22%, #5f564a 26%, #4a4238 60%, #332d26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.12) inset, 0 -3px 6px rgba(0,0,0,0.35) inset,
+    0 6px 0 #332d26, 0 10px 16px rgba(0,0,0,0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+.chalk-print-button::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: 4px; height: 6px; border-radius: 999px;
+  background: rgba(245,242,232,0.28); filter: blur(1px); pointer-events: none;
+}
+.chalk-print-button__icon { font-size: 1.1em; line-height: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4)); }
+.chalk-print-button__label { font-weight: 400; text-transform: uppercase; }
+.chalk-print-button:hover { transform: translateY(-2px) rotate(-1deg); box-shadow: 0 1px 0 rgba(255,255,255,0.14) inset, 0 -3px 6px rgba(0,0,0,0.35) inset, 0 8px 0 #332d26, 0 14px 20px rgba(0,0,0,0.5); }
+.chalk-print-button:active { transform: translateY(3px) rotate(0deg); box-shadow: 0 1px 0 rgba(255,255,255,0.1) inset, 0 -2px 4px rgba(0,0,0,0.35) inset, 0 2px 0 #332d26, 0 3px 6px rgba(0,0,0,0.4); }
+.chalk-print-button:focus-visible { outline: 3px solid #e2c680; outline-offset: 3px; }
+.chalk-print-button--wide { padding-left: 30px; padding-right: 30px; }
+@media (prefers-reduced-motion: reduce) { .chalk-print-button { transition: none; } .chalk-print-button:hover, .chalk-print-button:active { transform: none; } }
+@media print { .chalk-print-button { display: none !important; } }
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<nav class="us-bar" aria-label="The Teacher Vault USA" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px max(16px,3vw);background:#40111d;color:#f5f2e8;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><a href="/us/" style="color:#f5f2e8;text-decoration:none;">The Teacher Vault <span style="color:#e2c680;">USA</span></a><span aria-hidden="true" style="opacity:.5;">/</span><a href="/us/grades-6-8/" style="color:#e2c680;">Grades 6&ndash;8</a><a href="/revision-apps/ks3-maths-diagnostics" data-tv-region="uk" style="margin-left:auto;color:#f5f2e8;opacity:.85;">Switch to UK</a></nav>
+<header>
+  <div class="head">
+    <div class="logo"><img src="/images/logo.png" alt="The Teacher Vault logo"></div>
+    <div>
+      <h1>Math Skills Diagnostic Test</h1>
+      <div class="subtitle">A quick check of strengths and gaps across core Grades 6&ndash;8 math skills</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Choose your grade</h2>
+    <p>Complete 12 short questions covering Number, Algebra, Geometry and Statistics. At the end, the resource highlights your strongest area and the topic to review next.</p>
+    <div class="year-tabs">
+      <button class="year-btn active" data-year="7">Grade 6</button>
+      <button class="year-btn" data-year="8">Grade 7</button>
+      <button class="year-btn" data-year="9">Grade 8</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="test-grid">
+      <div class="card">
+        <h3>Diagnostic Questions</h3>
+        <div id="questions"></div>
+        <div class="actions">
+          <button class="btn primary" id="finishBtn">Show My Results</button>
+          <button class="btn secondary" id="resetBtn">Start Again</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Your Results</h3>
+        <div id="resultsIntro" class="summary-box">Complete the questions, then select <strong>Show My Results</strong>.</div>
+        <div id="results" class="hidden"></div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="chalk-print-button" data-print-btn onclick="window.print()" aria-label="Print this resource"><span class="chalk-print-button__icon" aria-hidden="true">🖨️</span><span class="chalk-print-button__label">Print</span></button>
+    </div>
+  </section>
+<section style="margin:24px 0;padding:20px;border-radius:16px;background:#fff;border:1px solid #ddd8cc;color:#1f2933;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;"><h2 style="margin:0 0 8px;color:#5c1a2b;">For parents &amp; teachers</h2><p style="margin:0 0 8px;"><strong>Standards:</strong> 6.NS, 6.EE, 7.RP, 7.EE, 8.EE, 8.F (a diagnostic across the Grades 6&ndash;8 math domains).</p><p style="margin:0 0 8px;"><strong>Grade levels:</strong> choose Grade 6, Grade 7 or Grade 8 at the top of the page. Science uses metric units, as US science classes do.</p><p style="margin:0;"><a href="/us/grades-6-8/" style="color:#5c1a2b;font-weight:700;">More Grades 6&ndash;8 practice &rarr;</a></p></section>
+</main>
+
+<footer>The Teacher Vault — Practical tools and resources for teachers and students</footer>
+
+<script>
+const bank={
+7:[
+["Number","What is 35% of 200?",70],
+["Number","Calculate 3/4 of 28.",21],
+["Number","Calculate 14 - 23.",-9],
+["Algebra","Solve x + 8 = 15.",7],
+["Algebra","If a = 4, calculate 3a + 2.",14],
+["Algebra","What is the next term: 6, 10, 14, 18, ...?",22],
+["Geometry","Angles on a straight line total how many degrees?",180],
+["Geometry","Find the area of a rectangle 8 cm by 5 cm.",40],
+["Geometry","A square has side length 7 cm. Find its perimeter.",28],
+["Statistics","Find the mean of 4, 6, 8.",6],
+["Statistics","Find the range of 3, 9, 12, 15.",12],
+["Statistics","Find the mode of 2, 3, 3, 5, 7.",3]
+],
+8:[
+["Number","Increase 160 by 25%.",200],
+["Number","Simplify the ratio 18:24.","3:4"],
+["Number","Calculate 2^6.",64],
+["Algebra","Solve 3x + 4 = 19.",5],
+["Algebra","Expand 4(x + 3).","4x+12"],
+["Algebra","Simplify 5a + 2a - 3.","7a-3"],
+["Geometry","Find the area of a triangle with base 12 cm and height 5 cm.",30],
+["Geometry","A cuboid is 3 cm by 4 cm by 6 cm. Find its volume.",72],
+["Geometry","Find the missing angle in a triangle: 48°, 67°, ?°",65],
+["Statistics","Find the median of 3, 7, 8, 11, 14.",8],
+["Statistics","A fair die is rolled. Probability of rolling a 2?","1/6"],
+["Statistics","Find the mean of 10, 14, 16, 20.",15]
+],
+9:[
+["Number","Decrease 320 by 15%.",272],
+["Number","Write 0.00072 in standard form.","7.2x10^-4"],
+["Number","What is √225?",15],
+["Algebra","Solve 5x - 7 = 28.",7],
+["Algebra","Factorise 8x + 24.","8(x+3)"],
+["Algebra","Find the nth term of 5, 9, 13, 17, ...","4n+1"],
+["Geometry","A right triangle has legs 6 cm and 8 cm. Find the hypotenuse.",10],
+["Geometry","Find the circumference of a circle with radius 4 cm using π = 3.14.",25.12],
+["Geometry","A regular polygon has exterior angle 60°. How many sides?",6],
+["Statistics","A bag contains 4 red and 6 blue counters. Probability of red?","2/5"],
+["Statistics","Find the mean of 8, 11, 15, 18, 18.",14],
+["Statistics","Find the median of 4, 7, 9, 12, 15, 18.",10.5]
+]
+};
+
+let year=7;
+let responses={};
+
+function norm(v){
+ return String(v).toLowerCase().replace(/\s+/g,"").replace(/×/g,"x");
+}
+
+function render(){
+ responses={};
+ document.getElementById("results").classList.add("hidden");
+ document.getElementById("resultsIntro").classList.remove("hidden");
+ const qs=bank[year];
+ document.getElementById("questions").innerHTML=qs.map((q,i)=>`
+  <div class="question">
+    <div class="qmeta">${q[0]}</div>
+    <div class="qtext">${i+1}. ${q[1]}</div>
+    <div class="answer-row">
+      <input class="answer-input" id="a-${i}" type="text" aria-label="Answer to question ${i+1}">
+      <button class="btn secondary" onclick="checkOne(${i})">Check</button>
+    </div>
+    <div class="feedback" id="f-${i}"></div>
+  </div>`).join("");
+}
+
+function checkOne(i){
+ const input=document.getElementById("a-"+i);
+ const fb=document.getElementById("f-"+i);
+ const correct=bank[year][i][2];
+ const ok=norm(input.value)===norm(correct);
+ responses[i]=ok;
+ fb.textContent=ok ? "Correct." : "Not quite. Correct answer: "+correct;
+ fb.className="feedback "+(ok?"correct":"wrong");
+}
+
+function showResults(){
+ const qs=bank[year];
+ const cats={Number:[0,0],Algebra:[0,0],Geometry:[0,0],Statistics:[0,0]};
+ qs.forEach((q,i)=>{
+   if(!(i in responses)){
+      const v=document.getElementById("a-"+i).value;
+      responses[i]=norm(v)===norm(q[2]);
+   }
+   cats[q[0]][1]++;
+   if(responses[i]) cats[q[0]][0]++;
+ });
+ const total=Object.values(responses).filter(Boolean).length;
+ const ranked=Object.entries(cats).sort((a,b)=>(b[1][0]/b[1][1])-(a[1][0]/a[1][1]));
+ const strongest=ranked[0][0], revise=ranked[ranked.length-1][0];
+
+ document.getElementById("resultsIntro").classList.add("hidden");
+ const r=document.getElementById("results");
+ r.classList.remove("hidden");
+ r.innerHTML=`
+   <div class="summary-box">
+     <strong>Overall score: ${total} / 12</strong><br>
+     Strongest area: <strong>${strongest}</strong><br>
+     Review next: <strong>${revise}</strong>
+   </div>
+   ${Object.entries(cats).map(([k,v])=>{
+      const pct=Math.round((v[0]/v[1])*100);
+      let band=pct===100?"Secure":pct>=67?"Mostly secure":pct>=34?"Developing":"Needs revision";
+      return `
+      <div class="skill-row">
+        <div class="skill-head"><span>${k}</span><span>${v[0]} / ${v[1]}</span></div>
+        <div class="bar"><div class="fill" style="width:${pct}%"></div></div>
+        <div class="band">${band}</div>
+      </div>`;
+   }).join("")}
+   <div class="summary-box" style="margin-top:16px">
+     <strong>Next step:</strong> Revisit ${revise} first, then retake the diagnostic to check progress.
+   </div>`;
+}
+
+document.querySelectorAll(".year-btn").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+   year=Number(btn.dataset.year);
+   document.querySelectorAll(".year-btn").forEach(b=>b.classList.remove("active"));
+   btn.classList.add("active");
+   render();
+ });
+});
+document.getElementById("finishBtn").addEventListener("click",showResults);
+document.getElementById("resetBtn").addEventListener("click",render);
+render();
+</script>
+</body>
+</html>
