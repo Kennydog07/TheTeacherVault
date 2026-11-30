@@ -20,7 +20,7 @@
    HOW TO CHANGE A GUMROAD LINK
    ------------------------------------------------------------------------
    Find the app's object and replace the "gumroadUrl" value with the real
-   Gumroad product URL, e.g. "https://gumroad.com/l/report-writer-lite".
+   Gumroad product URL, e.g. "https://teachervault.gumroad.com/l/your-product".
    Leave it as one of the GUMROAD_..._URL placeholders until you have a
    real link — the site will still work, the button just won't go anywhere
    useful yet.
@@ -119,7 +119,7 @@ const APPS = [
     audience: "Primary and secondary teachers",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/ublscf",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/report-writer-lite",
     fileType: "app",
     image: "/images/report-writer-lite.jpg",
@@ -147,7 +147,7 @@ const APPS = [
     audience: "Primary and secondary teachers",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/wlndh",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/lesson-planner-lite",
     fileType: "app",
     image: "/images/lesson-planner-lite.jpg",
@@ -233,7 +233,7 @@ const APPS = [
     audience: "Primary and secondary teachers",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/itgzlc",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/mark-my-class-lite",
     fileType: "app",
     image: "/images/mark-my-class-lite.jpg",
@@ -261,7 +261,7 @@ const APPS = [
     audience: "Primary and secondary teachers",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/cqabkt",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/differentiator",
     fileType: "app",
     image: "/images/differentiator.jpg",
@@ -935,7 +935,7 @@ const APPS = [
     audience: "Primary teachers (Years 1-6)",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/dsphip",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/feedback-fixer-lite",
     fileType: "app",
     image: "/images/feedback-fixer-lite.jpg",
@@ -989,7 +989,7 @@ const APPS = [
     audience: "Primary teachers (Years 1-6)",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/daohlw",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/task-twist-lite",
     fileType: "app",
     image: "/images/task-twist-lite.jpg",
@@ -1047,7 +1047,7 @@ const APPS = [
     audience: "Secondary teachers",
     tier: "lite",
     price: "Free",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/pfqlh",
+    gumroadUrl: "",
     fileUrl: "/teacher-apps/rubric-generator",
     fileType: "app",
     image: "/images/rubric-generator.jpg",
@@ -1102,7 +1102,7 @@ const APPS = [
     audience: "KS3 maths teachers (Years 7–9)",
     tier: "pro",
     price: "£2.99",
-    gumroadUrl: "https://theteachervault.gumroad.com/l/rmbpi",
+    gumroadUrl: "https://teachervault.gumroad.com/l/rmbpi",
     image: "/images/ks3-maths-gap-finder-pro.jpg",
     featured: false,
     isNew: true,
