@@ -42,7 +42,16 @@
     "/ks1/phonics-practice": "/us/grades-1-2/phonics",
     "/ks1/common-exception-words": "/us/grades-1-2/sight-words",
     "/ks1/sentence-builder": "/us/grades-1-2/sentence-builder",
-    "/ks1/reading-comprehension": "/us/grades-1-2/reading-comprehension"
+    "/ks1/reading-comprehension": "/us/grades-1-2/reading-comprehension",
+    "/ks2": "/us/grades-3-5/",
+    "/ks2/times-tables-challenge": "/us/grades-3-5/multiplication-facts",
+    "/ks2/arithmetic-trainer": "/us/grades-3-5/arithmetic",
+    "/ks2/fractions-challenge": "/us/grades-3-5/fractions",
+    "/ks2/reading-comprehension": "/us/grades-3-5/reading-comprehension",
+    "/ks2/inference-detective": "/us/grades-3-5/inference-detective",
+    "/ks2/sentence-improver": "/us/grades-3-5/sentence-improver",
+    "/ks2/spag-challenge": "/us/grades-3-5/grammar-punctuation",
+    "/ks2/creative-writing-generator": "/us/grades-3-5/story-ideas"
   };
 
   var SHARED = [
