@@ -283,6 +283,18 @@ const NAV_LINKS_US = [
     ]
   },
   {
+    label: "Printables",
+    chalk: "orange",
+    children: [
+      { href: "/us/printables/", label: "All Printables", chalk: "white" },
+      { href: "/us/printables/kindergarten", label: "Kindergarten", chalk: "sunshine" },
+      { href: "/us/printables/grades-1-2", label: "Grades 1–2", chalk: "blue" },
+      { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
+      { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
+      { href: "/us/printables/high-school", label: "High School", chalk: "coral" }
+    ]
+  },
+  {
     label: "About",
     chalk: "lilac",
     children: [
@@ -463,6 +475,7 @@ function renderFooter() {
           '<ul>' +
             '<li><a href="/us/teacher-tools/">Teacher Tools</a></li>' +
             '<li><a href="/us/#grades">Grade Levels</a></li>' +
+            '<li><a href="/us/printables/">Printables</a></li>' +
             '<li><a href="/us/#ai">AI Activities</a></li>' +
             '<li><a href="/us/">US Home</a></li>' +
           '</ul>' :

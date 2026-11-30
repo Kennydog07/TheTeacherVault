@@ -5,6 +5,12 @@
 # file physically exists. app.html (JS template, ?id=) and 404.html are left alone.
 /index.html  /  301!
 /us/index.html  /us/  301!
+/us/printables/index.html  /us/printables/  301!
+/us/printables/kindergarten.html  /us/printables/kindergarten  301!
+/us/printables/grades-1-2.html  /us/printables/grades-1-2  301!
+/us/printables/grades-3-5.html  /us/printables/grades-3-5  301!
+/us/printables/grades-6-8.html  /us/printables/grades-6-8  301!
+/us/printables/high-school.html  /us/printables/high-school  301!
 /us/teacher-tools/index.html  /us/teacher-tools/  301!
 /us/teacher-tools/challenge-me.html  /us/teacher-tools/challenge-me  301!
 /us/teacher-tools/classroom-timer.html  /us/teacher-tools/classroom-timer  301!
