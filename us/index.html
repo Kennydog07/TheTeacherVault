@@ -40,12 +40,15 @@
 <script src="/region.js"></script>
 <script defer src="/analytics.js"></script>
 <style>
-  .us-roadmap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-  @media (max-width: 860px) { .us-roadmap { grid-template-columns: minmax(0, 1fr); } }
-  .us-roadmap__item { background: var(--board-green-light); border: 1px solid rgba(245,242,232,0.16); border-radius: var(--radius-lg); padding: 20px; }
-  .us-roadmap__item h3 { margin: 0 0 6px; color: var(--gold-light); font-size: 1.15rem; }
-  .us-roadmap__item p { margin: 0; color: var(--chalk-dim); }
-  .us-roadmap__when { display: inline-block; margin-bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgba(245,242,232,0.1); color: var(--chalk-white); font-size: 0.8rem; font-weight: 700; }
+  .us-grades { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 16px; }
+  .us-grade { background: var(--board-green-light); border: 1px solid rgba(245,242,232,0.16); border-radius: var(--radius-lg); padding: 20px; scroll-margin-top: 96px; }
+  .us-grade h3 { margin: 10px 0 2px; color: var(--gold-light); font-size: 1.2rem; }
+  .us-grade p { margin: 0; color: var(--chalk-dim); }
+  .us-grade p a { color: var(--gold-light); text-decoration: underline; }
+  .us-grade__ages { font-size: 0.85rem; font-weight: 700; margin-bottom: 8px !important; color: var(--chalk-white) !important; }
+  .us-grade__status { display: inline-block; padding: 3px 10px; border-radius: 999px; background: rgba(245,242,232,0.1); color: var(--chalk-white); font-size: 0.78rem; font-weight: 700; }
+  .us-grade__status--live { background: var(--free-bg); color: var(--free-text); }
+  #tools, #ai, #grades { scroll-margin-top: 80px; }
 </style>
 </head>
 <body data-page="us-home">
@@ -69,11 +72,11 @@
           <p class="hero-path__text">Name pickers, group makers, seating charts, timers, lesson plans and report card comments.</p>
           <span class="hero-path__go">See the tools &rarr;</span>
         </a>
-        <a class="hero-path" role="listitem" href="#ai">
+        <a class="hero-path" role="listitem" href="#grades">
           <span class="hero-path__label">For students &amp; parents</span>
-          <span class="hero-path__title">Learn about AI now, grade-level apps next</span>
+          <span class="hero-path__title">Find resources by grade level</span>
           <p class="hero-path__text">Free AI activities for ages 9&ndash;11 today, with K&ndash;8 practice apps aligned to Common Core on the way.</p>
-          <span class="hero-path__go">What&rsquo;s on the way &rarr;</span>
+          <span class="hero-path__go">Choose a grade &rarr;</span>
         </a>
       </div>
     </div>
@@ -101,17 +104,44 @@
     </div>
   </section>
 
-  <section class="section" id="coming">
+  <section class="section" id="grades">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">On the way</span>
-        <h2>Building the US library</h2>
-        <p class="lede">We&rsquo;re rewriting our student apps and parent guides for US grade levels and standards, starting with the youngest learners.</p>
+        <span class="eyebrow">By grade level</span>
+        <h2>Find resources for your grade</h2>
+        <p class="lede">We&rsquo;re rewriting our student apps and parent guides for US grade levels and standards. Here&rsquo;s what&rsquo;s ready now and what&rsquo;s coming for each grade.</p>
       </div>
-      <div class="us-roadmap">
-        <div class="us-roadmap__item"><span class="us-roadmap__when">First</span><h3>Kindergarten to Grade 5</h3><p>Phonics, sight words, addition, multiplication facts, fractions and US money, aligned to Common Core.</p></div>
-        <div class="us-roadmap__item"><span class="us-roadmap__when">Next</span><h3>Grades 6&ndash;8 science</h3><p>Life, physical and earth science practice built around the Next Generation Science Standards.</p></div>
-        <div class="us-roadmap__item"><span class="us-roadmap__when">Later</span><h3>High school study guides</h3><p>Macbeth, Romeo and Juliet, Lord of the Flies, Animal Farm and more, written for US English classes.</p></div>
+      <div class="us-grades">
+        <article class="us-grade" id="kindergarten">
+          <span class="us-grade__status">Coming soon</span>
+          <h3>Kindergarten</h3>
+          <p class="us-grade__ages">Ages 5&ndash;6</p>
+          <p>Letter sounds, CVC words, counting to 20, shapes and patterns.</p>
+        </article>
+        <article class="us-grade" id="grades-1-2">
+          <span class="us-grade__status">Coming soon</span>
+          <h3>Grades 1&ndash;2</h3>
+          <p class="us-grade__ages">Ages 6&ndash;8</p>
+          <p>Sight words, phonics, addition and subtraction within 100, telling time and US coins.</p>
+        </article>
+        <article class="us-grade" id="grades-3-5">
+          <span class="us-grade__status us-grade__status--live">Available now</span>
+          <h3>Grades 3&ndash;5</h3>
+          <p class="us-grade__ages">Ages 8&ndash;11</p>
+          <p>Free <a href="#ai">AI activities</a> for ages 9&ndash;11 today. Coming next: multiplication facts, fractions and reading comprehension.</p>
+        </article>
+        <article class="us-grade" id="grades-6-8">
+          <span class="us-grade__status">Coming soon</span>
+          <h3>Middle School</h3>
+          <p class="us-grade__ages">Grades 6&ndash;8 &middot; Ages 11&ndash;14</p>
+          <p>Life, physical and earth science built around the Next Generation Science Standards, plus ratios and pre-algebra.</p>
+        </article>
+        <article class="us-grade" id="high-school">
+          <span class="us-grade__status">Coming soon</span>
+          <h3>High School</h3>
+          <p class="us-grade__ages">Grades 9&ndash;12 &middot; Ages 14&ndash;18</p>
+          <p>Study guides for Macbeth, Romeo and Juliet, Lord of the Flies, Animal Farm and more, written for US English classes.</p>
+        </article>
       </div>
     </div>
   </section>

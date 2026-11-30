@@ -229,6 +229,76 @@ const NAV_LINKS = [
   }
 ];
 
+/* US edition menu (see /region.js). Used instead of NAV_LINKS whenever the
+   visitor is in the US edition: on /us/ pages, and on shared pages when they
+   chose USA. Grade pages link to sections of the US homepage until each grade
+   has its own page. */
+const NAV_LINKS_US = [
+  {
+    label: "Teachers",
+    chalk: "yellow",
+    children: [
+      { href: "/us/#tools", label: "Teacher Tools", chalk: "yellow" },
+      { href: "/teacher-apps/lesson-planner-lite", label: "Lesson Planner", chalk: "peach" },
+      { href: "/teacher-apps/report-writer-lite", label: "Report Card Comments", chalk: "gold" },
+      { href: "/teacher-apps/random-student-picker", label: "Random Name Picker", chalk: "sunshine" }
+    ]
+  },
+  {
+    label: "Grades",
+    chalk: "blue",
+    hub: { href: "/us/#grades", label: "All Grade Levels" },
+    groups: [
+      {
+        heading: "Elementary School",
+        items: [
+          { href: "/us/#kindergarten", label: "Kindergarten (Ages 5–6)" },
+          { href: "/us/#grades-1-2", label: "Grades 1–2 (Ages 6–8)" },
+          { href: "/us/#grades-3-5", label: "Grades 3–5 (Ages 8–11)" }
+        ]
+      },
+      {
+        heading: "Middle & High School",
+        items: [
+          { href: "/us/#grades-6-8", label: "Middle School (Grades 6–8)" },
+          { href: "/us/#high-school", label: "High School (Grades 9–12)" }
+        ]
+      }
+    ]
+  },
+  {
+    label: "AI & Coding",
+    chalk: "pink",
+    hub: { href: "/us/#ai", label: "All AI Activities" },
+    groups: [
+      {
+        heading: "Learn About AI (Grades 4–6)",
+        items: [
+          { href: "/ai-explorers/what-is-ai", label: "What Is AI?" },
+          { href: "/ai-explorers/prompt-builder", label: "Prompt Builder" },
+          { href: "/ai-explorers/ai-detective", label: "AI Detective" }
+        ]
+      }
+    ]
+  },
+  {
+    label: "About",
+    chalk: "lilac",
+    children: [
+      { href: "/us/", label: "Home", chalk: "white" },
+      { href: "/about", label: "About Us", chalk: "lilac" },
+      { href: "/contact", label: "Contact", chalk: "mint" }
+    ]
+  }
+];
+
+function isUsEdition() {
+  return !!(window.TVRegion && window.TVRegion.current === "us");
+}
+function navLinks() {
+  return isUsEdition() ? NAV_LINKS_US : NAV_LINKS;
+}
+
 /* Netlify serves clean URLs (/about rather than /about.html), so both sides
    of the "current page" comparison drop any ".html" extension (and any
    trailing slash); "/" and "/index" both mean the home page. The full path is
@@ -290,7 +360,7 @@ function renderHeader() {
   };
 
   const desktopLinkHtml = function () {
-    return NAV_LINKS.map(function (l) {
+    return navLinks().map(function (l) {
       if (l.groups) {
         const childActive = groupsActive(l);
         return (
@@ -324,7 +394,7 @@ function renderHeader() {
   };
 
   const mobileLinkHtml = function () {
-    return NAV_LINKS.map(function (l) {
+    return navLinks().map(function (l) {
       if (l.groups) {
         const childActive = groupsActive(l);
         return (
@@ -365,13 +435,13 @@ function renderHeader() {
       '</nav>' +
       '<div class="header-cta">' +
         (window.TVRegion ? window.TVRegion.switchHtml() : '') +
-        '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>' +
+        (isUsEdition() ? '<a href="/us/#grades" class="btn btn--ghost btn--sm">Browse by Grade</a>' : '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>') +
         '<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">' + ICONS.menu + '</button>' +
       '</div>' +
     '</div>' +
     '<div class="mobile-nav" id="mobileNav">' +
       mobileLinkHtml() +
-      '<a href="/apps" class="btn btn--primary btn--sm">Browse All Apps</a>' +
+      (isUsEdition() ? '<a href="/us/#grades" class="btn btn--primary btn--sm">Browse by Grade</a>' : '<a href="/apps" class="btn btn--primary btn--sm">Browse All Apps</a>') +
     '</div>'
   );
 }
@@ -388,6 +458,13 @@ function renderFooter() {
         '</div>' +
         '<div class="footer-col">' +
           '<h4>Explore</h4>' +
+          (isUsEdition() ?
+          '<ul>' +
+            '<li><a href="/us/#tools">Teacher Tools</a></li>' +
+            '<li><a href="/us/#grades">Grade Levels</a></li>' +
+            '<li><a href="/us/#ai">AI Activities</a></li>' +
+            '<li><a href="/us/">US Home</a></li>' +
+          '</ul>' :
           '<ul>' +
             '<li><a href="/teacher-tools">Teacher Tools</a></li>' +
             '<li><a href="/student-apps">Student Apps</a></li>' +
@@ -400,7 +477,7 @@ function renderFooter() {
             '<li><a href="/apps?tier=free">Free Apps</a></li>' +
             '<li><a href="/apps?tier=pro">Pro Apps</a></li>' +
             '<li><a href="/pricing">Pricing</a></li>' +
-          '</ul>' +
+          '</ul>') +
         '</div>' +
         '<div class="footer-col">' +
           '<h4>Company</h4>' +
