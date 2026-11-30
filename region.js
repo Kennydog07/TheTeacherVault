@@ -5,7 +5,7 @@
    is applied before the page paints.
 
    How a visitor ends up in an edition:
-   - First visit to the homepage with no saved choice: a "Where do you teach?"
+   - First visit to the homepage with no saved choice: a "Where are you based?"
      chooser covers the page. The edition matching their country (from the
      tv_country cookie set by netlify/edge-functions/region.js) is highlighted,
      but they always click it themselves.
@@ -157,8 +157,8 @@
     el.innerHTML =
       '<div class="region-chooser__inner">' +
         '<img src="/images/logo.png" alt="The Teacher Vault" width="96" height="96" class="region-chooser__logo">' +
-        '<h2 id="regionChooserTitle">Where do you teach?</h2>' +
-        '<p class="region-chooser__sub">We&rsquo;ll show resources for your curriculum. You can switch any time from the top of every page.</p>' +
+        '<h2 id="regionChooserTitle">Where are you based?</h2>' +
+        '<p class="region-chooser__sub">For teachers, parents and students. We&rsquo;ll show resources for your school system. You can switch any time from the top of every page.</p>' +
         '<div class="region-chooser__options">' +
           card("uk", ["EYFS, KS1&ndash;KS4", "GCSE &amp; SATs revision", "Prices in &pound;"]) +
           card("us", ["Kindergarten to Grade 12", "Common Core aligned resources", "Prices in $"]) +
