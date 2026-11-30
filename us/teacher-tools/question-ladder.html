@@ -245,7 +245,7 @@
   .rung[data-level="recall"] .rung-num{ background:var(--board-green); }
   .rung[data-level="understand"] .rung-num{ background:#3f6a52; }
   .rung[data-level="apply"] .rung-num{ background:#6f7d4c; }
-  .rung[data-level="analyze"] .rung-num{ background:#a0904f; }
+  .rung[data-level="analyse"] .rung-num{ background:#a0904f; }
   .rung[data-level="evaluate"] .rung-num{ background:var(--gold-dark); }
   .rung[data-level="create"] .rung-num{ background:linear-gradient(135deg, var(--gold), var(--gold-dark)); color:var(--ink); }
   .rung[data-level="create"] .rung-step{ border-color:var(--gold-dark); }
@@ -372,7 +372,7 @@
           </div>
         </div>
       </div>
-      <div class="rung" data-level="analyze">
+      <div class="rung" data-level="analyse">
         <div class="rung-step">
           <span class="rung-num" aria-hidden="true">4</span>
           <div class="rung-body">
@@ -434,7 +434,7 @@
 (function(){
   "use strict";
 
-  var LEVELS = ["recall","understand","apply","analyze","evaluate","create"];
+  var LEVELS = ["recall","understand","apply","analyse","evaluate","create"];
   var LEVEL_LABEL = {
     recall:"Recall", understand:"Understand", apply:"Apply",
     analyse:"Analyse", evaluate:"Evaluate", create:"Create"
@@ -661,7 +661,7 @@
     var lines = [];
     lines.push("Question Ladder — " + lastTopic + " (" + KS_LABEL[lastKs] + ")");
     lines.push("");
-    var order = ["recall","understand","apply","analyze","evaluate","create"];
+    var order = ["recall","understand","apply","analyse","evaluate","create"];
     order.forEach(function(level, i){
       var q = document.getElementById("q-" + level).textContent;
       lines.push((i + 1) + ". " + LEVEL_LABEL[level] + ": " + q);
