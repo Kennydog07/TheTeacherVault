@@ -2201,3 +2201,90 @@ body[data-page="home"] .back-to-top {
   body[data-page="home"] { padding-bottom: 0 !important; }
   .whats-new-ticker { display: none !important; }
 }
+
+/* ==========================================================================
+   UK / USA editions (see /region.js)
+   The US edition swaps the chalkboard green for burgundy. html.tv-us is set
+   in the <head> by region.js, before the page paints.
+   ========================================================================== */
+
+html.tv-us {
+  --board-green: #5c1a2b;
+  --board-green-dark: #40111d;
+  --board-green-light: #742638;
+}
+html.tv-us .site-header { background: rgba(64, 17, 29, 0.94); }
+html.tv-us .pro-card { background: linear-gradient(160deg, #6e2335, #40111d); }
+html.tv-us .next-step-box { background: #5c1a2b; }
+html.tv-us .next-step-box__links a { color: #5c1a2b; }
+
+.tv-flag { width: 24px; height: 16px; border-radius: 2px; flex: none; box-shadow: 0 0 0 1px rgba(0,0,0,0.25); }
+
+/* Header switch */
+.region-switch { position: relative; }
+.region-switch__toggle {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 6px 12px;
+  background: var(--board-green-light); color: var(--chalk-white);
+  border: 1px solid rgba(245,242,232,0.3); border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+}
+.region-switch__toggle:hover { border-color: var(--gold-light); }
+.region-switch__toggle:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.region-switch__menu {
+  display: none; position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; width: 240px; padding: 6px;
+  background: var(--paper); color: var(--ink); border-radius: var(--radius-md); box-shadow: var(--shadow-card-hover);
+}
+.region-switch.is-open .region-switch__menu { display: block; }
+.region-switch__menu button {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px; border: 0; border-radius: 7px;
+  background: none; color: inherit; text-align: left;
+}
+.region-switch__menu button:hover, .region-switch__menu button:focus-visible { background: var(--cream-dark); outline: none; }
+.region-switch__menu button[aria-checked="true"] strong::after { content: " \2713"; }
+.region-switch__menu small { display: block; font-size: 0.8rem; color: var(--ink-soft); }
+@media (max-width: 420px) { .region-switch__name { display: none; } }
+
+/* Footer link */
+.region-footer a { text-decoration: underline; }
+
+/* Banner for visitors who landed on the other edition */
+.region-banner {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px;
+  padding: 10px max(16px, 4vw); background: var(--paper); color: var(--ink); font-size: 0.95rem;
+}
+.region-banner p { margin: 0; flex: 1 1 260px; color: var(--ink); }
+.region-banner strong { color: var(--ink); }
+.region-banner .btn--ghost { color: var(--ink); border-color: rgba(35,41,31,0.35); }
+
+/* First-visit chooser on the homepage */
+html.region-chooser-open, html.region-chooser-open body { overflow: hidden; }
+.region-chooser {
+  position: fixed; inset: 0; z-index: 100000; overflow-y: auto;
+  display: grid; place-items: center; padding: 32px 16px;
+  background: radial-gradient(circle at 20% 0, #27473b, transparent 60%), #1e3a30;
+}
+.region-chooser__inner { width: 100%; max-width: 760px; display: grid; justify-items: center; text-align: center; gap: 6px; }
+.region-chooser__logo { width: 96px; height: 96px; border-radius: 16px; }
+.region-chooser h2 {
+  margin: 10px 0 2px; font-family: var(--font-chalk); font-weight: 400; color: var(--chalk-white);
+  font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1;
+}
+.region-chooser__sub { margin: 0 0 22px; color: var(--chalk-dim); max-width: 52ch; }
+.region-chooser__options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; width: 100%; }
+@media (max-width: 560px) { .region-chooser__options { grid-template-columns: minmax(0, 1fr); } }
+.region-chooser__option {
+  position: relative; display: grid; gap: 8px; justify-items: start; text-align: left; padding: 22px 20px 18px;
+  background: var(--paper); color: var(--ink); border: 3px solid transparent; border-radius: var(--radius-lg);
+  transition: transform 0.15s ease;
+}
+.region-chooser__option:hover { transform: translateY(-2px); border-color: var(--gold-light); }
+.region-chooser__option:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; }
+.region-chooser__option.is-suggested { border-color: var(--gold); box-shadow: 0 0 0 6px rgba(201,162,75,0.25); }
+.region-chooser__option .tv-flag { width: 54px; height: 36px; border-radius: 4px; }
+.region-chooser__name { font-family: var(--font-chalk); font-size: 1.7rem; line-height: 1.1; margin-top: 4px; }
+.region-chooser__option ul { margin: 0; padding-left: 18px; list-style: disc; color: var(--ink-soft); font-size: 0.92rem; }
+.region-chooser__go { font-weight: 700; color: var(--board-green); }
+.region-chooser__tag {
+  position: absolute; top: 14px; right: 14px; padding: 3px 9px; border-radius: 999px;
+  background: #1e3a30; color: var(--pro-text); font-size: 0.75rem; font-weight: 700;
+}
+@media (prefers-reduced-motion: reduce) { .region-chooser__option { transition: none; } .region-chooser__option:hover { transform: none; } }

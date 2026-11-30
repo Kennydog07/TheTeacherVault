@@ -4,6 +4,7 @@
 # page has exactly one address. The '!' (force) is needed because the .html
 # file physically exists. app.html (JS template, ?id=) and 404.html are left alone.
 /index.html  /  301!
+/us/index.html  /us/  301!
 /about.html  /about  301!
 /ai-explorers.html  /ai-explorers  301!
 /ai-explorers/ai-detective.html  /ai-explorers/ai-detective  301!

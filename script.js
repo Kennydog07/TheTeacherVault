@@ -359,11 +359,12 @@ function renderHeader() {
 
   return (
     '<div class="site-header__inner">' +
-      '<a href="/" aria-label="The Teacher Vault — home">' + chalkLogo("sm") + '</a>' +
+      '<a href="' + (window.TVRegion ? window.TVRegion.homeHref : '/') + '" aria-label="The Teacher Vault — home">' + chalkLogo("sm") + '</a>' +
       '<nav class="main-nav" aria-label="Primary">' +
         '<div class="main-nav__links">' + desktopLinkHtml() + '</div>' +
       '</nav>' +
       '<div class="header-cta">' +
+        (window.TVRegion ? window.TVRegion.switchHtml() : '') +
         '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>' +
         '<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">' + ICONS.menu + '</button>' +
       '</div>' +
@@ -423,6 +424,7 @@ function renderFooter() {
       '<div class="footer-bottom">' +
         '<span>&copy; ' + year + ' The Teacher Vault. All rights reserved.</span>' +
         '<span>Built for teachers and students &mdash; not a faceless platform.</span>' +
+        (window.TVRegion ? window.TVRegion.footerHtml() : '') +
       '</div>' +
     '</div>'
   );

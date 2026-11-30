@@ -1,0 +1,263 @@
+/* ==========================================================================
+   THE TEACHER VAULT — UK / USA EDITIONS
+   ==========================================================================
+   Loaded (not deferred) in the <head> of every page, so the US colour theme
+   is applied before the page paints.
+
+   How a visitor ends up in an edition:
+   - First visit to the homepage with no saved choice: a "Where do you teach?"
+     chooser covers the page. The edition matching their country (from the
+     tv_country cookie set by netlify/edge-functions/region.js) is highlighted,
+     but they always click it themselves.
+   - Their choice is saved in the tv_region cookie ("uk" or "us") for a year.
+     Returning visitors with tv_region=us are sent from / to /us/ by the edge
+     function (and by this script as a fallback).
+   - Landing on a page from Google: no chooser. If the page belongs to the
+     other edition, a slim banner offers a switch.
+   - Every page has a UK / USA switch in the header and a link in the footer.
+
+   To add a US version of a page, add "UK path": "US path" to US_PAGES.
+   Pages in SHARED suit both editions: no banner, and they take the colours
+   of the visitor's chosen edition.
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  var COOKIE = "tv_region";
+  var ONE_YEAR = 31536000;
+
+  var US_PAGES = {
+    "/": "/us/"
+  };
+
+  var SHARED = [
+    "/about", "/contact", "/privacy", "/terms", "/refunds", "/404",
+    "/teacher-apps/classroom-timer",
+    "/teacher-apps/group-maker",
+    "/teacher-apps/random-student-picker",
+    "/teacher-apps/retrieval-roulette",
+    "/teacher-apps/seating-plan-maker",
+    "/teacher-apps/success-criteria-builder",
+    "/teacher-apps/teacher-todo-board",
+    "/teacher-apps/traffic-lights",
+    "/teacher-apps/vocabulary-builder",
+    "/teacher-apps/lesson-planner-lite",
+    "/teacher-apps/report-writer-lite",
+    "/ai-explorers/what-is-ai",
+    "/ai-explorers/prompt-builder",
+    "/ai-explorers/ai-detective",
+    "/ai-explorers/certificate"
+  ];
+
+  var NAMES = { uk: "UK", us: "USA" };
+
+  var FLAGS = {
+    uk: '<svg class="tv-flag" viewBox="0 0 60 30" aria-hidden="true" focusable="false"><clipPath id="tvFlagUk"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#tvFlagUk)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>',
+    us: (function () {
+      var s = '<svg class="tv-flag" viewBox="0 0 76 40" aria-hidden="true" focusable="false"><rect width="76" height="40" fill="#fff"/>';
+      for (var i = 0; i < 13; i += 2) s += '<rect y="' + (i * 40 / 13).toFixed(2) + '" width="76" height="' + (40 / 13).toFixed(2) + '" fill="#B22234"/>';
+      s += '<rect width="31" height="21.5" fill="#3C3B6E"/>';
+      for (var k = 0; k < 20; k++) s += '<circle cx="' + (3 + (k % 5) * 6.2).toFixed(1) + '" cy="' + (3 + Math.floor(k / 5) * 5) + '" r="1.1" fill="#fff"/>';
+      return s + '</svg>';
+    })()
+  };
+
+  function readCookie(name) {
+    var m = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+
+  function writeCookie(name, value) {
+    var secure = location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = name + "=" + value + "; Path=/; Max-Age=" + ONE_YEAR + "; SameSite=Lax" + secure;
+  }
+
+  /* "/us", "/us/index.html" -> "/us/"; "/about.html" or "/about/" -> "/about" */
+  function normalise(path) {
+    path = path.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+    if (path === "/us") return "/us/";
+    if (path.length > 1 && path.charAt(path.length - 1) === "/" && path !== "/us/") path = path.slice(0, -1);
+    return path || "/";
+  }
+
+  var path = normalise(location.pathname);
+  var edition = path.indexOf("/us/") === 0 ? "us" : (SHARED.indexOf(path) !== -1 ? "shared" : "uk");
+
+  var saved = readCookie(COOKIE);
+  if (saved !== "uk" && saved !== "us") saved = null;
+
+  var country = (readCookie("tv_country") || "").toUpperCase();
+  var guessed = country === "US" ? "us" : (country === "GB" ? "uk" : null);
+
+  var isBot = /bot|crawl|spider|slurp|facebookexternalhit|pinterest|embedly|preview|lighthouse|headless/i.test(navigator.userAgent || "");
+
+  /* The edition this page is shown in. */
+  var current = edition === "shared" ? (saved || guessed || "uk") : edition;
+
+  /* Returning US visitor on the UK homepage (if the edge function didn't redirect). */
+  if (path === "/" && saved === "us" && !isBot) {
+    location.replace("/us/" + location.search + location.hash);
+    return;
+  }
+
+  if (current === "us") document.documentElement.classList.add("tv-us");
+
+  function counterpart(target) {
+    if (edition === "shared") return location.pathname + location.search + location.hash;
+    if (target === "us") return US_PAGES[path] || "/us/";
+    for (var uk in US_PAGES) {
+      if (US_PAGES[uk] === path) return uk;
+    }
+    return "/";
+  }
+
+  function choose(target) {
+    writeCookie(COOKIE, target);
+    try { sessionStorage.removeItem("tvRegionBannerHidden"); } catch (e) {}
+    var dest = counterpart(target);
+    if (edition === "shared") location.reload();
+    else location.href = dest;
+  }
+
+  function switchHtml() {
+    var other = current === "uk" ? "us" : "uk";
+    var item = function (k) {
+      return '<button type="button" role="menuitemradio" aria-checked="' + (k === current) + '" data-tv-region="' + k + '">' +
+        FLAGS[k] + '<span><strong>' + NAMES[k] + '</strong><small>' +
+        (k === "uk" ? "EYFS to GCSE &middot; prices in &pound;" : "K&ndash;12 &middot; prices in $") + '</small></span></button>';
+    };
+    return '<div class="region-switch">' +
+      '<button type="button" class="region-switch__toggle" aria-haspopup="true" aria-expanded="false" aria-label="Edition: ' + NAMES[current] + '. Change to ' + NAMES[other] + '">' +
+        FLAGS[current] + '<span class="region-switch__name">' + NAMES[current] + '</span><span aria-hidden="true">&#9662;</span>' +
+      '</button>' +
+      '<div class="region-switch__menu" role="menu">' + item("uk") + item("us") + '</div>' +
+    '</div>';
+  }
+
+  function footerHtml() {
+    var other = current === "uk" ? "us" : "uk";
+    return '<span class="region-footer">' + NAMES[current] + ' edition &middot; ' +
+      '<a href="' + counterpart(other) + '" data-tv-region="' + other + '">Switch to ' + NAMES[other] + '</a></span>';
+  }
+
+  function showChooser() {
+    var card = function (k, items) {
+      var hi = k === guessed;
+      return '<button type="button" class="region-chooser__option' + (hi ? ' is-suggested' : '') + '" data-tv-choose="' + k + '">' +
+        (hi ? '<span class="region-chooser__tag">You seem to be here</span>' : '') +
+        FLAGS[k] + '<span class="region-chooser__name">' + NAMES[k] + '</span>' +
+        '<ul>' + items.map(function (i) { return '<li>' + i + '</li>'; }).join("") + '</ul>' +
+        '<span class="region-chooser__go">Enter ' + NAMES[k] + ' site &rarr;</span></button>';
+    };
+    var el = document.createElement("div");
+    el.className = "region-chooser";
+    el.setAttribute("role", "dialog");
+    el.setAttribute("aria-modal", "true");
+    el.setAttribute("aria-labelledby", "regionChooserTitle");
+    el.innerHTML =
+      '<div class="region-chooser__inner">' +
+        '<img src="/images/logo.png" alt="The Teacher Vault" width="96" height="96" class="region-chooser__logo">' +
+        '<h2 id="regionChooserTitle">Where do you teach?</h2>' +
+        '<p class="region-chooser__sub">We&rsquo;ll show resources for your curriculum. You can switch any time from the top of every page.</p>' +
+        '<div class="region-chooser__options">' +
+          card("uk", ["EYFS, KS1&ndash;KS4", "GCSE &amp; SATs revision", "Prices in &pound;"]) +
+          card("us", ["Kindergarten to Grade 12", "Common Core aligned resources", "Prices in $"]) +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(el);
+    document.documentElement.classList.add("region-chooser-open");
+    var first = el.querySelector(".is-suggested") || el.querySelector("[data-tv-choose]");
+    if (first) first.focus();
+    el.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-tv-choose]");
+      if (!btn) return;
+      var r = btn.getAttribute("data-tv-choose");
+      writeCookie(COOKIE, r);
+      if (r === "us") { location.href = "/us/"; return; }
+      el.parentNode.removeChild(el);
+      document.documentElement.classList.remove("region-chooser-open");
+    });
+  }
+
+  function showBanner() {
+    var offer = saved || guessed;
+    if (!offer || offer === current || edition === "shared") return;
+    try { if (sessionStorage.getItem("tvRegionBannerHidden")) return; } catch (e) {}
+    var hasMatch = offer === "us" ? !!US_PAGES[path] : edition === "us";
+    var text = offer === "us"
+      ? (hasMatch ? "You&rsquo;re viewing the <strong>UK edition</strong>. There&rsquo;s a US version of this page."
+                  : "This page is written for the <strong>UK curriculum</strong>. Looking for US resources?")
+      : "You&rsquo;re viewing the <strong>US edition</strong>. Teaching in the UK?";
+    var el = document.createElement("div");
+    el.className = "region-banner";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Edition");
+    el.innerHTML = FLAGS[offer] + '<p>' + text + '</p>' +
+      '<button type="button" class="btn btn--primary btn--sm" data-tv-region="' + offer + '">' +
+        (offer === "us" ? (hasMatch ? "Switch to USA" : "Go to the USA site") : "Go to the UK site") + '</button>' +
+      '<button type="button" class="btn btn--ghost btn--sm" data-tv-stay>Stay on ' + NAMES[current] + '</button>';
+    var header = document.getElementById("site-header");
+    if (header && header.parentNode) header.parentNode.insertBefore(el, header.nextSibling);
+    else document.body.insertBefore(el, document.body.firstChild);
+    el.querySelector("[data-tv-stay]").addEventListener("click", function () {
+      if (!saved) writeCookie(COOKIE, current);
+      else { try { sessionStorage.setItem("tvRegionBannerHidden", "1"); } catch (e) {} }
+      el.parentNode.removeChild(el);
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    var pick = e.target.closest("[data-tv-region]");
+    if (pick) {
+      e.preventDefault();
+      var r = pick.getAttribute("data-tv-region");
+      if (r === current && edition !== "shared") {
+        if (saved !== r) {
+          writeCookie(COOKIE, r);
+          saved = r;
+          var banner = document.querySelector(".region-banner");
+          if (banner) banner.parentNode.removeChild(banner);
+        }
+        closeMenus();
+        return;
+      }
+      choose(r);
+      return;
+    }
+    var toggle = e.target.closest(".region-switch__toggle");
+    if (toggle) {
+      var open = toggle.getAttribute("aria-expanded") !== "true";
+      closeMenus();
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.parentNode.classList.toggle("is-open", open);
+      return;
+    }
+    if (!e.target.closest(".region-switch")) closeMenus();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeMenus();
+  });
+
+  function closeMenus() {
+    var open = document.querySelectorAll(".region-switch.is-open");
+    for (var i = 0; i < open.length; i++) {
+      open[i].classList.remove("is-open");
+      open[i].querySelector(".region-switch__toggle").setAttribute("aria-expanded", "false");
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    if (isBot) return;
+    if (path === "/" && !saved) showChooser();
+    else showBanner();
+  });
+
+  window.TVRegion = {
+    current: current,
+    edition: edition,
+    homeHref: current === "us" ? "/us/" : "/",
+    switchHtml: switchHtml,
+    footerHtml: footerHtml
+  };
+})();
