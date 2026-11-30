@@ -243,7 +243,8 @@ const NAV_LINKS_US = [
       { href: "/us/lesson-planner", label: "Lesson Planner", chalk: "peach" },
       { href: "/us/feedback-fixer", label: "Feedback Fixer", chalk: "sunshine" },
       { href: "/us/teacher-tools/random-student-picker", label: "Random Name Picker", chalk: "mint" },
-      { href: "/us/guides/", label: "Guides", chalk: "peach" }
+      { href: "/us/guides/", label: "Guides", chalk: "peach" },
+      { href: "/us/pricing", label: "Store & Pricing", chalk: "sunshine" }
     ]
   },
   {
@@ -307,7 +308,8 @@ const NAV_LINKS_US = [
       { href: "/us/printables/grades-1-2", label: "Grades 1–2", chalk: "blue" },
       { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
       { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
-      { href: "/us/printables/high-school", label: "High School", chalk: "coral" }
+      { href: "/us/printables/high-school", label: "High School", chalk: "coral" },
+      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" }
     ]
   },
   {
@@ -498,6 +500,7 @@ function renderFooter() {
             '<li><a href="/us/printables/">Printables</a></li>' +
             '<li><a href="/us/guides/">Guides</a></li>' +
             '<li><a href="/us/apps">All Resources</a></li>' +
+            '<li><a href="/us/pricing">Store</a></li>' +
             '<li><a href="/us/free-resources">Free Resources</a></li>' +
           '</ul>' :
           '<ul>' +
