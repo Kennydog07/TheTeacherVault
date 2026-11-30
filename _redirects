@@ -5,6 +5,13 @@
 # file physically exists. app.html (JS template, ?id=) and 404.html are left alone.
 /index.html  /  301!
 /us/index.html  /us/  301!
+/us/kindergarten/index.html  /us/kindergarten/  301!
+/us/kindergarten/letter-sounds.html  /us/kindergarten/letter-sounds  301!
+/us/kindergarten/beginning-sounds.html  /us/kindergarten/beginning-sounds  301!
+/us/kindergarten/cvc-words.html  /us/kindergarten/cvc-words  301!
+/us/kindergarten/sight-words.html  /us/kindergarten/sight-words  301!
+/us/kindergarten/counting-to-20.html  /us/kindergarten/counting-to-20  301!
+/us/kindergarten/patterns.html  /us/kindergarten/patterns  301!
 /about.html  /about  301!
 /ai-explorers.html  /ai-explorers  301!
 /ai-explorers/ai-detective.html  /ai-explorers/ai-detective  301!

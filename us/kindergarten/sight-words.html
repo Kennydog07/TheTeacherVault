@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sight Words | The Teacher Vault USA</title>
+<meta name="description" content="A free kindergarten reading game with the Dolch pre-primer and primer sight words: flash cards and a listen-and-find game. No sign-up needed.">
+<link rel="canonical" href="https://theteachervault.com/us/kindergarten/sight-words">
+<link rel="alternate" hreflang="en-US" href="https://theteachervault.com/us/kindergarten/sight-words">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sight Words | The Teacher Vault USA">
+<meta property="og:description" content="A free kindergarten reading game with the Dolch pre-primer and primer sight words: flash cards and a listen-and-find game. No sign-up needed.">
+<meta property="og:image" content="https://theteachervault.com/images/logo.png">
+<meta property="og:url" content="https://theteachervault.com/us/kindergarten/sight-words">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sight Words | The Teacher Vault USA">
+<meta name="twitter:description" content="A free kindergarten reading game with the Dolch pre-primer and primer sight words: flash cards and a listen-and-find game. No sign-up needed.">
+<meta name="twitter:image" content="https://theteachervault.com/images/logo.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/early-years/early-years.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Sight Words",
+  "description": "A free kindergarten reading game with the Dolch pre-primer and primer sight words: flash cards and a listen-and-find game. No sign-up needed.",
+  "url": "https://theteachervault.com/us/kindergarten/sight-words",
+  "inLanguage": "en-US",
+  "educationalLevel": "Kindergarten",
+  "isAccessibleForFree": true,
+  "publisher": { "@id": "https://theteachervault.com/#organization" }
+}
+</script>
+<style>
+.sw-card{background:#fff;border:4px solid var(--ey-orange,#e8742a);border-radius:28px;padding:34px 20px;margin:0 auto 18px;max-width:460px;text-align:center;box-shadow:0 10px 24px rgba(0,0,0,0.12);}
+.sw-word{font-family:"Century Gothic","Avenir Next",Avenir,"Trebuchet MS",Arial,sans-serif;font-size:clamp(3.2rem,14vw,5.5rem);font-weight:700;color:#2b2b2b;line-height:1.1;letter-spacing:0.02em;}
+.sw-count{color:var(--ey-ink-soft,#6b5a48);font-weight:700;margin:0 0 10px;text-align:center;}
+.sw-listen{display:inline-flex;align-items:center;gap:8px;}
+.sw-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:560px;margin:0 auto;}
+@media (max-width:480px){.sw-choices{grid-template-columns:minmax(0,1fr);}}
+.sw-choices .ey-choice{font-family:"Century Gothic","Avenir Next",Avenir,"Trebuchet MS",Arial,sans-serif;font-size:2rem;font-weight:700;text-transform:none;}
+.sw-prompt-word{font-family:"Century Gothic","Avenir Next",Avenir,"Trebuchet MS",Arial,sans-serif;font-size:2.4rem;font-weight:700;}
+</style>
+<script src="/region.js"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body data-page="us-k-sight-words" class="ey-page-body">
+<div class="chalk-texture" aria-hidden="true"></div>
+<a class="sr-only" href="#main">Skip to main content</a>
+
+<header class="site-header" id="site-header"></header>
+
+<main id="main">
+
+  <section class="ey-section" style="padding-bottom:10px;">
+    <div class="ey-container">
+      <p class="ey-breadcrumb"><a href="/us/">Home</a> / <a href="/us/kindergarten/">Kindergarten</a> / Sight Words</p>
+      <span class="ey-badge">Kindergarten &middot; Ages 5&ndash;6</span>
+      <h1 class="ey-h1">Sight Words</h1>
+      <p class="ey-lede">Learn the words you see all the time, so you can read them in a snap.</p>
+      <div style="text-align:center;margin:14px 0;">
+        <button type="button" class="chalk-print-button" data-print-btn aria-label="Print this activity">
+          <span class="chalk-print-button__icon" aria-hidden="true">🖨️</span>
+          <span class="chalk-print-button__label">Print</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="ey-section" style="padding-top:10px;">
+    <div class="ey-container">
+      <div class="ey-mascot-row ey-center" style="justify-content:center;margin-bottom:20px;">
+        <div id="mascotWrap"></div>
+      </div>
+      <p class="sw-count">Choose your words</p>
+      <div class="ey-choice-grid" id="setGrid" style="max-width:640px;margin:0 auto 18px;"></div>
+      <p class="sw-count">Choose a game</p>
+      <div class="ey-choice-grid" id="modeGrid" style="max-width:640px;margin:0 auto;"></div>
+      <div class="ey-activity-panel" id="activityPanel"></div>
+    </div>
+  </section>
+
+  <details class="ey-grownups">
+    <summary>For Parents &amp; Teachers</summary>
+    <div class="ey-body">
+      <p><strong>What this practices:</strong> reading high-frequency &ldquo;sight words&rdquo; on sight. Set 1 is the Dolch pre-primer list (40 words) and Set 2 is the Dolch primer list (52 words), the lists most US kindergartens use.</p>
+      <p><strong>Common Core:</strong> RF.K.3c (read common high-frequency words by sight).</p>
+      <p><strong>Grade level:</strong> kindergarten (ages 5&ndash;6). Pre-K children who already know some letters often enjoy it too.</p>
+      <p><strong>How you can help:</strong> use Flash Cards first and read each word together, then try Find the Word. The speaker button reads the word aloud in browsers that support it; if it stays quiet, read the word to your child instead.</p>
+      <p><strong>What to try next:</strong> pair sight words with sounding out: <a href="/us/kindergarten/cvc-words">CVC Words</a> practices blending simple words letter by letter.</p>
+    </div>
+  </details>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="/apps-data.js"></script>
+<script src="/script.js"></script>
+<script src="/early-years/early-years.js"></script>
+<script src="/us/kindergarten/sight-words-data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var DATA = window.TVSightWords;
+  var SETS = [
+    { id: "preprimer", label: "Set 1: Pre-Primer", words: DATA.preprimer },
+    { id: "primer", label: "Set 2: Primer", words: DATA.primer },
+    { id: "both", label: "Both Sets", words: DATA.preprimer.concat(DATA.primer) }
+  ];
+  var MODES = [ { id: "cards", label: "Flash Cards" }, { id: "find", label: "Find the Word" } ];
+  var state = { set: SETS[0], mode: null, queue: [], index: 0, roundStars: 0 };
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  /* Read a word aloud with an American voice where the browser has one. */
+  var canSpeak = "speechSynthesis" in window && typeof SpeechSynthesisUtterance === "function";
+  function say(word){
+    if (!canSpeak) return;
+    try {
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(word);
+      u.lang = "en-US";
+      u.rate = 0.8;
+      var voices = window.speechSynthesis.getVoices() || [];
+      var v = voices.filter(function(x){ return /^en-US/i.test(x.lang); })[0];
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  function listenBtn(id){
+    return canSpeak ? '<button type="button" class="ey-btn ey-btn--soft ey-btn--sm sw-listen" id="' + id + '"><span aria-hidden="true">🔊</span> Hear it</button>' : "";
+  }
+
+  $("mascotWrap").innerHTML = EY.mascot("neutral", "The Teacher Vault mascot smiling", { size: 110, animate: "float" }) +
+    '<div style="margin-top:8px;">' + EY.speech("Let\'s read some words!") + '</div>';
+
+  function makeChoices(grid, items, onPick, isActive){
+    grid.innerHTML = "";
+    items.forEach(function(item){
+      var btn = EY.el('<button type="button" class="ey-choice" style="font-size:1.05rem;">' + item.label + '</button>');
+      if (isActive(item)) btn.classList.add("ey-choice--active");
+      btn.addEventListener("click", function(){
+        Array.prototype.forEach.call(grid.children, function(b){ b.classList.remove("ey-choice--active"); });
+        btn.classList.add("ey-choice--active");
+        onPick(item);
+      });
+      grid.appendChild(btn);
+    });
+  }
+  makeChoices($("setGrid"), SETS, function(s){ state.set = s; if (state.mode) start(state.mode); }, function(s){ return s === state.set; });
+  makeChoices($("modeGrid"), MODES, function(m){ start(m.id); }, function(){ return false; });
+
+  var panel = $("activityPanel");
+
+  function start(mode){
+    state.mode = mode;
+    state.queue = EY.shuffle(state.set.words);
+    state.index = 0;
+    state.roundStars = 0;
+    if (mode === "cards") renderCard(); else renderFind();
+  }
+
+  /* ---------- Flash Cards ---------- */
+  function renderCard(){
+    var word = state.queue[state.index];
+    panel.innerHTML =
+      '<p class="sw-count">Word ' + (state.index + 1) + ' of ' + state.queue.length + '</p>' +
+      '<div class="sw-card"><div class="sw-word">' + esc(word) + '</div></div>' +
+      '<div class="ey-btn-row" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">' +
+        '<button type="button" class="ey-btn ey-btn--soft ey-btn--sm" id="prevBtn"' + (state.index === 0 ? " disabled" : "") + '>Back</button>' +
+        listenBtn("hearBtn") +
+        '<button type="button" class="ey-btn ey-btn--primary" id="nextBtn">' + (state.index === state.queue.length - 1 ? "Start Again" : "Next Word") + '</button>' +
+      '</div>';
+    if ($("hearBtn")) $("hearBtn").addEventListener("click", function(){ say(word); });
+    $("prevBtn").addEventListener("click", function(){ if (state.index > 0) { state.index--; renderCard(); } });
+    $("nextBtn").addEventListener("click", function(){
+      if (state.index >= state.queue.length - 1) { start("cards"); return; }
+      state.index++; renderCard();
+    });
+  }
+
+  /* ---------- Find the Word ---------- */
+  function renderFind(){
+    var word = state.queue[state.index % state.queue.length];
+    var pool = state.set.words.filter(function(w){ return w !== word; });
+    var options = EY.shuffle([word].concat(EY.pickN(pool, 2)));
+    var prompt = canSpeak
+      ? EY.speech("Listen, then tap the word you hear!")
+      : EY.speech('Can you find <span class="sw-prompt-word">' + esc(word) + '</span>?');
+
+    panel.innerHTML =
+      '<div class="ey-mascot-row" style="justify-content:center;margin-bottom:10px;">' +
+        EY.mascot("point-up", "The Teacher Vault mascot pointing at the words", { size: 64 }) + prompt +
+      '</div>' +
+      (canSpeak ? '<div class="ey-center" style="margin-bottom:16px;">' + listenBtn("hearBtn") + '</div>' : "") +
+      '<div class="sw-choices" id="findGrid"></div>' +
+      '<div id="findStars"></div><div id="findFeedback" class="ey-center"></div>';
+    $("findStars").innerHTML = EY.stars(5, state.roundStars);
+    if ($("hearBtn")) { $("hearBtn").addEventListener("click", function(){ say(word); }); say(word); }
+
+    var grid = $("findGrid");
+    options.forEach(function(w){
+      var b = EY.el('<button type="button" class="ey-choice">' + esc(w) + '</button>');
+      b.addEventListener("click", function(){
+        if (grid.dataset.answered) return;
+        grid.dataset.answered = "1";
+        var correct = w === word;
+        Array.prototype.forEach.call(grid.children, function(x){
+          x.disabled = true;
+          if (x.textContent === word) x.classList.add("is-correct");
+          else if (x === b) x.classList.add("is-incorrect");
+        });
+        var fb = $("findFeedback");
+        if (correct) {
+          state.roundStars = Math.min(5, state.roundStars + 1);
+          $("findStars").innerHTML = EY.stars(5, state.roundStars);
+          fb.innerHTML = '<p style="color:var(--ey-green);font-weight:800;font-size:1.1rem;">Yes! That says &ldquo;' + esc(word) + '.&rdquo;</p>';
+        } else {
+          fb.innerHTML = '<p style="color:var(--ey-orange-dark);font-weight:800;font-size:1.1rem;">Nearly! This one says &ldquo;' + esc(word) + '.&rdquo;</p>';
+          say(word);
+        }
+        fb.appendChild(EY.el('<div style="margin-top:14px;"><button type="button" class="ey-btn ey-btn--primary" id="nextFindBtn">Next Word</button></div>'));
+        $("nextFindBtn").addEventListener("click", function(){ state.index++; renderFind(); });
+      });
+      grid.appendChild(b);
+    });
+  }
+})();
+</script>
+</body>
+</html>

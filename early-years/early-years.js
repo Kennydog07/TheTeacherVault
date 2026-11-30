@@ -4,12 +4,12 @@
   "use strict";
 
   var MASCOT_SRC = {
-    neutral: "../images/early-years/mascot-neutral.png",
-    "neutral-small": "../images/early-years/mascot-neutral-small.png",
-    "point-left": "../images/early-years/mascot-point-left.png",
-    "point-right": "../images/early-years/mascot-point-right.png",
-    "point-up": "../images/early-years/mascot-point-up.png",
-    cheer: "../images/early-years/mascot-cheer.png"
+    neutral: "/images/early-years/mascot-neutral.png",
+    "neutral-small": "/images/early-years/mascot-neutral-small.png",
+    "point-left": "/images/early-years/mascot-point-left.png",
+    "point-right": "/images/early-years/mascot-point-right.png",
+    "point-up": "/images/early-years/mascot-point-up.png",
+    cheer: "/images/early-years/mascot-cheer.png"
   };
 
   // pose: one of the keys above. alt: meaningful alt text, or "" for decorative.

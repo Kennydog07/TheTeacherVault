@@ -27,7 +27,13 @@
   var ONE_YEAR = 31536000;
 
   var US_PAGES = {
-    "/": "/us/"
+    "/": "/us/",
+    "/early-years": "/us/kindergarten/",
+    "/early-years/letter-sound-explorer": "/us/kindergarten/letter-sounds",
+    "/early-years/beginning-sounds": "/us/kindergarten/beginning-sounds",
+    "/early-years/cvc-word-builder": "/us/kindergarten/cvc-words",
+    "/early-years/numbers-to-10": "/us/kindergarten/counting-to-20",
+    "/early-years/pattern-detective": "/us/kindergarten/patterns"
   };
 
   var SHARED = [
@@ -106,7 +112,7 @@
     if (edition === "shared") return location.pathname + location.search + location.hash;
     if (target === "us") return US_PAGES[path] || "/us/";
     for (var uk in US_PAGES) {
-      if (US_PAGES[uk] === path) return uk;
+      if (normalise(US_PAGES[uk]) === path) return uk;
     }
     return "/";
   }
