@@ -253,7 +253,7 @@ const NAV_LINKS_US = [
         heading: "Elementary School",
         items: [
           { href: "/us/kindergarten/", label: "Kindergarten (Ages 5–6)" },
-          { href: "/us/#grades-1-2", label: "Grades 1–2 (Ages 6–8)" },
+          { href: "/us/grades-1-2/", label: "Grades 1–2 (Ages 6–8)" },
           { href: "/us/#grades-3-5", label: "Grades 3–5 (Ages 8–11)" }
         ]
       },

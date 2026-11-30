@@ -33,7 +33,16 @@
     "/early-years/beginning-sounds": "/us/kindergarten/beginning-sounds",
     "/early-years/cvc-word-builder": "/us/kindergarten/cvc-words",
     "/early-years/numbers-to-10": "/us/kindergarten/counting-to-20",
-    "/early-years/pattern-detective": "/us/kindergarten/patterns"
+    "/early-years/pattern-detective": "/us/kindergarten/patterns",
+    "/ks1": "/us/grades-1-2/",
+    "/ks1/addition-subtraction": "/us/grades-1-2/addition-subtraction",
+    "/ks1/number-bonds": "/us/grades-1-2/number-bonds",
+    "/ks1/maths-challenge": "/us/grades-1-2/math-challenge",
+    "/ks1/time-money": "/us/grades-1-2/time-money",
+    "/ks1/phonics-practice": "/us/grades-1-2/phonics",
+    "/ks1/common-exception-words": "/us/grades-1-2/sight-words",
+    "/ks1/sentence-builder": "/us/grades-1-2/sentence-builder",
+    "/ks1/reading-comprehension": "/us/grades-1-2/reading-comprehension"
   };
 
   var SHARED = [
