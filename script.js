@@ -242,13 +242,14 @@ const NAV_LINKS_US = [
       { href: "/us/report-writer", label: "Report Card Comments", chalk: "gold" },
       { href: "/us/lesson-planner", label: "Lesson Planner", chalk: "peach" },
       { href: "/us/feedback-fixer", label: "Feedback Fixer", chalk: "sunshine" },
-      { href: "/us/teacher-tools/random-student-picker", label: "Random Name Picker", chalk: "mint" }
+      { href: "/us/teacher-tools/random-student-picker", label: "Random Name Picker", chalk: "mint" },
+      { href: "/us/guides/", label: "Guides", chalk: "peach" }
     ]
   },
   {
     label: "Grades",
     chalk: "blue",
-    hub: { href: "/us/#grades", label: "All Grade Levels" },
+    hub: { href: "/us/student-apps", label: "All Student Apps" },
     groups: [
       {
         heading: "Elementary School",
@@ -270,14 +271,29 @@ const NAV_LINKS_US = [
   {
     label: "AI & Coding",
     chalk: "pink",
-    hub: { href: "/us/#ai", label: "All AI Activities" },
+    hub: { href: "/us/ai-explorers/", label: "All AI Activities" },
     groups: [
       {
-        heading: "Learn About AI (Grades 4–6)",
+        heading: "Learn About AI (Grades 4–5)",
         items: [
-          { href: "/ai-explorers/what-is-ai", label: "What Is AI?" },
-          { href: "/ai-explorers/prompt-builder", label: "Prompt Builder" },
-          { href: "/ai-explorers/ai-detective", label: "AI Detective" }
+          { href: "/us/ai-explorers/what-is-ai", label: "What Is AI?" },
+          { href: "/us/ai-explorers/prompt-builder", label: "Prompt Builder" },
+          { href: "/us/ai-explorers/ai-detective", label: "AI Detective" }
+        ]
+      },
+      {
+        heading: "Learn To Code",
+        items: [
+          { href: "/us/ai-explorers/train-the-robot", label: "Train The Robot" },
+          { href: "/us/ai-explorers/first-web-page", label: "Build Your First Web Page" }
+        ]
+      },
+      {
+        heading: "Code Quest (Grades K–2)",
+        items: [
+          { href: "/us/code-quest/", label: "Code Quest Hub" },
+          { href: "/us/code-quest/guide-the-robot", label: "Guide the Robot" },
+          { href: "/us/code-quest/create-and-save", label: "Create and Save" }
         ]
       }
     ]
@@ -300,6 +316,8 @@ const NAV_LINKS_US = [
     children: [
       { href: "/us/", label: "Home", chalk: "white" },
       { href: "/about", label: "About Us", chalk: "lilac" },
+      { href: "/us/faq", label: "FAQ", chalk: "rose" },
+      { href: "/us/free-resources", label: "Free Resources", chalk: "sunshine" },
       { href: "/contact", label: "Contact", chalk: "mint" }
     ]
   }
@@ -448,13 +466,13 @@ function renderHeader() {
       '</nav>' +
       '<div class="header-cta">' +
         (window.TVRegion ? window.TVRegion.switchHtml() : '') +
-        (isUsEdition() ? '<a href="/us/#grades" class="btn btn--ghost btn--sm">Browse by Grade</a>' : '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>') +
+        (isUsEdition() ? '<a href="/us/apps" class="btn btn--ghost btn--sm">Browse All</a>' : '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>') +
         '<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">' + ICONS.menu + '</button>' +
       '</div>' +
     '</div>' +
     '<div class="mobile-nav" id="mobileNav">' +
       mobileLinkHtml() +
-      (isUsEdition() ? '<a href="/us/#grades" class="btn btn--primary btn--sm">Browse by Grade</a>' : '<a href="/apps" class="btn btn--primary btn--sm">Browse All Apps</a>') +
+      (isUsEdition() ? '<a href="/us/apps" class="btn btn--primary btn--sm">Browse All</a>' : '<a href="/apps" class="btn btn--primary btn--sm">Browse All Apps</a>') +
     '</div>'
   );
 }
@@ -474,10 +492,13 @@ function renderFooter() {
           (isUsEdition() ?
           '<ul>' +
             '<li><a href="/us/teacher-tools/">Teacher Tools</a></li>' +
-            '<li><a href="/us/#grades">Grade Levels</a></li>' +
+            '<li><a href="/us/student-apps">Student Apps</a></li>' +
+            '<li><a href="/us/ai-explorers/">AI &amp; Coding</a></li>' +
+            '<li><a href="/us/code-quest/">Code Quest</a></li>' +
             '<li><a href="/us/printables/">Printables</a></li>' +
-            '<li><a href="/us/#ai">AI Activities</a></li>' +
-            '<li><a href="/us/">US Home</a></li>' +
+            '<li><a href="/us/guides/">Guides</a></li>' +
+            '<li><a href="/us/apps">All Resources</a></li>' +
+            '<li><a href="/us/free-resources">Free Resources</a></li>' +
           '</ul>' :
           '<ul>' +
             '<li><a href="/teacher-tools">Teacher Tools</a></li>' +
@@ -497,7 +518,7 @@ function renderFooter() {
           '<h4>Company</h4>' +
           '<ul>' +
             '<li><a href="/about">About</a></li>' +
-            '<li><a href="/faq">FAQ</a></li>' +
+            '<li><a href="' + (isUsEdition() ? '/us/faq' : '/faq') + '">FAQ</a></li>' +
             '<li><a href="/contact">Contact</a></li>' +
             '<li><a href="https://www.pinterest.com/theteachervault/" target="_blank" rel="noopener">Pinterest</a></li>' +
             '<li><a href="https://www.facebook.com/profile.php?id=61587245637113" target="_blank" rel="noopener">Facebook</a></li>' +

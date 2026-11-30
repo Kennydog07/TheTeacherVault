@@ -112,11 +112,19 @@
   <section class="section" id="ai">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Ages 9&ndash;11</span>
-        <h2>Learn about AI</h2>
-        <p class="lede">Interactive activities that help children understand AI, write better prompts and check what AI tells them. Great at school or at home.</p>
+        <span class="eyebrow">AI &amp; coding &middot; Grades K&ndash;5</span>
+        <h2>Learn about AI and coding</h2>
+        <p class="lede">Interactive activities that help children understand AI, write better prompts, check what AI tells them and write their first code. Great at school or at home.</p>
       </div>
-      <div class="card-grid" id="usAiGrid"></div>
+      <div class="us-tools">
+        <a class="us-tool" href="/us/ai-explorers/what-is-ai"><span aria-hidden="true">🧠</span><strong>What Is AI?</strong><small>Spot the patterns behind everyday AI. Grades 4&ndash;5.</small></a>
+        <a class="us-tool" href="/us/ai-explorers/prompt-builder"><span aria-hidden="true">🧱</span><strong>Prompt Builder</strong><small>Build clear prompts block by block. Grades 4&ndash;5.</small></a>
+        <a class="us-tool" href="/us/ai-explorers/ai-detective"><span aria-hidden="true">🔍</span><strong>AI Detective</strong><small>Check whether an AI answer is right. Grades 4&ndash;5.</small></a>
+        <a class="us-tool" href="/us/ai-explorers/train-the-robot"><span aria-hidden="true">🤖</span><strong>Train the Robot</strong><small>30 coding levels with sequences and loops. Grades 4&ndash;5.</small></a>
+        <a class="us-tool" href="/us/ai-explorers/first-web-page"><span aria-hidden="true">🌐</span><strong>Build Your First Web Page</strong><small>Real HTML and CSS with a live preview. Grades 4&ndash;5.</small></a>
+        <a class="us-tool" href="/us/code-quest/"><span aria-hidden="true">🧭</span><strong>Code Quest</strong><small>Seven first coding activities. Grades K&ndash;2.</small></a>
+      </div>
+      <p style="margin-top:18px;"><a href="/us/ai-explorers/" class="btn btn--primary">All AI activities &rarr;</a> <a href="/us/code-quest/" class="btn btn--ghost">Code Quest &rarr;</a></p>
     </div>
   </section>
 
@@ -167,14 +175,49 @@
 
 <footer class="site-footer" id="site-footer"></footer>
 
+<!-- What’s New tickertape (US): new free resources. -->
+<aside class="whats-new-ticker" id="whatsNewTicker" aria-label="What’s New">
+  <p class="whats-new-ticker__label" aria-hidden="true">What’s New</p>
+  <div class="whats-new-ticker__viewport">
+    <div class="whats-new-ticker__track" id="whatsNewTrack">
+      <div class="whats-new-ticker__group">
+        <a class="whats-new-ticker__item chalk--sunshine" href="/us/printables/">66 Printable Worksheets <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--pink" href="/us/code-quest/">Code Quest: K–2 Coding <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--mint" href="/us/ai-explorers/">AI &amp; Coding Activities <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--coral" href="/us/teacher-tools/">32 Teacher Tools <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--lilac" href="/us/guides/">Parent &amp; Teacher Guides <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--blue" href="/us/high-school/">High School Study Guides <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+      </div>
+      <div class="whats-new-ticker__group" aria-hidden="true">
+        <a class="whats-new-ticker__item chalk--sunshine" href="/us/printables/" tabindex="-1">66 Printable Worksheets <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--pink" href="/us/code-quest/" tabindex="-1">Code Quest: K–2 Coding <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--mint" href="/us/ai-explorers/" tabindex="-1">AI &amp; Coding Activities <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--coral" href="/us/teacher-tools/" tabindex="-1">32 Teacher Tools <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--lilac" href="/us/guides/" tabindex="-1">Parent &amp; Teacher Guides <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+        <a class="whats-new-ticker__item chalk--blue" href="/us/high-school/" tabindex="-1">High School Study Guides <span class="whats-new-ticker__price">Free</span></a>
+        <span class="whats-new-ticker__sep" aria-hidden="true">✦</span>
+      </div>
+    </div>
+  </div>
+</aside>
+
+
 <script src="/apps-data.js"></script>
 <script src="/script.js"></script>
+<script src="/whats-new.js"></script>
 <script>
   document.getElementById("heroLogo").innerHTML = chalkLogo("lg");
-  var pick = function (ids) { return ids.map(getAppById).filter(Boolean); };
-  renderCardGrid(document.getElementById("usAiGrid"), pick([
-    "ai-explorers-what-is-ai", "ai-explorers-prompt-builder", "ai-explorers-ai-detective"
-  ]));
   renderNewsletterCTA(document.getElementById("newsletterCta"));
 </script>
 </body>

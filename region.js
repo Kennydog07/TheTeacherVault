@@ -96,6 +96,37 @@
     "/revision-apps/gcse-maths": "/us/high-school/math",
     "/revision-apps/gcse-french": "/us/high-school/french",
     "/revision-apps/gcse-german": "/us/high-school/german",
+    "/ai-explorers": "/us/ai-explorers/",
+    "/ai-explorers/what-is-ai": "/us/ai-explorers/what-is-ai",
+    "/ai-explorers/prompt-builder": "/us/ai-explorers/prompt-builder",
+    "/ai-explorers/ai-detective": "/us/ai-explorers/ai-detective",
+    "/ai-explorers/train-the-robot": "/us/ai-explorers/train-the-robot",
+    "/ai-explorers/first-web-page": "/us/ai-explorers/first-web-page",
+    "/ai-explorers/certificate": "/us/ai-explorers/certificate",
+    "/code-quest": "/us/code-quest/",
+    "/code-quest/guide-the-robot": "/us/code-quest/guide-the-robot",
+    "/code-quest/put-it-in-order": "/us/code-quest/put-it-in-order",
+    "/code-quest/find-the-bug": "/us/code-quest/find-the-bug",
+    "/code-quest/repeat-it": "/us/code-quest/repeat-it",
+    "/code-quest/choose-a-route": "/us/code-quest/choose-a-route",
+    "/code-quest/computer-ai-or-person": "/us/code-quest/computer-ai-or-person",
+    "/code-quest/create-and-save": "/us/code-quest/create-and-save",
+    "/code-quest/teacher-overview": "/us/code-quest/teacher-overview",
+    "/code-quest/certificate": "/us/code-quest/certificate",
+    "/guides": "/us/guides/",
+    "/guides/4-year-old-letter-sounds": "/us/guides/4-year-old-letter-sounds",
+    "/guides/cvc-words-parent-guide": "/us/guides/cvc-words-parent-guide",
+    "/guides/early-years-maths-games": "/us/guides/kindergarten-math-games",
+    "/guides/numbers-to-20-at-home": "/us/guides/numbers-to-20-at-home",
+    "/guides/help-6-year-old-reading": "/us/guides/help-6-year-old-reading",
+    "/guides/ks1-maths-parent-guide": "/us/guides/grades-1-2-math-parent-guide",
+    "/guides/ks2-reading-comprehension-parent-guide": "/us/guides/grades-3-5-reading-comprehension-parent-guide",
+    "/guides/how-to-write-school-reports-faster": "/us/guides/how-to-write-report-card-comments-faster",
+    "/guides/macbeth-key-quotes-gcse": "/us/guides/macbeth-key-quotes",
+    "/apps": "/us/apps",
+    "/student-apps": "/us/student-apps",
+    "/free-resources": "/us/free-resources",
+    "/faq": "/us/faq",
     "/printables": "/us/printables/",
     "/printables/early-years": "/us/printables/kindergarten",
     "/printables/ks1": "/us/printables/grades-1-2",
@@ -144,11 +175,7 @@
   };
 
   var SHARED = [
-    "/about", "/contact", "/privacy", "/terms", "/refunds", "/404",
-    "/ai-explorers/what-is-ai",
-    "/ai-explorers/prompt-builder",
-    "/ai-explorers/ai-detective",
-    "/ai-explorers/certificate"
+    "/about", "/contact", "/privacy", "/terms", "/refunds", "/404"
   ];
 
   var NAMES = { uk: "UK", us: "USA" };
@@ -206,7 +233,7 @@
 
   function counterpart(target) {
     if (edition === "shared") return location.pathname + location.search + location.hash;
-    if (target === "us") return US_PAGES[path] || "/us/";
+    if (target === "us") return US_PAGES[path] || (path.indexOf("/guides/") === 0 ? "/us/guides/" : "/us/");
     for (var uk in US_PAGES) {
       if (normalise(US_PAGES[uk]) === path) return uk;
     }

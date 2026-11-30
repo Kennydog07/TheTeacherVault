@@ -31,6 +31,15 @@
     { date: "2026-11-06", title: "Word Card Maker — free keyring word cards", url: "/teacher-apps/word-card-maker", price: "Free" }
   ];
 
+  /* US edition (pages under /us/): free US resources only. */
+  var WHATS_NEW_ITEMS_US = [
+    { date: "2026-11-30", title: "66 Printable Worksheets (US Letter)", url: "/us/printables/", price: "Free" },
+    { date: "2026-11-30", title: "Code Quest: K–2 Coding", url: "/us/code-quest/", price: "Free" },
+    { date: "2026-11-30", title: "AI & Coding Activities", url: "/us/ai-explorers/", price: "Free" },
+    { date: "2026-11-30", title: "Parent & Teacher Guides", url: "/us/guides/", price: "Free" },
+    { date: "2026-11-30", title: "32 Teacher Tools", url: "/us/teacher-tools/", price: "Free" },
+    { date: "2026-11-30", title: "High School Study Guides", url: "/us/high-school/", price: "Free" }
+  ];
   function getTzParts(date, timeZone) {
     var parts = {};
     new Intl.DateTimeFormat("en-GB", {
@@ -206,7 +215,8 @@
     var track = document.getElementById("whatsNewTrack");
     if (!ticker || !track) return;
 
-    var items = selectWhatsNewItems(WHATS_NEW_ITEMS, new Date());
+    var isUs = global.location && global.location.pathname.indexOf("/us/") === 0;
+    var items = selectWhatsNewItems(isUs ? WHATS_NEW_ITEMS_US : WHATS_NEW_ITEMS, new Date());
     if (!items.length) return;
     renderTicker(track, items);
   }
