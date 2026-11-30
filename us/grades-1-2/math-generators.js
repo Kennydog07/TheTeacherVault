@@ -274,7 +274,7 @@
     return {
       topic: "measurement", html: '<p class="mc-sub">You have ' + chosen.map(function (c) { return c + "¢"; }).join(" + ") + '. How much altogether?</p>',
       choices: options.map(function (o) { return o + "¢"; }), correctIndex: options.indexOf(total),
-      explanation: chosen.join("p + ") + "p = " + total + "p."
+      explanation: chosen.join("¢ + ") + "¢ = " + total + "¢."
     };
   }
 
