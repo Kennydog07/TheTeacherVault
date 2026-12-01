@@ -309,7 +309,8 @@ const NAV_LINKS_US = [
       { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
       { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
       { href: "/us/printables/high-school", label: "High School", chalk: "coral" },
-      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" }
+      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" },
+      { href: "/us/school-plays", label: "School Plays", chalk: "coral" }
     ]
   },
   {
@@ -501,6 +502,7 @@ function renderFooter() {
             '<li><a href="/us/guides/">Guides</a></li>' +
             '<li><a href="/us/apps">All Resources</a></li>' +
             '<li><a href="/us/pricing">Store</a></li>' +
+            '<li><a href="/us/school-plays">School Plays</a></li>' +
             '<li><a href="/us/free-resources">Free Resources</a></li>' +
           '</ul>' :
           '<ul>' +

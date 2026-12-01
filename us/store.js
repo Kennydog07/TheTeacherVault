@@ -14,7 +14,18 @@ window.TV_US_STORE = {
   "screen-free-multiplication-facts-pack": { price: "3.99", url: "" },
   "grades-6-8-math-gap-finder": { price: "3.99", url: "" },
   "grades-3-5-punctuation-toolkit": { price: "6.99", url: "" },
-  "grades-4-5-grammar-toolkit": { price: "11.99", url: "" }
+  "grades-4-5-grammar-toolkit": { price: "11.99", url: "" },
+  "the-odd-sock-us": { price: "11.99", url: "" },
+  "the-moon-who-was-scared-of-the-dark-us": { price: "11.99", url: "" },
+  "trash-day-rebellion-us": { price: "11.99", url: "" },
+  "lost-and-found-us": { price: "11.99", url: "" },
+  "unit-7-wants-a-birthday-us": { price: "11.99", url: "" },
+  "the-busy-inn-us": { price: "11.99", url: "" },
+  "run-run-gingerbread-man-us": { price: "11.99", url: "" },
+  "jack-and-the-beanstalk-us": { price: "11.99", url: "" },
+  "the-pied-piper-of-hamelin-us": { price: "11.99", url: "" },
+  "a-christmas-carol-us": { price: "11.99", url: "" },
+  "all-5-original-plays-bundle-us": { price: "34.99", url: "" }
 };
 (function () {
   var NEWS = "https://theteachervault.beehiiv.com/subscribe?utm_source=theteachervault&utm_medium=website&utm_campaign=us_store_coming_soon";
