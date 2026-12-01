@@ -2,6 +2,12 @@
    Paste each product's USD Gumroad link between the quotes. While a link is empty,
    its Buy button shows "Coming soon" and points to the newsletter instead. */
 window.TV_US_STORE = {
+  "report-writer-pro": { price: "5.99", url: "" },
+  "lesson-planner-pro": { price: "5.99", url: "" },
+  "mark-my-class-pro": { price: "5.99", url: "" },
+  "feedback-fixer-pro": { price: "3.99", url: "" },
+  "rubric-generator-pro": { price: "3.99", url: "" },
+  "task-twist-pro": { price: "3.99", url: "" },
   "snow-day-indoor-activity-pack": { price: "5.99", url: "" },
   "thanksgiving-kids-table-pack": { price: "6.99", url: "" },
   "christmas-countdown-planner-2026": { price: "6.99", url: "" },
@@ -16,12 +22,13 @@ window.TV_US_STORE = {
     document.querySelectorAll("[data-us-product]").forEach(function (a) {
       var p = window.TV_US_STORE[a.getAttribute("data-us-product")];
       if (!p) return;
+      var label = a.getAttribute("data-label");
       if (p.url) {
         a.href = p.url; a.target = "_blank"; a.rel = "noopener";
-        a.textContent = "Buy now — $" + p.price;
+        a.textContent = (label || "Buy now") + " — $" + p.price;
       } else {
         a.href = NEWS; a.target = "_blank"; a.rel = "noopener";
-        a.textContent = "Coming soon — get notified";
+        a.textContent = label ? label + " — coming soon" : "Coming soon — get notified";
         a.classList.add("is-coming-soon");
       }
     });
