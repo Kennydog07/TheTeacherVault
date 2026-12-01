@@ -10,7 +10,7 @@ window.TV_US_STORE = {
   "task-twist-pro": { price: "3.99", url: "" },
   "snow-day-indoor-activity-pack": { price: "5.99", url: "" },
   "thanksgiving-kids-table-pack": { price: "6.99", url: "" },
-  "christmas-countdown-planner-2026": { price: "6.99", url: "" },
+  "christmas-countdown-planner-2026": { price: "6.99", url: "https://teachervault.gumroad.com/l/us-christmas-countdown-2026" },
   "screen-free-multiplication-facts-pack": { price: "3.99", url: "" },
   "grades-6-8-math-gap-finder": { price: "3.99", url: "" },
   "grades-3-5-punctuation-toolkit": { price: "6.99", url: "" },
