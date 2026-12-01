@@ -311,10 +311,10 @@ const NAV_LINKS_US = [
       { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
       { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
       { href: "/us/printables/high-school", label: "High School", chalk: "coral" },
-      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" },
-      { href: "/us/school-plays", label: "School Plays", chalk: "coral" }
+      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" }
     ]
   },
+  { href: "/us/school-plays", label: "School Plays", chalk: "coral" },
   {
     label: "About",
     chalk: "lilac",
