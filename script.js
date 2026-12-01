@@ -140,6 +140,7 @@ const NAV_LINKS = [
     chalk: "yellow",
     children: [
       { href: "/teacher-tools", label: "Teacher Tools", chalk: "yellow" },
+      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" },
       { href: "/guides", label: "Guides", chalk: "peach" },
       { href: "/apps?tier=pro", label: "Pro Apps", chalk: "gold" },
       { href: "/pricing", label: "Pricing", chalk: "sunshine" }
@@ -213,7 +214,8 @@ const NAV_LINKS = [
       { href: "/printables/ks2", label: "KS2 (Years 3–6)", chalk: "green" },
       { href: "/printables/ks3", label: "KS3 (Years 7–9)", chalk: "lilac" },
       { href: "/printables/gcse", label: "GCSE (Years 10–11)", chalk: "coral" },
-      { href: "/printables/ai-coding", label: "AI & Coding", chalk: "pink" }
+      { href: "/printables/ai-coding", label: "AI & Coding", chalk: "pink" },
+      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" }
     ]
   },
   { href: "/school-plays", label: "School Plays", chalk: "coral" },
