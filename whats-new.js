@@ -23,6 +23,7 @@
 
   var WHATS_NEW_ITEMS = [
     { date: "2026-12-01", title: "NEW Curriculum Updates UK — 6 free printable packs", url: "/curriculum-updates-uk", price: "Free" },
+    { date: "2026-12-01", title: "KS2 Christmas Maths Mysteries", url: "/ks2-christmas-maths-mysteries", price: "£2.08" },
     { date: "2026-11-12", title: "Upper KS2 Grammar Toolkit", url: "/upper-ks2-grammar-toolkit", price: "£9.99" },
     { date: "2026-11-11", title: "Thanksgiving Kids’ Table Activity Pack", url: "/thanksgiving-kids-table-pack", price: "£5.99" },
     { date: "2026-11-11", title: "Cold Day Indoor Activity Pack", url: "/cold-day-indoor-activity-pack", price: "£4.99" },
