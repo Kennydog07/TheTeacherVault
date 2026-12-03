@@ -16,15 +16,15 @@ window.TV_US_STORE = {
   "grades-3-5-punctuation-toolkit": { price: "5.99", url: "https://teachervault.gumroad.com/l/us-grades-3-5-punctuation" },
   "grades-4-5-grammar-toolkit": { price: "11.99", url: "https://teachervault.gumroad.com/l/us-grades-4-5-grammar" },
   "the-odd-sock-us": { price: "9.99", url: "" },
-  "the-moon-who-was-scared-of-the-dark-us": { price: "9.99", url: "" },
+  "the-moon-who-was-scared-of-the-dark-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/the-moon-who-was-scared-of-the-dark-us" },
   "trash-day-rebellion-us": { price: "9.99", url: "" },
   "lost-and-found-us": { price: "9.99", url: "" },
   "unit-7-wants-a-birthday-us": { price: "9.99", url: "" },
-  "the-busy-inn-us": { price: "9.99", url: "" },
+  "the-busy-inn-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/the-busy-inn-us" },
   "run-run-gingerbread-man-us": { price: "9.99", url: "" },
   "jack-and-the-beanstalk-us": { price: "9.99", url: "" },
   "the-pied-piper-of-hamelin-us": { price: "9.99", url: "" },
-  "a-christmas-carol-us": { price: "9.99", url: "" },
+  "a-christmas-carol-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/a-christmas-carol-us" },
   "all-5-original-plays-bundle-us": { price: "34.99", url: "" },
   "grade-3-winter-math-review": { price: "2.75", url: "https://teachervault.gumroad.com/l/grade-3-winter-math-review" }
 
