@@ -2288,3 +2288,73 @@ html.region-chooser-open, html.region-chooser-open body { overflow: hidden; }
   background: #1e3a30; color: var(--pro-text); font-size: 0.75rem; font-weight: 700;
 }
 @media (prefers-reduced-motion: reduce) { .region-chooser__option { transition: none; } .region-chooser__option:hover { transform: none; } }
+
+/* --------------------------------------------------------------------------
+   Homepage “Breaking news” (UK + US home pages)
+   Sits under the two “For …” cards in .hero-side. Headlines are typed out by
+   /breaking-news.js in the chalk font. Stories live in /data/news-*.json.
+   -------------------------------------------------------------------------- */
+.hero-side { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.hero-side .hero-paths { margin-bottom: 4px; }
+.bn { display: flex; flex-direction: column; gap: 12px; margin: 0 0 10px; min-width: 0; }
+.bn[hidden] { display: none; }
+.bn__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.bn__label {
+  display: inline-flex; align-items: center; gap: 8px; margin: 0;
+  font-family: var(--font-body); font-size: 0.75rem; font-weight: 800;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-light);
+}
+.bn__dot {
+  width: 9px; height: 9px; border-radius: 50%; background: var(--gold-light);
+  box-shadow: 0 0 0 0 rgba(226, 198, 128, 0.6); animation: bnPulse 1.8s ease-out infinite;
+}
+.bn__region { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--chalk-dim); }
+.bn__updated { margin: 0 0 0 auto; font-size: 0.8rem; color: var(--chalk-dim); }
+.bn__list { display: grid; gap: 12px; }
+.bn-story {
+  display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; min-width: 0;
+  border-radius: var(--radius-lg); border: 2px solid rgba(245, 242, 232, 0.18);
+  background: rgba(245, 242, 232, 0.05);
+}
+.bn-story__title { margin: 0; font-family: var(--font-chalk); font-weight: 400; font-size: clamp(1.05rem, 4.3vw, 1.3rem); line-height: 1.3; }
+.bn-story__title a { display: grid; color: var(--chalk-white); text-decoration: none; overflow-wrap: anywhere; }
+.bn-story__title a:hover, .bn-story__title a:focus-visible { color: var(--gold-light); }
+.bn-story__title a:focus-visible, .bn-story__go:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; border-radius: 4px; }
+.bn-story__summary { margin: 0; font-size: 0.95rem; color: var(--chalk-dim); }
+.bn-story__meta { margin: 0; font-size: 0.8rem; color: var(--chalk-dim); }
+.bn-story__source { font-weight: 800; color: var(--gold-light); }
+.bn-story__go { align-self: flex-start; margin-top: 2px; font-weight: 800; color: var(--gold-light); text-decoration: none; }
+.bn-story__go:hover { text-decoration: underline; }
+
+/* Typewriter: the invisible sizer holds the final layout; the typed text sits on top of it. */
+.bn-type__sizer, .bn-type__live { grid-area: 1 / 1; }
+.bn-type__sizer { visibility: hidden; }
+.bn-type__live { white-space: pre-wrap; }
+.bn-type__cursor { visibility: hidden; margin-left: 1px; }
+.bn-type__cursor.is-active { visibility: visible; animation: heroStatBlink 1s step-end infinite; color: var(--gold-light); }
+.bn--typing .bn-story--done:last-child .bn-type__cursor { visibility: visible; animation: heroStatBlink 1s step-end infinite; color: var(--gold-light); }
+.bn--typing .bn-story--pending .bn-story__summary,
+.bn--typing .bn-story--pending .bn-story__meta,
+.bn--typing .bn-story--pending .bn-story__go,
+.bn--typing .bn-story--typing .bn-story__summary,
+.bn--typing .bn-story--typing .bn-story__meta,
+.bn--typing .bn-story--typing .bn-story__go { opacity: 0; }
+.bn--typing .bn-story--done .bn-story__summary,
+.bn--typing .bn-story--done .bn-story__meta,
+.bn--typing .bn-story--done .bn-story__go { animation: bnFade 0.5s ease both; }
+@keyframes bnFade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes bnPulse { 70% { box-shadow: 0 0 0 9px rgba(226, 198, 128, 0); } 100% { box-shadow: 0 0 0 0 rgba(226, 198, 128, 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .bn__dot, .bn-type__cursor, .bn-story * { animation: none !important; }
+  .bn-type__cursor { display: none; }
+  .bn-story__summary, .bn-story__meta, .bn-story__go { opacity: 1 !important; }
+}
+@media (max-width: 520px) {
+  .bn-story { padding: 14px 16px; }
+  .bn__updated { margin-left: 0; width: 100%; }
+}
+/* The home page hero's shorthand padding removed the container's side padding, so on phones the cards ran edge to edge. */
+@media (max-width: 720px) {
+  body[data-page="home"] .hero.container, body[data-page="us-home"] .hero.container { padding-left: 20px; padding-right: 20px; }
+}
+@media print { .bn { display: none; } }
