@@ -25,7 +25,8 @@ window.TV_US_STORE = {
   "jack-and-the-beanstalk-us": { price: "11.99", url: "" },
   "the-pied-piper-of-hamelin-us": { price: "11.99", url: "" },
   "a-christmas-carol-us": { price: "11.99", url: "" },
-  "all-5-original-plays-bundle-us": { price: "34.99", url: "" }
+  "all-5-original-plays-bundle-us": { price: "34.99", url: "" },
+  "grade-3-winter-math-review": { price: "2.75", url: "https://teachervault.gumroad.com/l/grade-3-winter-math-review" }
 };
 (function () {
   var NEWS = "https://theteachervault.beehiiv.com/subscribe?utm_source=theteachervault&utm_medium=website&utm_campaign=us_store_coming_soon";
