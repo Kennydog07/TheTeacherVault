@@ -2,12 +2,12 @@
    Paste each product's USD Gumroad link between the quotes. While a link is empty,
    its Buy button shows "Coming soon" and points to the newsletter instead. */
 window.TV_US_STORE = {
-  "report-writer-pro": { price: "5.99", url: "" },
-  "lesson-planner-pro": { price: "5.99", url: "" },
-  "mark-my-class-pro": { price: "5.99", url: "" },
-  "feedback-fixer-pro": { price: "3.99", url: "" },
-  "rubric-generator-pro": { price: "3.99", url: "" },
-  "task-twist-pro": { price: "3.99", url: "" },
+  "report-writer-pro": { price: "5.99", url: "https://teachervault.gumroad.com/l/us-report-writer-pro" },
+  "lesson-planner-pro": { price: "5.99", url: "https://teachervault.gumroad.com/l/us-lesson-planner-pro" },
+  "mark-my-class-pro": { price: "5.99", url: "https://teachervault.gumroad.com/l/us-mark-my-class-pro" },
+  "feedback-fixer-pro": { price: "3.99", url: "https://teachervault.gumroad.com/l/us-feedback-fixer-pro" },
+  "rubric-generator-pro": { price: "3.99", url: "https://teachervault.gumroad.com/l/us-rubric-generator-pro" },
+  "task-twist-pro": { price: "3.99", url: "https://teachervault.gumroad.com/l/us-task-twist-pro" },
   "snow-day-indoor-activity-pack": { price: "5.99", url: "https://teachervault.gumroad.com/l/us-snow-day-pack" },
   "thanksgiving-kids-table-pack": { price: "6.99", url: "https://teachervault.gumroad.com/l/us-thanksgiving-kids-table" },
   "christmas-countdown-planner-2026": { price: "6.99", url: "https://teachervault.gumroad.com/l/us-christmas-countdown-2026" },
