@@ -1,0 +1,20 @@
+{
+  "edition": "us",
+  "updated": "2026-12-04",
+  "stories": [
+    {
+      "headline": "New York City schools turn off Google Search AI in a standoff with the company",
+      "summary": "The nation's largest district disabled AI features in Google Search after Google refused to offer search without them, and is considering other search engines.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "Homework is fading from American classrooms, and the research is thinner than it looks",
+      "summary": "Nearly half of 9-year-olds now report no homework the day before, mostly because none was assigned, as researchers debate whether homework still helps students learn.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/",
+      "published": "2026-12-03"
+    }
+  ]
+}

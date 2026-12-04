@@ -720,11 +720,11 @@ body.nav-open .mobile-nav { display: flex; }
   z-index: 1;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 44px;
-  align-items: center;
+  gap: 28px;
+  align-items: start;
 }
 @media (min-width: 960px) {
-  .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 30px; }
+  .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 36px; }
 }
 
 .hero-content { text-align: center; }
@@ -2010,7 +2010,26 @@ table.compare td:first-child, table.compare th:first-child { border-right: 1px s
 .next-step-box__links a.alt { background: transparent; color: #f5f2e8; border: 2px solid rgba(245,242,232,0.5); }
 .next-step-box__links a:focus-visible { outline: 3px solid #f5f2e8; outline-offset: 2px; }
 
-.hero-paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 22px 0 10px; }
+.hero-paths { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 20px 0 18px; text-align: left; }
+@media (min-width: 640px) {
+  .hero-paths { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 960px) {
+  .hero-content .hero-path { padding: 12px 14px; }
+  .hero-content .hero-path__title { font-size: 1.2rem; }
+  body[data-page="home"] .hero,
+  body[data-page="us-home"] .hero { padding-top: 40px; padding-bottom: 28px; }
+  body[data-page="home"] .hero__logo,
+  body[data-page="us-home"] .hero__logo { margin-bottom: 14px; }
+  body[data-page="home"] .hero-paths,
+  body[data-page="us-home"] .hero-paths { margin: 12px 0 10px; }
+  body[data-page="home"] .hero h1,
+  body[data-page="us-home"] .hero h1 { margin-bottom: 8px; }
+  body[data-page="home"] .hero .lede,
+  body[data-page="us-home"] .hero .lede { margin-bottom: 14px; }
+  body[data-page="home"] .hero__logo .chalk-logo__img,
+  body[data-page="us-home"] .hero__logo .chalk-logo__img { width: 112px; height: 112px; }
+}
 .hero-path {
   display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border-radius: var(--radius-lg);
   border: 2px solid rgba(245,242,232,0.18); background: rgba(245,242,232,0.05); text-decoration: none; color: inherit;
@@ -2288,3 +2307,101 @@ html.region-chooser-open, html.region-chooser-open body { overflow: hidden; }
   background: #1e3a30; color: var(--pro-text); font-size: 0.75rem; font-weight: 700;
 }
 @media (prefers-reduced-motion: reduce) { .region-chooser__option { transition: none; } .region-chooser__option:hover { transform: none; } }
+
+/* --------------------------------------------------------------------------
+   Homepage “Breaking news” (UK + US home pages)
+   Sits in the right-hand hero column, beside the intro and path cards.
+   Headlines are typed out by /breaking-news.js in the chalk font.
+   Stories live in /data/news-*.json.
+   -------------------------------------------------------------------------- */
+.bn { display: flex; flex-direction: column; gap: 14px; margin: 0; min-width: 0; }
+.bn[hidden] { display: none; }
+.bn__head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "title updated"
+    "region updated";
+  align-items: start;
+  column-gap: 12px;
+  row-gap: 2px;
+}
+.bn__label {
+  grid-area: title;
+  display: inline-flex; align-items: center; gap: 12px; margin: 0;
+  font-family: var(--font-chalk); font-weight: 400;
+  font-size: clamp(1.85rem, 5vw, 2.5rem); line-height: 1.05;
+  letter-spacing: 0; text-transform: none; color: var(--gold-light);
+}
+.bn__dot {
+  width: 16px; height: 16px; flex-shrink: 0; border-radius: 50%;
+  background: var(--gold-light);
+  box-shadow: 0 0 0 0 rgba(226, 198, 128, 0.7); animation: bnPulse 1.8s ease-out infinite;
+}
+.bn__region {
+  grid-area: region; padding-left: 28px;
+  font-size: 1rem; font-weight: 800; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--chalk-dim);
+}
+.bn__updated {
+  grid-area: updated; margin: 0; padding-top: 0.55em;
+  font-size: 0.9rem; color: var(--chalk-dim); white-space: nowrap;
+}
+.bn__list { display: grid; gap: 12px; }
+.bn-story {
+  display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; min-width: 0;
+  border-radius: var(--radius-lg); border: 2px solid rgba(245, 242, 232, 0.18);
+  background: rgba(245, 242, 232, 0.05);
+}
+.bn-story__title { margin: 0; font-family: var(--font-chalk); font-weight: 400; font-size: clamp(1.05rem, 4.3vw, 1.3rem); line-height: 1.3; }
+.bn-story__title a { display: grid; color: var(--chalk-white); text-decoration: none; overflow-wrap: anywhere; }
+.bn-story__title a:hover, .bn-story__title a:focus-visible { color: var(--gold-light); }
+.bn-story__title a:focus-visible, .bn-story__go:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; border-radius: 4px; }
+.bn-story__summary { margin: 0; font-size: 0.95rem; color: var(--chalk-dim); }
+.bn-story__meta { margin: 0; font-size: 0.8rem; color: var(--chalk-dim); }
+.bn-story__source { font-weight: 800; color: var(--gold-light); }
+.bn-story__go { align-self: flex-start; margin-top: 2px; font-weight: 800; color: var(--gold-light); text-decoration: none; }
+.bn-story__go:hover { text-decoration: underline; }
+
+/* Typewriter: the invisible sizer holds the final layout; the typed text sits on top of it. */
+.bn-type__sizer, .bn-type__live { grid-area: 1 / 1; }
+.bn-type__sizer { visibility: hidden; }
+.bn-type__live { white-space: pre-wrap; }
+.bn-type__cursor { visibility: hidden; margin-left: 1px; }
+.bn-type__cursor.is-active { visibility: visible; animation: heroStatBlink 1s step-end infinite; color: var(--gold-light); }
+.bn--typing .bn-story--done:last-child .bn-type__cursor { visibility: visible; animation: heroStatBlink 1s step-end infinite; color: var(--gold-light); }
+.bn--typing .bn-story--pending .bn-story__summary,
+.bn--typing .bn-story--pending .bn-story__meta,
+.bn--typing .bn-story--pending .bn-story__go,
+.bn--typing .bn-story--typing .bn-story__summary,
+.bn--typing .bn-story--typing .bn-story__meta,
+.bn--typing .bn-story--typing .bn-story__go { opacity: 0; }
+.bn--typing .bn-story--done .bn-story__summary,
+.bn--typing .bn-story--done .bn-story__meta,
+.bn--typing .bn-story--done .bn-story__go { animation: bnFade 0.5s ease both; }
+@keyframes bnFade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes bnPulse { 70% { box-shadow: 0 0 0 14px rgba(226, 198, 128, 0); } 100% { box-shadow: 0 0 0 0 rgba(226, 198, 128, 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .bn__dot, .bn-type__cursor, .bn-story * { animation: none !important; }
+  .bn-type__cursor { display: none; }
+  .bn-story__summary, .bn-story__meta, .bn-story__go { opacity: 1 !important; }
+}
+@media (max-width: 640px) {
+  .bn__head {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "region"
+      "updated";
+  }
+  .bn__region { padding-left: 28px; }
+  .bn__updated { padding-top: 2px; white-space: normal; }
+}
+@media (max-width: 520px) {
+  .bn-story { padding: 14px 16px; }
+}
+/* The home page hero's shorthand padding removed the container's side padding, so on phones the cards ran edge to edge. */
+@media (max-width: 720px) {
+  body[data-page="home"] .hero.container, body[data-page="us-home"] .hero.container { padding-left: 20px; padding-right: 20px; }
+}
+@media print { .bn { display: none; } }
