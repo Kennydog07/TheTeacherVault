@@ -22,6 +22,7 @@
   var WEEKDAY_INDEX = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
 
   var WHATS_NEW_ITEMS = [
+    { date: "2026-12-04", title: "KS1 Christmas & Winter Reading Comprehension", url: "/ks1-christmas-reading-comprehension", price: "£2.49" },
     { date: "2026-12-01", title: "NEW Curriculum Updates UK — 6 free printable packs", url: "/curriculum-updates-uk", price: "Free" },
     { date: "2026-12-01", title: "KS2 Christmas Maths Mysteries", url: "/ks2-christmas-maths-mysteries", price: "£2.08" },
     { date: "2026-11-30", title: "Year 1 Phonics Screening Check Toolkit", url: "/y1-phonics-screening-check-toolkit", price: "£4.16" },
