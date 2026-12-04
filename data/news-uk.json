@@ -1,19 +1,19 @@
 {
   "edition": "uk",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "stories": [
     {
-      "headline": "Draft national curriculum is out: what changes in your subject",
-      "summary": "More weight on reading and oracy, an optional primary SPaG test, and consultation open until 7 February 2027.",
+      "headline": "Ofsted finds schools in the North three times more likely to fall short on curriculum",
+      "summary": "The annual report says nearly one in four schools in the North East and Yorkshire and the Humber were below the expected standard for curriculum and teaching.",
       "source": "Tes",
-      "url": "https://www.tes.com/magazine/analysis/general/new-national-curriculum-major-changes-subject",
-      "published": "2026-12-02"
+      "url": "https://www.tes.com/magazine/news/general/ofsted-annual-report-regional-differences-school-inspection-grades",
+      "published": "2026-12-03"
     },
     {
-      "headline": "Most Ofsted inspectors say the new framework has added to their workload",
-      "summary": "An FDA union survey found 61% felt the burden had risen, though almost half thought inspection quality had improved.",
+      "headline": "Teacher training bursaries cut again, with biology and geography losing theirs",
+      "summary": "Bursaries for chemistry, maths, physics and computing drop from £29,000 to £18,000 for 2027, and training providers call the late announcement short-sighted.",
       "source": "Schools Week",
-      "url": "https://schoolsweek.co.uk/new-ofsted-framework-has-increased-our-workload-say-inspectors/",
+      "url": "https://schoolsweek.co.uk/dfe-slashes-most-teacher-training-bursaries-again/",
       "published": "2026-12-03"
     }
   ]

@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "stories": [
     {
-      "headline": "Supreme Court hears AR-15 ban cases with school shootings in focus",
-      "summary": "Justices weighed how the rifles have been used in school attacks; the AFT and school nurse and psychologist groups backed the state bans.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/ar-15-use-in-school-shootings-takes-stage-in-supreme-court-arguments/876215/",
-      "published": "2026-12-02"
+      "headline": "New York City schools turn off Google Search AI in a standoff with the company",
+      "summary": "The nation's largest district disabled AI features in Google Search after Google refused to offer search without them, and is considering other search engines.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+      "published": "2026-12-03"
     },
     {
-      "headline": "Virginia tells every school district to review its hiring checks",
-      "summary": "After Albemarle County found screening gaps for 524 hires, the governor ordered all 131 districts to audit background checks.",
-      "source": "Education Week",
-      "url": "https://www.edweek.org/leadership/virginia-schools-hiring-practices-face-fresh-scrutiny-after-screening-failures/2026/12",
-      "published": "2026-12-01"
+      "headline": "Homework is fading from American classrooms, and the research is thinner than it looks",
+      "summary": "Nearly half of 9-year-olds now report no homework the day before, mostly because none was assigned, as researchers debate whether homework still helps students learn.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/",
+      "published": "2026-12-03"
     }
   ]
 }

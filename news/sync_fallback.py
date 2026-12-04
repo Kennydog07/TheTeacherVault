@@ -42,7 +42,7 @@ def block(data, edition):
     return (
         f'<section class="bn" id="breakingNews" data-edition="{edition}" data-src="/data/news-{edition}.json" aria-labelledby="bnTitle">'
         '<div class="bn__head">'
-        '<h2 class="bn__label" id="bnTitle"><span class="bn__dot" aria-hidden="true"></span>Breaking news</h2>'
+        '<h2 class="bn__label" id="bnTitle"><span class="bn__dot" aria-hidden="true"></span>Breaking News</h2>'
         f'<span class="bn__region">{region}</span>'
         f'<p class="bn__updated">Updated <time datetime="{esc(data["updated"])}">{fmt(data["updated"], edition)}</time></p>'
         '</div>'
