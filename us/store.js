@@ -15,18 +15,19 @@ window.TV_US_STORE = {
   "grades-6-8-math-gap-finder": { price: "3.99", url: "https://teachervault.gumroad.com/l/us-grades-6-8-math-gap" },
   "grades-3-5-punctuation-toolkit": { price: "5.99", url: "https://teachervault.gumroad.com/l/us-grades-3-5-punctuation" },
   "grades-4-5-grammar-toolkit": { price: "11.99", url: "https://teachervault.gumroad.com/l/us-grades-4-5-grammar" },
-  "the-odd-sock-us": { price: "9.99", url: "" },
+  "the-odd-sock-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/the-odd-sock-us" },
   "the-moon-who-was-scared-of-the-dark-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/the-moon-who-was-scared-of-the-dark-us" },
-  "trash-day-rebellion-us": { price: "9.99", url: "" },
-  "lost-and-found-us": { price: "9.99", url: "" },
-  "unit-7-wants-a-birthday-us": { price: "9.99", url: "" },
+  "trash-day-rebellion-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/trash-day-rebellion-us" },
+  "lost-and-found-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/lost-and-found-us" },
+  "unit-7-wants-a-birthday-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/unit-7-wants-a-birthday-us" },
   "the-busy-inn-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/the-busy-inn-us" },
-  "run-run-gingerbread-man-us": { price: "9.99", url: "" },
-  "jack-and-the-beanstalk-us": { price: "9.99", url: "" },
-  "the-pied-piper-of-hamelin-us": { price: "9.99", url: "" },
+  "run-run-gingerbread-man-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/run-run-gingerbread-man-us" },
+  "jack-and-the-beanstalk-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/jack-and-the-beanstalk-us" },
+  "the-pied-piper-of-hamelin-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/the-pied-piper-of-hamelin-us" },
   "a-christmas-carol-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/a-christmas-carol-us" },
   "all-5-original-plays-bundle-us": { price: "34.99", url: "" },
-  "grade-3-winter-math-review": { price: "2.75", url: "https://teachervault.gumroad.com/l/grade-3-winter-math-review" }
+  "grade-3-winter-math-review": { price: "2.75", url: "https://teachervault.gumroad.com/l/grade-3-winter-math-review" },
+  "grade-2-winter-fluency-passages": { price: "3.50", url: "https://teachervault.gumroad.com/l/grade-2-winter-fluency-passages" }
 
 };
 (function () {
