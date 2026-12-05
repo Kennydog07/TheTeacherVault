@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "stories": [
     {
-      "headline": "Ofsted finds schools in the North three times more likely to fall short on curriculum",
-      "summary": "The annual report says nearly one in four schools in the North East and Yorkshire and the Humber were below the expected standard for curriculum and teaching.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/ofsted-annual-report-regional-differences-school-inspection-grades",
-      "published": "2026-12-03"
+      "headline": "Government backs bill to make sex education compulsory up to 18",
+      "summary": "Ministers support a backbench bill requiring further education colleges to teach relationships and sex education to all under-18s in England.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo",
+      "published": "2026-12-04"
     },
     {
-      "headline": "Teacher training bursaries cut again, with biology and geography losing theirs",
-      "summary": "Bursaries for chemistry, maths, physics and computing drop from £29,000 to £18,000 for 2027, and training providers call the late announcement short-sighted.",
-      "source": "Schools Week",
-      "url": "https://schoolsweek.co.uk/dfe-slashes-most-teacher-training-bursaries-again/",
-      "published": "2026-12-03"
+      "headline": "Animal Farm and An Inspector Calls could drop off GCSE English lists",
+      "summary": "Draft plans would move the 'modern' text window to 1960 onwards, allow non-British authors again and cut anthology poems from 15 to 10.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-and-an-inspector-calls-set-to-be-dropped-from-english-gcse-curriculum",
+      "published": "2026-12-02"
     }
   ]
 }
