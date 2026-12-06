@@ -1,19 +1,19 @@
 {
   "edition": "us",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "stories": [
     {
-      "headline": "Education Department scraps 118 guidance documents for schools",
-      "summary": "The rescinded guidance, over 1,400 pages, includes many Title VI and Title IX resources on inclusion, and one expert warns of confusion for schools.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/education-department-rescinded-118-guidance-documents-for-districts/876502/",
+      "headline": "Watchdog details how Education Department's research arm was gutted",
+      "summary": "A GAO review found the Institute of Education Sciences cut 170 staff, about 90% of its workforce, and canceled over 100 contracts.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6061953/investigation-details-trump-administrations-efforts-to-dismantle-classroom-research",
       "published": "2026-12-04"
     },
     {
-      "headline": "Chicago Public Schools lays off 283 staff, including 105 teachers, midyear",
-      "summary": "After state lawmakers declined extra funding, CPS cut educators it rehired this fall, with their last day set for January 4.",
-      "source": "Chalkbeat",
-      "url": "https://www.chalkbeat.org/chicago/2026/12/04/cps-lays-off-283-employees-to-close-midyear-budget-deficit/",
+      "headline": "USDA proposes school meal overhaul: more protein, no deep-frying",
+      "summary": "The rule would limit processed foods and added sugars and require 100% whole grains, with costs put at $4.8 billion to $13 billion.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/what-would-usdas-proposed-school-meal-standards-cost/876499/",
       "published": "2026-12-04"
     }
   ]

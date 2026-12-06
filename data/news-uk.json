@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "stories": [
     {
-      "headline": "Government backs bill to make sex education compulsory up to 18",
-      "summary": "Ministers support a backbench bill requiring further education colleges to teach relationships and sex education to all under-18s in England.",
+      "headline": "Ofsted annual report: disadvantage gap still 'stubbornly' wide",
+      "summary": "The chief inspector warns that where pupils live still shapes results, and flags a 'crisis' of children disengaging from school.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo",
-      "published": "2026-12-04"
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo",
+      "published": "2026-12-03"
     },
     {
-      "headline": "Animal Farm and An Inspector Calls could drop off GCSE English lists",
-      "summary": "Draft plans would move the 'modern' text window to 1960 onwards, allow non-British authors again and cut anthology poems from 15 to 10.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-and-an-inspector-calls-set-to-be-dropped-from-english-gcse-curriculum",
-      "published": "2026-12-02"
+      "headline": "Teacher training targets met this year, but bursary cuts loom",
+      "summary": "Primary recruitment beat its 2026 target and secondary hit its goal, though cuts to bursaries could undo some of the progress.",
+      "source": "Tes",
+      "url": "https://www.tes.com/magazine/analysis/general/teacher-recruitment-targets-have-been-met-bursary-cuts",
+      "published": "2026-12-04"
     }
   ]
 }
