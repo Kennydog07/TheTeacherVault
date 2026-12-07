@@ -27,7 +27,8 @@ window.TV_US_STORE = {
   "a-christmas-carol-us": { price: "9.99", url: "https://teachervault.gumroad.com/l/a-christmas-carol-us" },
   "all-5-original-plays-bundle-us": { price: "34.99", url: "" },
   "grade-3-winter-math-review": { price: "2.75", url: "https://teachervault.gumroad.com/l/grade-3-winter-math-review" },
-  "grade-2-winter-fluency-passages": { price: "3.50", url: "https://teachervault.gumroad.com/l/grade-2-winter-fluency-passages" }
+  "grade-2-winter-fluency-passages": { price: "3.50", url: "https://teachervault.gumroad.com/l/grade-2-winter-fluency-passages" },
+  "grade-2-winter-break-packet": { price: "3.50", url: "https://teachervault.gumroad.com/l/grade-2-winter-break-packet" }
 
 };
 (function () {
