@@ -1,19 +1,19 @@
 {
   "edition": "us",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "stories": [
     {
-      "headline": "Watchdog details how Education Department's research arm was gutted",
-      "summary": "A GAO review found the Institute of Education Sciences cut 170 staff, about 90% of its workforce, and canceled over 100 contracts.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6061953/investigation-details-trump-administrations-efforts-to-dismantle-classroom-research",
+      "headline": "Education Department scraps 118 guidance documents for schools",
+      "summary": "Many of the rescinded documents covered inclusion for students with disabilities, students of color and LGBTQ+ students; experts expect confusion.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/education-department-rescinded-118-guidance-documents-for-districts/876502/",
       "published": "2026-12-04"
     },
     {
-      "headline": "USDA proposes school meal overhaul: more protein, no deep-frying",
-      "summary": "The rule would limit processed foods and added sugars and require 100% whole grains, with costs put at $4.8 billion to $13 billion.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/what-would-usdas-proposed-school-meal-standards-cost/876499/",
+      "headline": "Teachers struggle to use knowledge-building reading curricula",
+      "summary": "New research finds teachers using these ELA programs tend to stick to surface-level comprehension questions instead of deeper content.",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/teaching-learning/these-curricula-aim-to-build-knowledge-teachers-find-them-hard-to-use/2026/12",
       "published": "2026-12-04"
     }
   ]
