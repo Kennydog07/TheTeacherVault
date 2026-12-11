@@ -29,8 +29,7 @@ window.TV_US_STORE = {
   "grade-3-winter-math-review": { price: "2.75", url: "https://teachervault.gumroad.com/l/grade-3-winter-math-review" },
   "grade-2-winter-fluency-passages": { price: "3.50", url: "https://teachervault.gumroad.com/l/grade-2-winter-fluency-passages" },
   "grade-2-winter-break-packet": { price: "3.50", url: "https://teachervault.gumroad.com/l/grade-2-winter-break-packet" },
-  // TODO 2026-12-11: paste https://teachervault.gumroad.com/l/mlk-reading-passages-grades-2-3 once the product is published on Gumroad (url left empty so Buy buttons show "Coming soon")
-  "mlk-reading-passages-grades-2-3": { price: "3.99", url: "" }
+  "mlk-reading-passages-grades-2-3": { price: "3.99", url: "https://teachervault.gumroad.com/l/mlk-reading-passages-grades-2-3" }
 
 };
 (function () {
