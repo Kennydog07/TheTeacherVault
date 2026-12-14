@@ -7,19 +7,15 @@
    Topics: teacher-toolkit | early-years | primary-revision | exam-revision | home-learning
    The edition is picked from the URL: /us/... = USA, everything else = UK.
 
-   SAFE BY DEFAULT: while a tracking ID below still contains "YOUR", that
-   edition's block is NOT shown and nothing is sent anywhere.
+   Amazon links are PLAIN links (no Amazon tag). When the visitor has accepted
+   affiliate cookies, the Sovrn Commerce script (consent.js) turns them into
+   affiliate links through John's Sovrn account. If the visitor rejects, the
+   links still work as ordinary Amazon links. Blocks always show.
 
-   TO GO LIVE (John):
-   1. Amazon Associates UK (affiliate-program.amazon.co.uk) -> put your UK tracking ID in AMAZON_TAG.uk  (ends -21)
-   2. Amazon Associates US (affiliate-program.amazon.com)   -> put your US tracking ID in AMAZON_TAG.us  (ends -20)
-   3. Optional: Sovrn Commerce key in SOVRN_KEY (see note at the bottom).
    ========================================================================== */
 (function () {
   "use strict";
 
-  var AMAZON_TAG = { uk: "YOUR-UK-TAG-21", us: "YOUR-US-TAG-20" };
-  var SOVRN_KEY = ""; // e.g. "0123456789abcdef0123456789abcdef" from Sovrn Commerce > Settings > the "<>" icon
 
   var HOST = { uk: "https://www.amazon.co.uk", us: "https://www.amazon.com" };
 
@@ -96,29 +92,26 @@
     uk: {
       title: "Recommended classroom and revision picks",
       ad: "Ad",
-      disclosure: "Affiliate links: if you buy through these links The Teacher Vault may earn a small commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.",
+      disclosure: "Affiliate links: these links go to Amazon through our affiliate partners. If you buy through them, The Teacher Vault may earn a small commission at no extra cost to you.",
       link: "View on Amazon UK"
     },
     us: {
       title: "Recommended classroom and study picks",
       ad: "Ad",
-      disclosure: "Disclosure: these are affiliate links. If you buy through them The Teacher Vault may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.",
+      disclosure: "Disclosure: these are affiliate links to Amazon through our affiliate partners. If you buy through them, The Teacher Vault may earn a commission at no extra cost to you.",
       link: "View on Amazon"
     }
   };
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function live(tag) { return tag && tag.indexOf("YOUR") === -1; }
   var region = /^\/us(\/|$)/.test(location.pathname) ? "us" : "uk";
 
   function render(el) {
-    var tag = AMAZON_TAG[region];
-    if (!live(tag)) return; // not configured yet: show nothing
     var topic = el.getAttribute("data-tv-affiliate") || "teacher-toolkit";
     var items = (ITEMS[region][topic] || ITEMS[region]["teacher-toolkit"]);
     var t = TEXT[region];
     var cards = items.map(function (it) {
-      var url = HOST[region] + "/s?k=" + encodeURIComponent(it[2]).replace(/%20/g, "+") + "&tag=" + encodeURIComponent(tag);
+      var url = HOST[region] + "/s?k=" + encodeURIComponent(it[2]).replace(/%20/g, "+");
       return '<div class="panel" style="background:#fff;border-color:rgba(20,36,29,0.08);">' +
         "<h3 style=\"margin-bottom:10px;\">" + esc(it[0]) + "</h3>" +
         "<p style=\"margin-bottom:16px;\">" + esc(it[1]) + "</p>" +
@@ -137,14 +130,4 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 
-  /* SOVRN COMMERCE (optional, off until SOVRN_KEY is set).
-     It auto-converts ordinary links to supported merchants into affiliate links.
-     It is a third-party script that sets cookies, so only switch it on after the
-     privacy page/cookie notice has been updated (see AFFILIATE-SETUP.md). */
-  if (SOVRN_KEY) {
-    window.vglnk = { key: SOVRN_KEY };
-    var s = document.createElement("script");
-    s.async = true; s.src = "//cdn.viglink.com/api/vglnk.js";
-    document.head.appendChild(s);
-  }
 })();
