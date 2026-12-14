@@ -106,7 +106,24 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   var region = /^\/us(\/|$)/.test(location.pathname) ? "us" : "uk";
 
+
+  /* Solid, high-contrast buttons for the pick links */
+  function addPickStyles() {
+    if (document.getElementById("tv-pick-style")) return;
+    var st = document.createElement("style");
+    st.id = "tv-pick-style";
+    st.textContent =
+      ".tv-pick-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 20px;" +
+      "background:var(--board-green,#1e3a30)!important;color:#fff!important;border:2px solid var(--board-green,#1e3a30)!important;" +
+      "border-radius:10px;font-weight:700;font-size:1rem;text-decoration:none!important;box-shadow:0 3px 10px rgba(0,0,0,.18)}" +
+      ".tv-pick-btn:hover{background:var(--gold,#c9a24b)!important;border-color:var(--gold,#c9a24b)!important;color:var(--ink,#23291f)!important}" +
+      ".tv-pick-btn:focus-visible{outline:3px solid var(--gold-dark,#a8842f);outline-offset:3px}" +
+      "@media (max-width:420px){.tv-pick-btn{width:100%}}";
+    document.head.appendChild(st);
+  }
+
   function render(el) {
+    addPickStyles();
     var topic = el.getAttribute("data-tv-affiliate") || "teacher-toolkit";
     var items = (ITEMS[region][topic] || ITEMS[region]["teacher-toolkit"]);
     var t = TEXT[region];
@@ -115,7 +132,7 @@
       return '<div class="panel" style="background:#fff;border-color:rgba(20,36,29,0.08);">' +
         "<h3 style=\"margin-bottom:10px;\">" + esc(it[0]) + "</h3>" +
         "<p style=\"margin-bottom:16px;\">" + esc(it[1]) + "</p>" +
-        '<a href="' + esc(url) + '" class="btn btn--ghost btn--sm" target="_blank" rel="sponsored nofollow noopener">' + esc(t.link) + "</a></div>";
+        '<a href="' + esc(url) + '" class="btn btn--primary tv-pick-btn" target="_blank" rel="sponsored nofollow noopener">' + esc(t.link) + "</a></div>";
     }).join("");
     el.innerHTML =
       '<section class="section paper-section"><div class="container">' +
