@@ -409,3 +409,11 @@
     footerHtml: footerHtml
   };
 })();
+
+/* Load the cookie-choice / Sovrn Commerce script on every page. */
+(function () {
+  var c = document.createElement("script");
+  c.src = "/consent.js";
+  c.defer = true;
+  (document.head || document.documentElement).appendChild(c);
+})();
