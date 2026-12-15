@@ -22,6 +22,7 @@
   var WEEKDAY_INDEX = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
 
   var WHATS_NEW_ITEMS = [
+    { date: "2026-12-15", title: "Year 2 Weekly Spellings & Tests", url: "/y2-weekly-spellings", price: "£1.67" },
     { date: "2026-12-14", title: "Year 2 Reading Practice Papers", url: "/y2-reading-practice-papers", price: "£2.50" },
     { date: "2026-12-11", title: "Year 2 Arithmetic Practice Papers", url: "/y2-arithmetic-practice-papers", price: "£2.08" },
     { date: "2026-12-07", title: "KS2 Christmas SPaG Mini-Tests", url: "/ks2-christmas-spag-mini-tests", price: "£2.92" },
