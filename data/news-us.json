@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-07",
+  "updated": "2026-12-18",
   "stories": [
     {
-      "headline": "Education Department scraps 118 guidance documents for schools",
-      "summary": "Many of the rescinded documents covered inclusion for students with disabilities, students of color and LGBTQ+ students; experts expect confusion.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/education-department-rescinded-118-guidance-documents-for-districts/876502/",
-      "published": "2026-12-04"
+      "headline": "New research finds Reading First literacy push worked after all",
+      "summary": "A long-term study found Texas students in Reading First districts were about four months ahead in reading, years after the program ended.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6069541/washington-ditched-a-plan-to-teach-kids-to-read-new-research-suggests-it-was-working",
+      "published": "2026-12-17"
     },
     {
-      "headline": "Teachers struggle to use knowledge-building reading curricula",
-      "summary": "New research finds teachers using these ELA programs tend to stick to surface-level comprehension questions instead of deeper content.",
+      "headline": "Florida adopts new science standards after evolution, climate pushback",
+      "summary": "The state board approved a rewrite of science standards in place since 2008, with full implementation planned for 2029-30.",
       "source": "Education Week",
-      "url": "https://www.edweek.org/teaching-learning/these-curricula-aim-to-build-knowledge-teachers-find-them-hard-to-use/2026/12",
-      "published": "2026-12-04"
+      "url": "https://www.edweek.org/teaching-learning/florida-adopts-new-science-standards-after-pushback-over-evolution-climate/2026/12",
+      "published": "2026-12-17"
     }
   ]
 }
