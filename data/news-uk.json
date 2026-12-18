@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-07",
+  "updated": "2026-12-18",
   "stories": [
     {
-      "headline": "Unions unite to demand a 'major pay correction' for teachers",
-      "summary": "Five education unions warn the proposed 3% rise for 2027-28 will be outstripped by inflation and won't reverse real-terms cuts since 2010.",
+      "headline": "Leaders warn new national curriculum brings 'significant' hidden costs",
+      "summary": "New requirements such as digital music, AI-assisted coding and longer geography fieldwork will need extra money and training, leaders warn.",
       "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/teacher-pay-must-be-increased-say-unions",
-      "published": "2026-12-04"
+      "url": "https://www.tes.com/magazine/news/general/the-costs-schools-face-under-new-national-curriculum",
+      "published": "2026-12-18"
     },
     {
-      "headline": "New allergy pen duty could cost schools up to £16m a year",
-      "summary": "DfE modelling puts the cost of the legal duty to stock adrenaline auto-injectors at £16.2m a year, and leaders say it should be funded.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/schools-face-ps16m-bill-allergy-pens",
-      "published": "2026-12-04"
+      "headline": "ASCL members vote to join Lancashire strikes over Catholic academy plans",
+      "summary": "Leaders at three Lancashire Catholic secondaries backed strikes over plans to merge diocese schools into one large multi-academy trust.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp800jj3yjeo",
+      "published": "2026-12-17"
     }
   ]
 }
