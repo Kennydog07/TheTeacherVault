@@ -32,7 +32,8 @@ window.TV_US_STORE = {
   "mlk-reading-passages-grades-2-3": { price: "3.99", url: "https://teachervault.gumroad.com/l/mlk-reading-passages-grades-2-3" },
   "100th-day-of-school-grade-2": { price: "4.95", url: "https://teachervault.gumroad.com/l/100th-day-of-school-grade-2" },
   "groundhog-day-reading-grade-2": { price: "4.00", url: "https://teachervault.gumroad.com/l/groundhog-day-reading-grade-2" },
-  "presidents-day-reading-grade-2": { price: "2.50", url: "https://teachervault.gumroad.com/l/presidents-day-reading-grade-2" }
+  "presidents-day-reading-grade-2": { price: "2.50", url: "https://teachervault.gumroad.com/l/presidents-day-reading-grade-2" },
+  "grade-3-fractions-worksheets": { price: "3.00", url: "https://teachervault.gumroad.com/l/grade-3-fractions-worksheets" }
 
 };
 (function () {
