@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "stories": [
     {
-      "headline": "Leaders warn new national curriculum brings 'significant' hidden costs",
-      "summary": "New requirements such as digital music, AI-assisted coding and longer geography fieldwork will need extra money and training, leaders warn.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/the-costs-schools-face-under-new-national-curriculum",
-      "published": "2026-12-18"
+      "headline": "PISA study finds NI pupils use AI for schoolwork far less than peers",
+      "summary": "OECD data shows 44% of Northern Ireland 15-year-olds never use AI for homework, prompting teachers to call for an AI literacy strategy.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o",
+      "published": "2026-12-19"
     },
     {
-      "headline": "ASCL members vote to join Lancashire strikes over Catholic academy plans",
-      "summary": "Leaders at three Lancashire Catholic secondaries backed strikes over plans to merge diocese schools into one large multi-academy trust.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp800jj3yjeo",
-      "published": "2026-12-17"
+      "headline": "CMA finds 13 building firms provisionally rigged 800 school repair bids",
+      "summary": "The competition watchdog warns hundreds of schools may have overpaid for essential repairs after alleging contractors colluded on tenders.",
+      "source": "Schools Week",
+      "url": "https://schoolsweek.co.uk/construction-firms-cartel-rigged-800-school-repair-bids-says-cma/",
+      "published": "2026-12-18"
     }
   ]
 }
