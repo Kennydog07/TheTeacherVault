@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "stories": [
     {
-      "headline": "New research finds Reading First literacy push worked after all",
-      "summary": "A long-term study found Texas students in Reading First districts were about four months ahead in reading, years after the program ended.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6069541/washington-ditched-a-plan-to-teach-kids-to-read-new-research-suggests-it-was-working",
-      "published": "2026-12-17"
+      "headline": "Federal waiver lets Indiana and South Dakota ease aide hiring rules",
+      "summary": "The U.S. Education Department expanded waivers loosening paraprofessional requirements after roughly a quarter of aide jobs went unfilled.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/indiana/2026/12/21/indiana-schools-can-ease-paraprofessional-hiring-rules-under-federal-waiver/",
+      "published": "2026-12-21"
     },
     {
-      "headline": "Florida adopts new science standards after evolution, climate pushback",
-      "summary": "The state board approved a rewrite of science standards in place since 2008, with full implementation planned for 2029-30.",
+      "headline": "Coalition pushes to direct Meta settlement money to K-12 schools",
+      "summary": "Fund IRL is urging states to spend landmark Meta lawsuit funds on summer school, after-school programs, and student mental health.",
       "source": "Education Week",
-      "url": "https://www.edweek.org/teaching-learning/florida-adopts-new-science-standards-after-pushback-over-evolution-climate/2026/12",
-      "published": "2026-12-17"
+      "url": "https://www.edweek.org/policy-politics/big-tech-settlements-could-mean-new-funding-for-schools-heres-how/2026/12",
+      "published": "2026-12-21"
     }
   ]
 }
