@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "stories": [
     {
-      "headline": "Leaders warn new national curriculum brings 'significant' hidden costs",
-      "summary": "New requirements such as digital music, AI-assisted coding and longer geography fieldwork will need extra money and training, leaders warn.",
+      "headline": "DfE funds £98,402 study on how AI affects pupils' learning",
+      "summary": "The DfE commissioned Economic Research Services to study how generative AI and digital tools affect cognitive development up to age 19.",
       "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/the-costs-schools-face-under-new-national-curriculum",
-      "published": "2026-12-18"
+      "url": "https://www.tes.com/magazine/news/general/dfe-funds-research-how-ai-affects-pupils-learning",
+      "published": "2026-12-22"
     },
     {
-      "headline": "ASCL members vote to join Lancashire strikes over Catholic academy plans",
-      "summary": "Leaders at three Lancashire Catholic secondaries backed strikes over plans to merge diocese schools into one large multi-academy trust.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp800jj3yjeo",
-      "published": "2026-12-17"
+      "headline": "Grammar schools 10 times less likely to fall short in Ofsted checks",
+      "summary": "Analysis of Ofsted report card inspections shows selective schools outscore non-selective schools across all six evaluation areas.",
+      "source": "Tes",
+      "url": "https://www.tes.com/magazine/news/general/grammar-schools-much-less-likely-be-marked-down-ofsted-inspection",
+      "published": "2026-12-21"
     }
   ]
 }
