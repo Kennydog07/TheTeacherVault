@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stories": [
     {
-      "headline": "Federal waiver lets Indiana and South Dakota ease aide hiring rules",
-      "summary": "The U.S. Education Department expanded waivers loosening paraprofessional requirements after roughly a quarter of aide jobs went unfilled.",
+      "headline": "Hazel Health breach exposes data for 115,000 Chicago students",
+      "summary": "Chicago Public Schools said an unauthorized party accessed names, birth dates, and IDs held by its former virtual therapy provider.",
       "source": "Chalkbeat",
-      "url": "https://www.chalkbeat.org/indiana/2026/12/21/indiana-schools-can-ease-paraprofessional-hiring-rules-under-federal-waiver/",
-      "published": "2026-12-21"
+      "url": "https://www.chalkbeat.org/chicago/2026/12/23/hazel-health-data-breach-reveals-student-information/",
+      "published": "2026-12-23"
     },
     {
-      "headline": "Coalition pushes to direct Meta settlement money to K-12 schools",
-      "summary": "Fund IRL is urging states to spend landmark Meta lawsuit funds on summer school, after-school programs, and student mental health.",
-      "source": "Education Week",
-      "url": "https://www.edweek.org/policy-politics/big-tech-settlements-could-mean-new-funding-for-schools-heres-how/2026/12",
-      "published": "2026-12-21"
+      "headline": "ACLU sues over federal rollback of Head Start class-size rules",
+      "summary": "Parent groups and Head Start associations challenged a new rule removing federal class size and staff qualification standards.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/trumps-changes-to-head-start-standards-draw-legal-challenge/886649/",
+      "published": "2026-12-22"
     }
   ]
 }
