@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stories": [
     {
-      "headline": "Hazel Health breach exposes data for 115,000 Chicago students",
-      "summary": "Chicago Public Schools said an unauthorized party accessed names, birth dates, and IDs held by its former virtual therapy provider.",
-      "source": "Chalkbeat",
-      "url": "https://www.chalkbeat.org/chicago/2026/12/23/hazel-health-data-breach-reveals-student-information/",
+      "headline": "Study links teacher math anxiety to lower student achievement",
+      "summary": "A survey of over 3,000 Indiana educators found 11% reported high math anxiety, with lower achievement for 3rd–8th graders.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/teacher-math-anxiety-lowers-student-achievement-study-says/886672/",
       "published": "2026-12-23"
     },
     {
-      "headline": "ACLU sues over federal rollback of Head Start class-size rules",
-      "summary": "Parent groups and Head Start associations challenged a new rule removing federal class size and staff qualification standards.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/trumps-changes-to-head-start-standards-draw-legal-challenge/886649/",
-      "published": "2026-12-22"
+      "headline": "Pennsylvania to revisit state test cut-score changes in January",
+      "summary": "After months of delayed scores, state officials will return to the board on Jan. 14 to revise PSSA and Keystone benchmarks.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/philadelphia/2026/12/23/pennsylvania-will-revisit-proposal-to-change-cut-scores-in-january/",
+      "published": "2026-12-23"
     }
   ]
 }
