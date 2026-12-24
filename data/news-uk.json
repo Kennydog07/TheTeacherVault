@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stories": [
     {
-      "headline": "DfE funds £98,402 study on how AI affects pupils' learning",
-      "summary": "The DfE commissioned Economic Research Services to study how generative AI and digital tools affect cognitive development up to age 19.",
+      "headline": "DfE awards Faculty AI up to £30m to build and safety-test AI tools",
+      "summary": "The DfE contract covers AI safety infrastructure, education data standards, and evaluating AI-enabled tools for education.",
       "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/dfe-funds-research-how-ai-affects-pupils-learning",
-      "published": "2026-12-22"
+      "url": "https://www.tes.com/magazine/news/general/dfe-hires-tech-firm-faculty-ai-to-develop-ai-tools",
+      "published": "2026-12-23"
     },
     {
-      "headline": "Grammar schools 10 times less likely to fall short in Ofsted checks",
-      "summary": "Analysis of Ofsted report card inspections shows selective schools outscore non-selective schools across all six evaluation areas.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/grammar-schools-much-less-likely-be-marked-down-ofsted-inspection",
-      "published": "2026-12-21"
+      "headline": "DfE updates early years safeguarding guidance on devices and AI",
+      "summary": "Updated GOV.UK guidance for early years settings adds a medical exemption template alongside advice on devices, AI and data.",
+      "source": "GOV.UK",
+      "url": "https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection",
+      "published": "2026-12-23"
     }
   ]
 }
