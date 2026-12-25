@@ -1,19 +1,19 @@
 {
   "edition": "uk",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
+    {
+      "headline": "DfE adds online safeguarding guide for pupils and families",
+      "summary": "Updated statutory DfE safeguarding guidance adds an online illustrated guide explaining who children's information is shared with and why.",
+      "source": "GOV.UK",
+      "url": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
+      "published": "2026-12-24"
+    },
     {
       "headline": "DfE awards Faculty AI up to £30m to build and safety-test AI tools",
       "summary": "The DfE contract covers AI safety infrastructure, education data standards, and evaluating AI-enabled tools for education.",
       "source": "Tes",
       "url": "https://www.tes.com/magazine/news/general/dfe-hires-tech-firm-faculty-ai-to-develop-ai-tools",
-      "published": "2026-12-23"
-    },
-    {
-      "headline": "DfE updates early years safeguarding guidance on devices and AI",
-      "summary": "Updated GOV.UK guidance for early years settings adds a medical exemption template alongside advice on devices, AI and data.",
-      "source": "GOV.UK",
-      "url": "https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection",
       "published": "2026-12-23"
     }
   ]
