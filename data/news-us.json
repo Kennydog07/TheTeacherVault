@@ -1,19 +1,19 @@
 {
   "edition": "us",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
     {
-      "headline": "Study links teacher math anxiety to lower student achievement",
-      "summary": "A survey of over 3,000 Indiana educators found 11% reported high math anxiety, with lower achievement for 3rd–8th graders.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/teacher-math-anxiety-lowers-student-achievement-study-says/886672/",
-      "published": "2026-12-23"
+      "headline": "IRS sets spending rules for new federal K-12 school choice funds",
+      "summary": "Guidance for the 2027 scholarship tax credit covers tutoring, laptops, home school and microschools, while excluding pre-K programs.",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
+      "published": "2026-12-24"
     },
     {
-      "headline": "Pennsylvania to revisit state test cut-score changes in January",
-      "summary": "After months of delayed scores, state officials will return to the board on Jan. 14 to revise PSSA and Keystone benchmarks.",
-      "source": "Chalkbeat",
-      "url": "https://www.chalkbeat.org/philadelphia/2026/12/23/pennsylvania-will-revisit-proposal-to-change-cut-scores-in-january/",
+      "headline": "Four more US school districts approve building closures in December",
+      "summary": "Declining enrollment and budget deficits led boards in Oregon, Florida and Illinois to approve closing or consolidating schools.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/school-closures-roundup-4-more-districts-plan-to-shutter-buildings/886644/",
       "published": "2026-12-23"
     }
   ]
