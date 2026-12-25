@@ -34,7 +34,8 @@ window.TV_US_STORE = {
   "groundhog-day-reading-grade-2": { price: "4.00", url: "https://teachervault.gumroad.com/l/groundhog-day-reading-grade-2" },
   "presidents-day-reading-grade-2": { price: "2.50", url: "https://teachervault.gumroad.com/l/presidents-day-reading-grade-2" },
   "grade-3-fractions-worksheets": { price: "3.00", url: "https://teachervault.gumroad.com/l/grade-3-fractions-worksheets" },
-  "black-history-month-reading-grades-2-3": { price: "6.00", url: "https://teachervault.gumroad.com/l/black-history-month-reading-grades-2-3" }
+  "black-history-month-reading-grades-2-3": { price: "6.00", url: "https://teachervault.gumroad.com/l/black-history-month-reading-grades-2-3" },
+  "grade-2-money-word-problems": { price: "2.00", url: "https://teachervault.gumroad.com/l/grade-2-money-word-problems" }
 
 };
 (function () {
