@@ -104,9 +104,10 @@ function renderNewsletterCTA(container, url) {
   container.innerHTML =
     '<div class="container">' +
       '<div class="newsletter-cta__panel">' +
-        '<h2>Get New Free Resources</h2>' +
-        '<p class="lede">' + (window.TVRegion && window.TVRegion.current === "us" ? 'New teacher tools, classroom resources and student practice materials' : 'New teacher tools, classroom resources and pupil revision materials') + ' from The Teacher Vault &mdash; straight to your inbox.</p>' +
-        '<a href="' + (url || NEWSLETTER_URL) + '" class="btn btn--primary newsletter-cta__btn" aria-label="Subscribe to The Teacher Vault newsletter to get free teacher and pupil resources">Get Free Resources</a>' +
+        '<span class="newsletter-cta__eyebrow">Free email sign-up</span>' +
+        '<h2>Get 1 Free Classroom Resource Every Week</h2>' +
+        '<p class="lede">Sign up and we&rsquo;ll send one free teacher resource straight to your email each week.</p>' +
+        '<a href="' + (url || NEWSLETTER_URL) + '" class="btn btn--primary newsletter-cta__btn" aria-label="Sign up to The Teacher Vault newsletter to get one free classroom resource by email each week">Sign up free</a>' +
         '<p class="newsletter-cta__note">Free resources &bull; No spam &bull; Unsubscribe anytime</p>' +
       '</div>' +
     '</div>';
@@ -215,10 +216,10 @@ const NAV_LINKS = [
       { href: "/printables/ks3", label: "KS3 (Years 7–9)", chalk: "lilac" },
       { href: "/printables/gcse", label: "GCSE (Years 10–11)", chalk: "coral" },
       { href: "/printables/ai-coding", label: "AI & Coding", chalk: "pink" },
-      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" }
+      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" },
+      { href: "/school-plays", label: "School Plays", chalk: "coral" }
     ]
   },
-  { href: "/school-plays", label: "School Plays", chalk: "coral" },
   {
     label: "About",
     chalk: "lilac",
@@ -311,10 +312,10 @@ const NAV_LINKS_US = [
       { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
       { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
       { href: "/us/printables/high-school", label: "High School", chalk: "coral" },
-      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" }
+      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" },
+      { href: "/us/school-plays", label: "School Plays", chalk: "coral" }
     ]
   },
-  { href: "/us/school-plays", label: "School Plays", chalk: "coral" },
   {
     label: "About",
     chalk: "lilac",

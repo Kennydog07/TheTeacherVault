@@ -2405,3 +2405,118 @@ html.region-chooser-open, html.region-chooser-open body { overflow: hidden; }
   body[data-page="home"] .hero.container, body[data-page="us-home"] .hero.container { padding-left: 20px; padding-right: 20px; }
 }
 @media print { .bn { display: none; } }
+
+/* --------------------------------------------------------------------------
+   Weekly free resource email sign-up banner (homepage, straight after the hero)
+   -------------------------------------------------------------------------- */
+
+.signup-banner {
+  padding: 4px 0 20px;
+}
+.signup-banner__panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  background: linear-gradient(135deg, #fff8e6 0%, var(--cream) 55%, #f1dfae 100%);
+  color: var(--ink);
+  border: 3px solid var(--gold);
+  border-radius: 22px;
+  padding: 24px 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+.signup-banner__copy { flex: 1 1 auto; }
+.signup-banner__eyebrow,
+.newsletter-cta__eyebrow {
+  display: inline-block;
+  background: var(--board-green);
+  color: var(--cream);
+  font-weight: 800;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.signup-banner h2 {
+  margin: 0 0 6px;
+  font-family: 'Permanent Marker', cursive;
+  font-size: clamp(1.5rem, 3.4vw, 2.2rem);
+  line-height: 1.15;
+  color: var(--board-green-dark);
+  text-shadow: none;
+}
+.signup-banner__copy p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  max-width: 60ch;
+}
+.signup-banner__action {
+  flex: 0 0 auto;
+  text-align: center;
+}
+.signup-banner__btn {
+  padding: 15px 36px;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+.signup-banner__note {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+@media (max-width: 760px) {
+  .signup-banner__panel {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    gap: 16px;
+    padding: 22px 18px;
+  }
+  .signup-banner__copy p { margin: 0 auto; }
+  .signup-banner__btn { display: block; width: 100%; }
+}
+
+/* Lower newsletter panel: same warm, high-contrast treatment */
+.newsletter-cta__panel {
+  max-width: 720px;
+  background: linear-gradient(135deg, #fff8e6 0%, var(--cream) 55%, #f1dfae 100%);
+  border: 3px solid var(--gold);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+.newsletter-cta__panel h2 {
+  color: var(--board-green-dark);
+  text-shadow: none;
+}
+.newsletter-cta__panel .lede,
+.newsletter-cta__note {
+  color: var(--ink-soft);
+}
+
+/* --------------------------------------------------------------------------
+   School plays: compact link near the bottom of the UK homepage
+   -------------------------------------------------------------------------- */
+
+.plays-archive { padding-top: 8px; padding-bottom: 24px; }
+.plays-archive__panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border: 1px solid rgba(245, 242, 232, 0.18);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  background: rgba(247, 242, 226, 0.05);
+}
+.plays-archive h2 {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  color: var(--chalk-white);
+}
+.plays-archive p { margin: 0; color: var(--chalk-dim); }
+.plays-archive__links { margin-top: 6px !important; font-size: 0.92rem; }
+.plays-archive__links a { color: var(--gold-light); text-decoration: underline; }
+.plays-archive__btn { white-space: nowrap; }
