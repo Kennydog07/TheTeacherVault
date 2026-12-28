@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "stories": [
     {
-      "headline": "IRS sets spending rules for new federal K-12 school choice funds",
-      "summary": "Guidance for the 2027 scholarship tax credit covers tutoring, laptops, home school and microschools, while excluding pre-K programs.",
-      "source": "Education Week",
-      "url": "https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
-      "published": "2026-12-24"
+      "headline": "Teacher math anxiety drags down student achievement, study finds",
+      "summary": "A survey of 3,000+ educators found 11% highly anxious about math, hurting results most for low achievers and English learners.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/teacher-math-anxiety-lowers-student-achievement-study-says/886672/",
+      "published": "2026-12-23"
     },
     {
-      "headline": "Four more US school districts approve building closures in December",
-      "summary": "Declining enrollment and budget deficits led boards in Oregon, Florida and Illinois to approve closing or consolidating schools.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/school-closures-roundup-4-more-districts-plan-to-shutter-buildings/886644/",
-      "published": "2026-12-23"
+      "headline": "Fewer states' reading tests now match NAEP's bar for proficiency",
+      "summary": "A new NCES mapping study finds four fewer states aligned with NAEP proficiency in 4th and 8th grade reading than in 2022.",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12",
+      "published": "2026-12-21"
     }
   ]
 }

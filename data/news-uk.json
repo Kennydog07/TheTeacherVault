@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "stories": [
     {
-      "headline": "DfE adds online safeguarding guide for pupils and families",
-      "summary": "Updated statutory DfE safeguarding guidance adds an online illustrated guide explaining who children's information is shared with and why.",
-      "source": "GOV.UK",
-      "url": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
-      "published": "2026-12-24"
+      "headline": "Minister urges real choice for Lancashire Catholic schools on academies",
+      "summary": "After strikes at four Preston and Fleetwood schools, the government says staff must get a genuine say over diocese academy plans.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yyp2y06jyo",
+      "published": "2026-12-26"
     },
     {
-      "headline": "DfE awards Faculty AI up to £30m to build and safety-test AI tools",
-      "summary": "The DfE contract covers AI safety infrastructure, education data standards, and evaluating AI-enabled tools for education.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/dfe-hires-tech-firm-faculty-ai-to-develop-ai-tools",
-      "published": "2026-12-23"
+      "headline": "DfE weighed scrapping Oak but kept it to support the new curriculum",
+      "summary": "A DfE report says Oak gets £22.8m for 2026-27 to maintain its platform and update its KS1-4 resources for the new curriculum.",
+      "source": "Schools Week",
+      "url": "https://schoolsweek.co.uk/dfe-considered-axing-oak-but-kept-it-for-new-curriculum-support/",
+      "published": "2026-12-21"
     }
   ]
 }
