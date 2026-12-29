@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
     {
-      "headline": "Minister urges real choice for Lancashire Catholic schools on academies",
-      "summary": "After strikes at four Preston and Fleetwood schools, the government says staff must get a genuine say over diocese academy plans.",
+      "headline": "SEND support scheme rollout is 'patchy', schools minister admits",
+      "summary": "Georgia Gould calls Experts at Hand, which sends specialists into mainstream classes, a postcode lottery as councils warn of staff shortages.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yyp2y06jyo",
-      "published": "2026-12-26"
+      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+      "published": "2026-12-29"
     },
     {
-      "headline": "DfE weighed scrapping Oak but kept it to support the new curriculum",
-      "summary": "A DfE report says Oak gets £22.8m for 2026-27 to maintain its platform and update its KS1-4 resources for the new curriculum.",
-      "source": "Schools Week",
-      "url": "https://schoolsweek.co.uk/dfe-considered-axing-oak-but-kept-it-for-new-curriculum-support/",
-      "published": "2026-12-21"
+      "headline": "DfE hands Faculty AI up to £30m contract to build and test AI tools",
+      "summary": "The deal covers AI tools, safety testing, research and education data standards, with a three-year term and two optional extensions.",
+      "source": "Tes",
+      "url": "https://www.tes.com/magazine/news/general/dfe-hires-tech-firm-faculty-ai-to-develop-ai-tools",
+      "published": "2026-12-23"
     }
   ]
 }
