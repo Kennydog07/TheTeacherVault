@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
     {
-      "headline": "Teacher math anxiety drags down student achievement, study finds",
-      "summary": "A survey of 3,000+ educators found 11% highly anxious about math, hurting results most for low achievers and English learners.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/teacher-math-anxiety-lowers-student-achievement-study-says/886672/",
+      "headline": "Pennsylvania to revisit test cut-score changes as score release stalls",
+      "summary": "After the state board rejected the plan in November, officials will raise it again Jan. 14 and promise a timeline for 2026 scores.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/philadelphia/2026/12/23/pennsylvania-will-revisit-proposal-to-change-cut-scores-in-january/",
       "published": "2026-12-23"
     },
     {
-      "headline": "Fewer states' reading tests now match NAEP's bar for proficiency",
-      "summary": "A new NCES mapping study finds four fewer states aligned with NAEP proficiency in 4th and 8th grade reading than in 2022.",
-      "source": "Education Week",
-      "url": "https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12",
-      "published": "2026-12-21"
+      "headline": "MagicSchool AI security incident raises ed tech data concerns",
+      "summary": "An unauthorized actor accessed some MagicSchool AI systems; it is back online, but experts warn AI-driven attacks on schools may grow.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/magicschool-ais-security-incident-and-what-it-means-for-ed-tech-ahead/886631/",
+      "published": "2026-12-22"
     }
   ]
 }
