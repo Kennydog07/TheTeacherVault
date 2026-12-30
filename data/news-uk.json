@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stories": [
     {
-      "headline": "SEND support scheme rollout is 'patchy', schools minister admits",
-      "summary": "Georgia Gould calls Experts at Hand, which sends specialists into mainstream classes, a postcode lottery as councils warn of staff shortages.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+      "headline": "School leaders warn 2027 will be another tough year for budgets",
+      "summary": "Per-pupil funding rises 3.89%, but schools must find the first 1% of each pay award themselves as inflation and falling rolls bite.",
+      "source": "Tes",
+      "url": "https://www.tes.com/magazine/analysis/general/what-schools-need-know-education-funding-2027",
       "published": "2026-12-29"
     },
     {
-      "headline": "DfE hands Faculty AI up to £30m contract to build and test AI tools",
-      "summary": "The deal covers AI tools, safety testing, research and education data standards, with a three-year term and two optional extensions.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/news/general/dfe-hires-tech-firm-faculty-ai-to-develop-ai-tools",
-      "published": "2026-12-23"
+      "headline": "Over 12,000 assaults on Northern Ireland school staff in five years",
+      "summary": "FOI figures show most assaults happen in SEN settings, while incidents in mainstream primaries rose from 63 to 468 since 2021/22.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3wy02zej9ero",
+      "published": "2026-12-26"
     }
   ]
 }
