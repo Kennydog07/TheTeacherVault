@@ -36,7 +36,8 @@ window.TV_US_STORE = {
   "grade-3-fractions-worksheets": { price: "3.00", url: "https://teachervault.gumroad.com/l/grade-3-fractions-worksheets" },
   "black-history-month-reading-grades-2-3": { price: "6.00", url: "https://teachervault.gumroad.com/l/black-history-month-reading-grades-2-3" },
   "grade-2-money-word-problems": { price: "2.00", url: "https://teachervault.gumroad.com/l/grade-2-money-word-problems" },
-  "grades-3-5-earth-space-science-diagrams": { price: "14.00", url: "https://teachervault.gumroad.com/l/grades-3-5-earth-space-science-diagrams" }
+  "grades-3-5-earth-space-science-diagrams": { price: "14.00", url: "https://teachervault.gumroad.com/l/grades-3-5-earth-space-science-diagrams" },
+  "grades-3-5-life-science-diagrams": { price: "21.00", url: "https://teachervault.gumroad.com/l/grades-3-5-life-science-diagrams" }
 
 };
 (function () {
