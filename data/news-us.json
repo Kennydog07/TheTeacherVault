@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stories": [
     {
-      "headline": "Pennsylvania to revisit test cut-score changes as score release stalls",
-      "summary": "After the state board rejected the plan in November, officials will raise it again Jan. 14 and promise a timeline for 2026 scores.",
-      "source": "Chalkbeat",
-      "url": "https://www.chalkbeat.org/philadelphia/2026/12/23/pennsylvania-will-revisit-proposal-to-change-cut-scores-in-january/",
-      "published": "2026-12-23"
+      "headline": "Soaring health insurance costs hit teachers' paychecks and school jobs",
+      "summary": "Districts are raising premiums, cutting positions and pausing hiring; El Paso ISD raised premiums 15% amid a $20 million deficit.",
+      "source": "PBS News",
+      "url": "https://www.pbs.org/newshour/education/surging-healthcare-costs-force-schools-to-hike-teachers-premiums-and-cut-positions",
+      "published": "2026-12-29"
     },
     {
-      "headline": "MagicSchool AI security incident raises ed tech data concerns",
-      "summary": "An unauthorized actor accessed some MagicSchool AI systems; it is back online, but experts warn AI-driven attacks on schools may grow.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/magicschool-ais-security-incident-and-what-it-means-for-ed-tech-ahead/886631/",
-      "published": "2026-12-22"
+      "headline": "Michigan opts into federal scholarship tax credit days before launch",
+      "summary": "Gov. Whitmer made Michigan the 35th state in the program, which offers credits of up to $1,700, angering public school advocates.",
+      "source": "Chalkbeat",
+      "url": "https://www.chalkbeat.org/detroit/2026/12/29/michigan-governor-gretchen-whitmer-opts-into-federal-scholarship-tax-credit/",
+      "published": "2026-12-29"
     }
   ]
 }
