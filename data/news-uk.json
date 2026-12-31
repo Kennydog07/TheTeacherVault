@@ -1,20 +1,20 @@
 {
   "edition": "uk",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
     {
-      "headline": "School leaders warn 2027 will be another tough year for budgets",
-      "summary": "Per-pupil funding rises 3.89%, but schools must find the first 1% of each pay award themselves as inflation and falling rolls bite.",
-      "source": "Tes",
-      "url": "https://www.tes.com/magazine/analysis/general/what-schools-need-know-education-funding-2027",
+      "headline": "Minister admits SEND specialist support is a 'postcode lottery'",
+      "summary": "Georgia Gould says the Experts at Hand scheme is patchy, as councils warn speech therapists and other specialists are in short supply.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
       "published": "2026-12-29"
     },
     {
-      "headline": "Over 12,000 assaults on Northern Ireland school staff in five years",
-      "summary": "FOI figures show most assaults happen in SEN settings, while incidents in mainstream primaries rose from 63 to 468 since 2021/22.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3wy02zej9ero",
-      "published": "2026-12-26"
+      "headline": "AI in education task force warns the UK is falling behind",
+      "summary": "A group of 60-plus experts co-chaired by Sir Anthony Seldon will publish an AI framework for schools in April 2027; evidence closes 14 Feb.",
+      "source": "Tes",
+      "url": "https://www.tes.com/magazine/news/general/task-force-warns-uk-falling-behind-ai-education",
+      "published": "2026-12-30"
     }
   ]
 }

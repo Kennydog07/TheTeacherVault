@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
     {
-      "headline": "Soaring health insurance costs hit teachers' paychecks and school jobs",
-      "summary": "Districts are raising premiums, cutting positions and pausing hiring; El Paso ISD raised premiums 15% amid a $20 million deficit.",
-      "source": "PBS News",
-      "url": "https://www.pbs.org/newshour/education/surging-healthcare-costs-force-schools-to-hike-teachers-premiums-and-cut-positions",
-      "published": "2026-12-29"
+      "headline": "Educators see little sign that student behavior will improve",
+      "summary": "In an EdWeek survey, 75% of district leaders, principals and teachers named student behavior as a top challenge for the 2026-27 year.",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/leadership/the-outlook-for-student-behavior-isnt-improving-educators-are-worried/2026/12",
+      "published": "2026-12-30"
     },
     {
-      "headline": "Michigan opts into federal scholarship tax credit days before launch",
-      "summary": "Gov. Whitmer made Michigan the 35th state in the program, which offers credits of up to $1,700, angering public school advocates.",
-      "source": "Chalkbeat",
-      "url": "https://www.chalkbeat.org/detroit/2026/12/29/michigan-governor-gretchen-whitmer-opts-into-federal-scholarship-tax-credit/",
-      "published": "2026-12-29"
+      "headline": "Should recess count as instructional time? States weigh the question",
+      "summary": "As states add recess minutes, rules vary: about 22 let it count as instruction, and Oklahoma doubled its K-5 minimum to 40 minutes.",
+      "source": "Education Week",
+      "url": "https://www.edweek.org/leadership/should-recess-count-as-instructional-time-heres-what-the-experts-say/2026/12",
+      "published": "2026-12-30"
     }
   ]
 }
