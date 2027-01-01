@@ -408,7 +408,7 @@
   "title": "Grades 4–5 Grammar Toolkit",
   "summary": "Teach every Grade 4 and 5 grammar standard. Fourteen units, three levels of practice and answers that explain why.",
   "url": "/us/grades-4-5-grammar-toolkit",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-grades-4-5-grammar",
   "price": "11.99",
   "currency": "USD",
@@ -428,18 +428,93 @@
   ],
   "ageMin": 9,
   "ageMax": 11,
-  "image": "/images/us-products/grades-4-5-grammar-toolkit.webp",
+  "image": "/images/products/grades-4-5-grammar-toolkit/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grades-4-5-grammar-toolkit-sample.webp",
-    "alt": "Sample page from Grades 4–5 Grammar Toolkit"
+    "src": "/images/products/grades-4-5-grammar-toolkit/p01.webp",
+    "thumb": "/images/products/grades-4-5-grammar-toolkit/p01-thumb.webp",
+    "alt": "Grades 4–5 Grammar Toolkit, page 1: Grammar Toolkit"
+   },
+   {
+    "src": "/images/products/grades-4-5-grammar-toolkit/p10.webp",
+    "thumb": "/images/products/grades-4-5-grammar-toolkit/p10-thumb.webp",
+    "alt": "Grades 4–5 Grammar Toolkit, page 10: Pronouns and Relative Pronouns – Support"
+   },
+   {
+    "src": "/images/products/grades-4-5-grammar-toolkit/p22.webp",
+    "thumb": "/images/products/grades-4-5-grammar-toolkit/p22-thumb.webp",
+    "alt": "Grades 4–5 Grammar Toolkit, page 22: Perfect Verb Tenses – Support"
+   },
+   {
+    "src": "/images/products/grades-4-5-grammar-toolkit/p34.webp",
+    "thumb": "/images/products/grades-4-5-grammar-toolkit/p34-thumb.webp",
+    "alt": "Grades 4–5 Grammar Toolkit, page 34: Adverbs and Relative Adverbs"
+   },
+   {
+    "src": "/images/products/grades-4-5-grammar-toolkit/p47.webp",
+    "thumb": "/images/products/grades-4-5-grammar-toolkit/p47-thumb.webp",
+    "alt": "Grades 4–5 Grammar Toolkit, page 47: Interjections and Sentence Types – Support"
+   },
+   {
+    "src": "/images/products/grades-4-5-grammar-toolkit/p60.webp",
+    "thumb": "/images/products/grades-4-5-grammar-toolkit/p60-thumb.webp",
+    "alt": "Grades 4–5 Grammar Toolkit, page 60: Agreement – Core"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grades-4-5-grammar-toolkit-free-sample.pdf",
   "lowInk": true,
   "value": true,
   "featured": true,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "Covers relative pronouns and adverbs, progressive and perfect tenses, modal verbs, adjective order, prepositional phrases, correlative conjunctions, fragments and run-ons, and more. Each unit has a teacher page plus Support, Core and Stretch sheets.",
+   "facts": [
+    [
+     "Practice",
+     "42 sheets + checks and reviews, 250 questions"
+    ],
+    [
+     "Standards",
+     "CCSS L.4.1, L.5.1"
+    ]
+   ],
+   "includes": [
+    "14 units: nouns; pronouns and relative pronouns; progressive tenses; modal auxiliaries; perfect tenses; consistent tense; adjective order and comparison; adverbs and relative adverbs; prepositional phrases; conjunctions; interjections and sentence types; fragments and run-ons; frequently confused words; agreement",
+    "Support, Core and Stretch sheets for every unit: 42 sheets",
+    "Before and after Grammar Checks and two mixed reviews",
+    "Writing challenges, a knowledge organizer and a glossary",
+    "“I can” checklist, class tracker and standards map",
+    "Answer key with a short “why” for every answer"
+   ],
+   "files": [
+    "grades-4-5-grammar-toolkit.pdf (80 pages)",
+    "grades-4-5-grammar-toolkit-low-ink.pdf (80 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: L.2.1a, L.2.1f, L.3.1a, L.3.1b, L.3.1f, L.4.1a, L.4.1b, L.4.1c, L.4.1d, L.4.1e, L.4.1f, L.5.1a, L.5.1b, L.5.1d, L.5.1e"
+   ],
+   "differentiation": [
+    "Three levels of practice – Support, Core and Stretch – so the whole class works on the same content at the right level of challenge.",
+    "Word banks on the supported pages for students who need help with vocabulary.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "A low-ink version is included for cheaper printing.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Grade 4–5 teachers, homeschoolers and tutors. It is a practice and assessment pack, not a complete ELA curriculum.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 18 (U N I T 4 · M O DA L AU X I L I A R I E S); page 19 (U N I T 4 · M O DA L AU X I L I A R I E S).",
+  "imageOriginal": "/images/us-products/grades-4-5-grammar-toolkit.webp",
+  "seo": {
+   "title": "Grades 4–5 Grammar Toolkit (Printable PDF) | The Teacher Vault USA",
+   "description": "Teach every Grade 4 and 5 grammar standard. Fourteen units, three levels of practice and answers that explain why."
+  },
+  "altUrl": "/upper-ks2-grammar-toolkit",
+  "newsletterCampaign": "us"
  },
  {
   "id": "grades-3-5-punctuation-toolkit",
@@ -448,7 +523,7 @@
   "title": "Grades 3–5 Punctuation Toolkit",
   "summary": "Teach it, practice it, check it. Seven units of differentiated punctuation practice, with answers that explain why.",
   "url": "/us/grades-3-5-punctuation-toolkit",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-grades-3-5-punctuation",
   "price": "5.99",
   "currency": "USD",
@@ -469,18 +544,93 @@
   ],
   "ageMin": 8,
   "ageMax": 11,
-  "image": "/images/us-products/grades-3-5-punctuation-toolkit.webp",
+  "image": "/images/products/grades-3-5-punctuation-toolkit/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grades-3-5-punctuation-toolkit-sample.webp",
-    "alt": "Sample page from Grades 3–5 Punctuation Toolkit"
+    "src": "/images/products/grades-3-5-punctuation-toolkit/p01.webp",
+    "thumb": "/images/products/grades-3-5-punctuation-toolkit/p01-thumb.webp",
+    "alt": "Grades 3–5 Punctuation Toolkit, page 1: Punctuation Toolkit"
+   },
+   {
+    "src": "/images/products/grades-3-5-punctuation-toolkit/p06.webp",
+    "thumb": "/images/products/grades-3-5-punctuation-toolkit/p06-thumb.webp",
+    "alt": "Grades 3–5 Punctuation Toolkit, page 6: Quotation Marks in Dialogue – Support"
+   },
+   {
+    "src": "/images/products/grades-3-5-punctuation-toolkit/p13.webp",
+    "thumb": "/images/products/grades-3-5-punctuation-toolkit/p13-thumb.webp",
+    "alt": "Grades 3–5 Punctuation Toolkit, page 13: Commas in Series, Dates and Addresses"
+   },
+   {
+    "src": "/images/products/grades-3-5-punctuation-toolkit/p19.webp",
+    "thumb": "/images/products/grades-3-5-punctuation-toolkit/p19-thumb.webp",
+    "alt": "Grades 3–5 Punctuation Toolkit, page 19: Commas to Set Off Words – Core"
+   },
+   {
+    "src": "/images/products/grades-3-5-punctuation-toolkit/p26.webp",
+    "thumb": "/images/products/grades-3-5-punctuation-toolkit/p26-thumb.webp",
+    "alt": "Grades 3–5 Punctuation Toolkit, page 26: Titles of Works – Support"
+   },
+   {
+    "src": "/images/products/grades-3-5-punctuation-toolkit/p33.webp",
+    "thumb": "/images/products/grades-3-5-punctuation-toolkit/p33-thumb.webp",
+    "alt": "Grades 3–5 Punctuation Toolkit, page 33: Punctuation Check B"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grades-3-5-punctuation-toolkit-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "A classroom-ready pack built on the Common Core Language standards for Grades 3–5: quotation marks, apostrophes, commas, compound sentences, titles and capital letters. Each unit has a teacher page plus Support, Core and Stretch sheets, so you can set the right level without writing three versions of the same lesson.",
+   "facts": [
+    [
+     "Practice",
+     "21 sheets + 2 checks, 156 questions"
+    ],
+    [
+     "Standards",
+     "CCSS L.3.2, L.4.2, L.5.2"
+    ]
+   ],
+   "includes": [
+    "7 units: quotation marks in dialogue; apostrophes; commas in series, dates and addresses; commas to set off words; compound sentences; titles of works; capital letters",
+    "A teacher page for every unit with rules, examples, common mistakes and a teaching tip",
+    "Support, Core and Stretch sheets for every unit: 21 sheets",
+    "Before and after Punctuation Checks",
+    "Desk reference mat, “I can” checklist and class tracker",
+    "Standards map and start-here guide",
+    "Answer key with a short “why” for every answer"
+   ],
+   "files": [
+    "grades-3-5-punctuation-toolkit.pdf (44 pages)",
+    "grades-3-5-punctuation-toolkit-low-ink.pdf (44 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: L.2.2c, L.3.2a, L.3.2c, L.3.2d, L.4.2a, L.4.2b, L.4.2c, L.5.2a, L.5.2b, L.5.2d"
+   ],
+   "differentiation": [
+    "Three levels of practice – Support, Core and Stretch – so the whole class works on the same content at the right level of challenge.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "A low-ink version is included for cheaper printing.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Grade 3–5 teachers, homeschoolers and tutors. Uses US conventions throughout: double quotation marks, commas and periods inside quotation marks, and the serial comma taught as a style choice.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 10 (UNIT 2 · APOSTROPHES); page 11 (UNIT 2 · APOSTROPHES).",
+  "imageOriginal": "/images/us-products/grades-3-5-punctuation-toolkit.webp",
+  "seo": {
+   "title": "Grades 3–5 Punctuation Toolkit (Printable PDF) | The Teacher Vault USA",
+   "description": "Teach it, practice it, check it. Seven units of differentiated punctuation practice, with answers that explain why."
+  },
+  "altUrl": "/ks2-punctuation-toolkit",
+  "newsletterCampaign": "us"
  },
  {
   "id": "grade-3-fractions-worksheets",
@@ -489,7 +639,7 @@
   "title": "3rd Grade Fractions Worksheets",
   "summary": "20 printable 3rd grade fractions worksheets (CCSS 3.NF.A.1–3) with Core and Stretch tiers, a Fraction Wall anchor chart, explained answer keys and a low-ink PDF.",
   "url": "/us/grade-3-fractions-worksheets",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-3-fractions-worksheets",
   "price": "3.00",
   "currency": "USD",
@@ -508,18 +658,95 @@
   ],
   "ageMin": 8,
   "ageMax": 9,
-  "image": "/images/us-products/grade-3-fractions-worksheets.webp",
+  "image": "/images/products/grade-3-fractions-worksheets/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grade-3-fractions-worksheets-sample.webp",
-    "alt": "Sample page from 3rd Grade Fractions Worksheets"
+    "src": "/images/products/grade-3-fractions-worksheets/p01.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/p01-thumb.webp",
+    "alt": "3rd Grade Fractions Worksheets, page 1: 3rd Grade"
+   },
+   {
+    "src": "/images/products/grade-3-fractions-worksheets/p05.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/p05-thumb.webp",
+    "alt": "3rd Grade Fractions Worksheets, page 5: Equal Parts & Unit Fractions"
+   },
+   {
+    "src": "/images/products/grade-3-fractions-worksheets/p09.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/p09-thumb.webp",
+    "alt": "3rd Grade Fractions Worksheets, page 9: 3.NF.A.2a · Core"
+   },
+   {
+    "src": "/images/products/grade-3-fractions-worksheets/p14.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/p14-thumb.webp",
+    "alt": "3rd Grade Fractions Worksheets, page 14: Equivalent Fractions on Stacked"
+   },
+   {
+    "src": "/images/products/grade-3-fractions-worksheets/p19.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/p19-thumb.webp",
+    "alt": "3rd Grade Fractions Worksheets, page 19: Sorting Whole-Number Fractions &"
+   },
+   {
+    "src": "/images/products/grade-3-fractions-worksheets/p24.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/p24-thumb.webp",
+    "alt": "3rd Grade Fractions Worksheets, page 24: Cumulative 3rd Grade Fractions"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grade-3-fractions-worksheets-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-21"
+  "added": "2026-12-21",
+  "details": {
+   "intro": "Every unit uses only official Grade 3 denominators (2, 3, 4, 6 and 8, plus denominator 1 for whole numbers under 3.NF.A.3c) and is organized into two clearly marked tiers. Core Practice pages build fluency with visual fraction bars, circle models and partitioned number lines, while Stretch & Reasoning pages deepen understanding with word problems, Spot the Mistake error analysis, sorting tasks and the Same-Whole Rule.",
+   "facts": [
+    [
+     "Worksheets",
+     "20 printable pages (5 units, Core + Stretch)"
+    ],
+    [
+     "Standards",
+     "CCSS 3.NF.A.1, 3.NF.A.2a–b, 3.NF.A.3a–d"
+    ]
+   ],
+   "includes": [
+    "Teacher Guide, Contents & Student Skills Tracker (page 2)",
+    "Official Common Core Standards Alignment Map with verbatim CCSS 3.NF.A.1–3 text (page 3)",
+    "Student Reference Anchor Chart: Fraction Wall & Number Line Guide (page 4)",
+    "Unit 1 – Equal Parts & Unit Fractions, 3.NF.A.1 (4 worksheets: Core pp. 5–6, Stretch pp. 7–8)",
+    "Unit 2 – Fractions on a Number Line, 3.NF.A.2a–b (4 worksheets: Core pp. 9–10, Stretch pp. 11–12)",
+    "Unit 3 – Equivalent Fractions, 3.NF.A.3a–b (4 worksheets: Core pp. 13–14, Stretch pp. 15–16)",
+    "Unit 4 – Whole Numbers as Fractions, 3.NF.A.3c (4 worksheets: Core pp. 17–18, Stretch pp. 19–20)",
+    "Unit 5 – Comparing Fractions & Cumulative Review, 3.NF.A.3d & All 3.NF (4 worksheets: Core pp. 21–22, Stretch & 12-question Review pp. 23–24)",
+    "Explained Answer Keys & Teacher Scoring Guide (pages 25–32), plus a matching low-ink PDF"
+   ],
+   "files": [
+    "3rd-Grade-Fractions-Worksheets.pdf (32 pages)",
+    "3rd-Grade-Fractions-Worksheets-Low-Ink.pdf (32 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 3.NF.A.1, 3.NF.A.2, 3.NF.A.2a, 3.NF.A.2b, 3.NF.A.3, 3.NF.A.3a, 3.NF.A.3b, 3.NF.A.3c, 3.NF.A.3d"
+   ],
+   "differentiation": [
+    "Three levels of practice – Support, Core and Stretch – so the whole class works on the same content at the right level of challenge.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "A low-ink version is included for cheaper printing.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Two clearly marked tiers (Core Practice and Stretch &amp; Reasoning) in every unit for easy differentiation</li><li>Uses only official Grade 3 denominators (2, 3, 4, 6 and 8, plus 1 for whole numbers)</li><li>Explained answer keys show why each answer works, not just bare numbers</li><li>Works for whole-class fraction units, math centers, small-group intervention, homework or spring test prep</li></ul> <p>All content is original work by The Teacher Vault.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 8 (3RD GRADE FRACTIONS · UNIT 1 · WORKSHEET 4); page 9 (3RD GRADE FRACTIONS · UNIT 2 · WORKSHEET 5).",
+  "imageOriginal": "/images/us-products/grade-3-fractions-worksheets.webp",
+  "seo": {
+   "title": "3rd Grade Fractions Worksheets (Printable PDF) | The Teacher Vault USA",
+   "description": "20 printable 3rd grade fractions worksheets (CCSS 3.NF.A.1–3) with Core and Stretch tiers, a Fraction Wall anchor chart, explained answer keys and a low-ink PDF."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "grade-2-money-word-problems",
@@ -528,7 +755,7 @@
   "title": "2nd Grade Money Worksheets",
   "summary": "20 printable 2nd grade money worksheets (CCSS 2.MD.C.8) with Core and Stretch levels, coin and bill guides, explained answer keys and a low-ink PDF.",
   "url": "/us/grade-2-money-word-problems",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-2-money-word-problems",
   "price": "2.00",
   "currency": "USD",
@@ -547,18 +774,94 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/grade-2-money-word-problems.webp",
+  "image": "/images/products/grade-2-money-word-problems/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grade-2-money-word-problems-sample.webp",
-    "alt": "Sample page from 2nd Grade Money Worksheets"
+    "src": "/images/products/grade-2-money-word-problems/p01.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/p01-thumb.webp",
+    "alt": "2nd Grade Money Worksheets, page 1: 2nd Grade"
+   },
+   {
+    "src": "/images/products/grade-2-money-word-problems/p05.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/p05-thumb.webp",
+    "alt": "2nd Grade Money Worksheets, page 5: Coin and Bill Guide"
+   },
+   {
+    "src": "/images/products/grade-2-money-word-problems/p10.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/p10-thumb.webp",
+    "alt": "2nd Grade Money Worksheets, page 10: Count Three or Four Kinds"
+   },
+   {
+    "src": "/images/products/grade-2-money-word-problems/p15.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/p15-thumb.webp",
+    "alt": "2nd Grade Money Worksheets, page 15: Two Ways and Fewest Coins"
+   },
+   {
+    "src": "/images/products/grade-2-money-word-problems/p20.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/p20-thumb.webp",
+    "alt": "2nd Grade Money Worksheets, page 20: Change from a Dollar"
+   },
+   {
+    "src": "/images/products/grade-2-money-word-problems/p26.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/p26-thumb.webp",
+    "alt": "2nd Grade Money Worksheets, page 26: Coin Puzzles"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grade-2-money-word-problems-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-25"
+  "added": "2026-12-25",
+  "details": {
+   "intro": "The pack takes second graders from naming coins to counting mixed coins, making amounts, comparing, finding change from a dollar, and solving one- and two-step money word problems. Core pages print the value on every coin and give count-on boxes, while Stretch pages show coins without values, mix up the order, and ask students to reason and explain.",
+   "facts": [
+    [
+     "Worksheets",
+     "20 printable pages (Core + Stretch)"
+    ],
+    [
+     "Standards",
+     "CCSS 2.MD.C.8, with 2.OA.A.1, 2.NBT.B.5 and 2.NBT.A.2"
+    ]
+   ],
+   "includes": [
+    "Start here page with contents, levels and the standard for every worksheet (page 2)",
+    "Two-week teaching plan and teaching notes (page 3)",
+    "Common Core State Standards quoted word for word (page 4)",
+    "Coin and Bill Guide anchor chart and How to Count Money strategies chart (pages 5–6)",
+    "20 worksheets (pages 7–26): meet the coins, count like coins, count two kinds, count three or four kinds, mixed-up coins, dollar bills, compare amounts, make the amount, two ways and fewest coins, enough money, adding word problems, subtract and compare word problems, two-step word problems, change from a dollar, the school store, school store budget, spot the mistake, dollars and cents, mixed review and coin puzzles",
+    "8 exit tickets to cut apart (pages 27–28)",
+    "Money Quick Check to use before and after the unit, with next steps (page 29)",
+    "Answer keys with worked explanations for every question (pages 30–33)",
+    "License and credits (page 34), plus a matching low-ink PDF with the same page numbers"
+   ],
+   "files": [
+    "2nd-Grade-Money-Worksheets.pdf (34 pages)",
+    "2nd-Grade-Money-Worksheets-Low-Ink.pdf (34 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 2.MD.C.8, 2.NBT.A.2, 2.NBT.B.5, 2.OA.A.1, 4.NF.C.6"
+   ],
+   "differentiation": [
+    "Three levels of practice – Support, Core and Stretch – so the whole class works on the same content at the right level of challenge.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Two clearly marked levels on every worksheet: Core pages print coin values and count-on boxes, and Stretch pages use unlabeled mixed coins and reasoning prompts</li><li>Original coin drawings keep their true sizes compared with each other and use the real words on each coin</li><li>Spot the Mistake error analysis, counting-up change from a dollar, and a school store price board</li><li>Explained answer keys, exit tickets and a pre/post Money Quick Check</li><li>Works for math centers, small groups, independent practice, homework, early finishers and substitute plans</li></ul> <p>All content is original work by The Teacher Vault.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 8 (2ND GRADE MONEY · WORKSHEET 2 · CORE); page 9 (2ND GRADE MONEY · WORKSHEET 3 · CORE).",
+  "imageOriginal": "/images/us-products/grade-2-money-word-problems.webp",
+  "seo": {
+   "title": "2nd Grade Money Worksheets (Printable PDF) | The Teacher Vault USA",
+   "description": "20 printable 2nd grade money worksheets (CCSS 2.MD.C.8) with Core and Stretch levels, coin and bill guides, explained answer keys and a low-ink PDF."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "grade-3-winter-math-review",
@@ -567,7 +870,7 @@
   "title": "3rd Grade Winter Math Review & Mid-Year Check",
   "summary": "Check in December, review the skills each student needs, check again in January. Two mid-year checks, 8 skill pages and answer keys. Common Core aligned, no holiday theme.",
   "url": "/us/grade-3-winter-math-review",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-3-winter-math-review",
   "price": "2.75",
   "currency": "USD",
@@ -588,18 +891,91 @@
   ],
   "ageMin": 8,
   "ageMax": 9,
-  "image": "/images/us-products/grade-3-winter-math-review.webp",
+  "image": "/images/products/grade-3-winter-math-review/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grade-3-winter-math-review-sample.webp",
-    "alt": "Sample page from 3rd Grade Winter Math Review & Mid-Year Check"
+    "src": "/images/products/grade-3-winter-math-review/p01.webp",
+    "thumb": "/images/products/grade-3-winter-math-review/p01-thumb.webp",
+    "alt": "3rd Grade Winter Math Review & Mid-Year Check, page 1: 3rd Grade Winter"
+   },
+   {
+    "src": "/images/products/grade-3-winter-math-review/p03.webp",
+    "thumb": "/images/products/grade-3-winter-math-review/p03-thumb.webp",
+    "alt": "3rd Grade Winter Math Review & Mid-Year Check, page 3: Common Core standards map"
+   },
+   {
+    "src": "/images/products/grade-3-winter-math-review/p06.webp",
+    "thumb": "/images/products/grade-3-winter-math-review/p06-thumb.webp",
+    "alt": "3rd Grade Winter Math Review & Mid-Year Check, page 6: Rounding to the nearest 10 and 100"
+   },
+   {
+    "src": "/images/products/grade-3-winter-math-review/p09.webp",
+    "thumb": "/images/products/grade-3-winter-math-review/p09-thumb.webp",
+    "alt": "3rd Grade Winter Math Review & Mid-Year Check, page 9: Understanding division"
+   },
+   {
+    "src": "/images/products/grade-3-winter-math-review/p13.webp",
+    "thumb": "/images/products/grade-3-winter-math-review/p13-thumb.webp",
+    "alt": "3rd Grade Winter Math Review & Mid-Year Check, page 13: Time to the minute and elapsed time"
+   },
+   {
+    "src": "/images/products/grade-3-winter-math-review/p16.webp",
+    "thumb": "/images/products/grade-3-winter-math-review/p16-thumb.webp",
+    "alt": "3rd Grade Winter Math Review & Mid-Year Check, page 16: Skill finder and class record"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grade-3-winter-math-review-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "Give Form A before winter break. It has 2 questions on each of 8 Grade 3 skills, so the skill finder shows which review pages each student needs. Form B repeats the same skills in the same order with new numbers, so you can compare before and after. Winter theme with no holidays, so it works in every classroom.",
+   "facts": [
+    [
+     "Practice",
+     "2 checks + 8 skill pages, 112 questions"
+    ],
+    [
+     "Standards",
+     "CCSS 3.OA, 3.NBT, 3.MD.A.1"
+    ]
+   ],
+   "includes": [
+    "Mid-Year Check Form A and Form B: 16 questions each, 2 per skill, same skills in the same order",
+    "8 skill pages, each with 3 warm-ups, 6 practice questions, a challenge and a “How did I do?” self-check",
+    "Skills: rounding; adding and subtracting within 1,000; understanding multiplication; understanding division; facts; properties and multiplying by multiples of 10; two-step word problems; time to the minute and elapsed time",
+    "Skill finder and class record, student goal tracker and an optional family page",
+    "Common Core standards map and start-here guide",
+    "Answer keys for both checks and every skill page, with the work shown for multi-step problems"
+   ],
+   "files": [
+    "Grade-3-Winter-Math-Review.pdf (21 pages)",
+    "Grade-3-Winter-Math-Review-Low-Ink.pdf (21 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 3.MD.A.1, 3.NBT.A.1, 3.NBT.A.2, 3.NBT.A.3, 3.OA.A.1, 3.OA.A.2, 3.OA.A.3, 3.OA.A.4, 3.OA.B.5, 3.OA.C.7, 3.OA.D.8"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "A low-ink version is included for cheaper printing.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>3rd grade teachers, homeschoolers and tutors who want a short, targeted review before or after winter break instead of a long packet. The family page is written as optional and ungraded.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 5 (MI D-YE AR CHE CK · FORM A · PAGE 2 OF 2); page 6 (S K I LL 1 OF 8 · 3 .NBT.A.1).",
+  "imageOriginal": "/images/us-products/grade-3-winter-math-review.webp",
+  "seo": {
+   "title": "3rd Grade Winter Math Review & Mid-Year Check (Printable PDF) | The Teacher Vault USA",
+   "description": "Check in December, review the skills each student needs, check again in January. Two mid-year checks, 8 skill pages and answer keys. Common Core aligned, no holiday theme."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "grade-2-winter-break-packet",
@@ -608,7 +984,7 @@
   "title": "2nd Grade Winter Break Packet",
   "summary": "Ten one-sheet days of 2nd grade math and reading review for winter break, plus a January Welcome-Back Check that shows which days to reuse. Common Core aligned, no holiday themes.",
   "url": "/us/grade-2-winter-break-packet",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-2-winter-break-packet",
   "price": "3.50",
   "currency": "USD",
@@ -629,18 +1005,98 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/grade-2-winter-break-packet.webp",
+  "image": "/images/products/grade-2-winter-break-packet/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grade-2-winter-break-packet-sample.webp",
-    "alt": "Sample page from 2nd Grade Winter Break Packet"
+    "src": "/images/products/grade-2-winter-break-packet/p01.webp",
+    "thumb": "/images/products/grade-2-winter-break-packet/p01-thumb.webp",
+    "alt": "2nd Grade Winter Break Packet, page 1: 2nd Grade Winter"
+   },
+   {
+    "src": "/images/products/grade-2-winter-break-packet/p05.webp",
+    "thumb": "/images/products/grade-2-winter-break-packet/p05-thumb.webp",
+    "alt": "2nd Grade Winter Break Packet, page 5: Standards in this packet"
+   },
+   {
+    "src": "/images/products/grade-2-winter-break-packet/p11.webp",
+    "thumb": "/images/products/grade-2-winter-break-packet/p11-thumb.webp",
+    "alt": "2nd Grade Winter Break Packet, page 11: Winter math"
+   },
+   {
+    "src": "/images/products/grade-2-winter-break-packet/p16.webp",
+    "thumb": "/images/products/grade-2-winter-break-packet/p16-thumb.webp",
+    "alt": "2nd Grade Winter Break Packet, page 16: Read and answer"
+   },
+   {
+    "src": "/images/products/grade-2-winter-break-packet/p22.webp",
+    "thumb": "/images/products/grade-2-winter-break-packet/p22-thumb.webp",
+    "alt": "2nd Grade Winter Break Packet, page 22: Read and answer"
+   },
+   {
+    "src": "/images/products/grade-2-winter-break-packet/p28.webp",
+    "thumb": "/images/products/grade-2-winter-break-packet/p28-thumb.webp",
+    "alt": "2nd Grade Winter Break Packet, page 28: Welcome-Back Check: math"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grade-2-winter-break-packet-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-07"
+  "added": "2026-12-07",
+  "details": {
+   "intro": "Each day is one sheet: math on the front, reading on the back, about 15 minutes. When students come back, the Welcome-Back Check uses the same skills, and every item lists the days that practiced it, so you know which pages to reuse with which students. Winter themed with no holiday-specific content, so it works for every family.",
+   "facts": [
+    [
+     "Days",
+     "10, one sheet each"
+    ],
+    [
+     "Standards",
+     "CCSS 2.OA, 2.NBT, 2.MD, RL.2, RI.2, L.2"
+    ]
+   ],
+   "includes": [
+    "Teacher start-here page and a Common Core map with the full text of every standard used",
+    "Family letter in plain language (it says the packet is optional)",
+    "Winter break tracker and reading log",
+    "Days 1 to 10: one math page and one reading page each",
+    "Winter Break Star certificate",
+    "Welcome-Back Check for January: 12 math items and a short nonfiction passage with 3 questions and 3 word-work items",
+    "Class tracker that lists, for every check item, the days that practiced it",
+    "Answer key for all 10 days, with the equation for every word problem, and for the check",
+    "A low-ink copy of the whole pack with the same page numbers"
+   ],
+   "files": [
+    "Grade-2-Winter-Break-Packet.pdf (37 pages)",
+    "Grade-2-Winter-Break-Packet-Low-Ink.pdf (37 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 2.MD.B.5, 2.MD.C.7, 2.MD.C.8, 2.NBT.A.1, 2.NBT.A.1a, 2.NBT.A.2, 2.NBT.A.3, 2.NBT.A.4, 2.NBT.B.5, 2.NBT.B.6, 2.NBT.B.8, 2.OA.A.1, 2.OA.B.2, 2.OA.C.3, 2.OA.C.4, L.2.1, L.2.1a, L.2.1b, L.2.1c, L.2.1d, L.2.1e, L.2.2, L.2.2a, L.2.2b…"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Every day",
+     "html": "<ul><li><strong>Math:</strong> fast facts within 20, two-digit addition and subtraction, place value, one rotating skill (skip-counting, comparing, even and odd, time, money, mental math, arrays) and a word problem</li><li><strong>Reading:</strong> an original winter passage (fiction and nonfiction take turns), three questions and two quick word-work items</li></ul>"
+    },
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>The Welcome-Back Check turns the packet into January data, with re-teaching pages already chosen</li><li>One sheet a day keeps it manageable for families</li><li>Every item shows its Common Core code</li><li>Not sending homework? Use the days as morning work before or after break</li></ul>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 9 (DAY 2 · MATH); page 10 (DAY 2 · READING).",
+  "imageOriginal": "/images/us-products/grade-2-winter-break-packet.webp",
+  "seo": {
+   "title": "2nd Grade Winter Break Packet (Printable PDF) | The Teacher Vault USA",
+   "description": "Ten one-sheet days of 2nd grade math and reading review for winter break, plus a January Welcome-Back Check that shows which days to reuse. Common Core aligned, no holiday themes."
+  },
+  "newsletterCampaign": "us",
+  "seasonalEnd": "2027-01-04"
  },
  {
   "id": "grade-2-winter-fluency-passages",
@@ -649,7 +1105,7 @@
   "title": "2nd Grade Winter Fluency & Comprehension Passages",
   "summary": "Twelve winter passages, each at two levels with the same four questions, running word counts and cold and hot read boxes. Secular winter themes, Common Core aligned.",
   "url": "/us/grade-2-winter-fluency-passages",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-2-winter-fluency-passages",
   "price": "3.50",
   "currency": "USD",
@@ -669,18 +1125,99 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/grade-2-winter-fluency-passages.webp",
+  "image": "/images/products/grade-2-winter-fluency-passages/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grade-2-winter-fluency-passages-sample.webp",
-    "alt": "Sample page from 2nd Grade Winter Fluency & Comprehension Passages"
+    "src": "/images/products/grade-2-winter-fluency-passages/p01.webp",
+    "thumb": "/images/products/grade-2-winter-fluency-passages/p01-thumb.webp",
+    "alt": "2nd Grade Winter Fluency & Comprehension Passages, page 1: 2nd Grade Winter"
+   },
+   {
+    "src": "/images/products/grade-2-winter-fluency-passages/p05.webp",
+    "thumb": "/images/products/grade-2-winter-fluency-passages/p05-thumb.webp",
+    "alt": "2nd Grade Winter Fluency & Comprehension Passages, page 5: Read, reread, respond"
+   },
+   {
+    "src": "/images/products/grade-2-winter-fluency-passages/p10.webp",
+    "thumb": "/images/products/grade-2-winter-fluency-passages/p10-thumb.webp",
+    "alt": "2nd Grade Winter Fluency & Comprehension Passages, page 10: Read, reread, respond"
+   },
+   {
+    "src": "/images/products/grade-2-winter-fluency-passages/p16.webp",
+    "thumb": "/images/products/grade-2-winter-fluency-passages/p16-thumb.webp",
+    "alt": "2nd Grade Winter Fluency & Comprehension Passages, page 16: Read, reread, respond"
+   },
+   {
+    "src": "/images/products/grade-2-winter-fluency-passages/p21.webp",
+    "thumb": "/images/products/grade-2-winter-fluency-passages/p21-thumb.webp",
+    "alt": "2nd Grade Winter Fluency & Comprehension Passages, page 21: Read, reread, respond"
+   },
+   {
+    "src": "/images/products/grade-2-winter-fluency-passages/p27.webp",
+    "thumb": "/images/products/grade-2-winter-fluency-passages/p27-thumb.webp",
+    "alt": "2nd Grade Winter Fluency & Comprehension Passages, page 27: Read, reread, respond"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grade-2-winter-fluency-passages-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "details": {
+   "intro": "Twelve original winter passages, and every passage comes in two levels. Level 1 is shorter with simpler sentences and larger print. Level 2 tells the same story or facts in more detail. The four comprehension questions are the same at both levels, so your whole class can discuss one passage together while each student reads text that fits. Secular winter themes with no holidays, so it works from December to February.",
+   "facts": [
+    [
+     "Passages",
+     "12, at 2 levels each"
+    ],
+    [
+     "Standards",
+     "CCSS RL.2, RI.2, RF.2.4"
+    ]
+   ],
+   "includes": [
+    "Start-here page with a 5-day fluency routine (cold read, model, repeated reading, questions, hot read) and how to score a one-minute read",
+    "Common Core standards map with the official Grade 2 standard text",
+    "Passage list with word counts for both levels",
+    "12 passages at 2 levels (24 passage pages), each with a running word count on every line, reading-round circles, cold read and hot read WCPM boxes, an errors box and 4 text-based questions",
+    "My fluency graph for cold and hot reads across all 12 passages",
+    "My reading check: student self-check and partner check",
+    "Teacher record sheet for level, cold and hot WCPM and comprehension score",
+    "Answer key with a where-to-find-it note for both levels",
+    "A low-ink copy of the whole pack with the same page numbers"
+   ],
+   "files": [
+    "Grade-2-Winter-Fluency-Passages.pdf (36 pages)",
+    "Grade-2-Winter-Fluency-Passages-Low-Ink.pdf (36 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RF.2.4, RI.2.1, RI.2.2, RI.2.3, RI.2.4, RI.2.6, RL.2.1, RL.2.2, RL.2.3, RL.2.4"
+   ],
+   "differentiation": [
+    "Two levels (Level 1 and Level 2) of the same activity, so groups can work side by side and still share one discussion.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "A low-ink version is included for cheaper printing.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "The passages",
+     "html": "<ul><li><strong>Nonfiction:</strong> Why Can We See Our Breath?, Moose in Winter, How Do Birds Stay Warm?, Snowplow Drivers, Why Does Ice Float?, Tracks in the Snow</li><li><strong>Fiction:</strong> The Snow Fort Plan, The Icy Sidewalk, The Lost Green Hat, Which Snowball Melts First?</li><li><strong>How-to:</strong> Grandpa&rsquo;s Hot Cocoa</li><li><strong>Poem:</strong> The Winter Wind</li></ul>"
+    },
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Two levels of every passage with the same questions, so differentiation does not split the lesson</li><li>Each question is tagged with its Common Core standard (RL.2.1 to RL.2.4, RI.2.1 to RI.2.6), and all passages support RF.2.4</li><li>The answer key shows where each answer is found in Level 1 and in Level 2</li><li>Large, clear print in Andika, a font designed for early readers, and a low-ink version</li></ul> <p>Level 1 can also support older students who need easier text.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 9 (PAS S AGE 3 · NONFI CTI ON); page 10 (PAS S AGE 3 · NONFI CTI ON).",
+  "imageOriginal": "/images/us-products/grade-2-winter-fluency-passages.webp",
+  "seo": {
+   "title": "2nd Grade Winter Fluency & Comprehension Passages (Printable PDF) | The Teacher Vault USA",
+   "description": "Twelve winter passages, each at two levels with the same four questions, running word counts and cold and hot read boxes. Secular winter themes, Common Core aligned."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "mlk-reading-passages-grades-2-3",
@@ -689,7 +1226,7 @@
   "title": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages",
   "summary": "Six fact-checked nonfiction passages about Martin Luther King Jr., each at a 2nd grade and a 3rd grade level with the same questions, plus timeline cards, opinion writing and a paragraph-referenced answer key.",
   "url": "/us/mlk-reading-passages-grades-2-3",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/mlk-reading-passages-grades-2-3",
   "price": "3.99",
   "currency": "USD",
@@ -712,18 +1249,98 @@
   ],
   "ageMin": 7,
   "ageMax": 9,
-  "image": "/images/us-products/mlk-reading-passages-grades-2-3.webp",
+  "image": "/images/products/mlk-reading-passages-grades-2-3/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/mlk-reading-passages-grades-2-3-sample.webp",
-    "alt": "Sample page from 2nd and 3rd Grade Martin Luther King Jr. Reading Passages"
+    "src": "/images/products/mlk-reading-passages-grades-2-3/p01.webp",
+    "thumb": "/images/products/mlk-reading-passages-grades-2-3/p01-thumb.webp",
+    "alt": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages, page 1: Martin Luther King Jr."
+   },
+   {
+    "src": "/images/products/mlk-reading-passages-grades-2-3/p05.webp",
+    "thumb": "/images/products/mlk-reading-passages-grades-2-3/p05-thumb.webp",
+    "alt": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages, page 5: Fact check"
+   },
+   {
+    "src": "/images/products/mlk-reading-passages-grades-2-3/p11.webp",
+    "thumb": "/images/products/mlk-reading-passages-grades-2-3/p11-thumb.webp",
+    "alt": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages, page 11: Young Martin"
+   },
+   {
+    "src": "/images/products/mlk-reading-passages-grades-2-3/p17.webp",
+    "thumb": "/images/products/mlk-reading-passages-grades-2-3/p17-thumb.webp",
+    "alt": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages, page 17: Peaceful Protest"
+   },
+   {
+    "src": "/images/products/mlk-reading-passages-grades-2-3/p22.webp",
+    "thumb": "/images/products/mlk-reading-passages-grades-2-3/p22-thumb.webp",
+    "alt": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages, page 22: The March on Washington"
+   },
+   {
+    "src": "/images/products/mlk-reading-passages-grades-2-3/p29.webp",
+    "thumb": "/images/products/mlk-reading-passages-grades-2-3/p29-thumb.webp",
+    "alt": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages, page 29: Remembering Dr. King"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/mlk-reading-passages-grades-2-3-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "details": {
+   "intro": "Level A is written with 2nd grade readers in mind and Level B with 3rd grade readers. Both levels have the same numbered paragraphs and the same four questions, and every answer can be found in the same paragraph at both levels, so you can teach one lesson, give each child the level that suits them, and go over the answers together. MLK Day 2027 is Monday, January 18.",
+   "facts": [
+    [
+     "Passages",
+     "6, each at two levels"
+    ],
+    [
+     "Standards",
+     "CCSS RI.2.1, RI.2.3, RI.2.4, RI.3.1, RI.3.3, RI.3.4, W.2.1, W.3.1"
+    ]
+   ],
+   "includes": [
+    "Teacher start-here page with word counts for each level and a suggested week for MLK Day",
+    "Talking about hard history: notes for explaining unfair laws, arrests and Dr. King’s death to young children",
+    "Common Core map with the standards quoted word for word",
+    "Fact check: every fact used in the passages, with the source it was checked against",
+    "Words to Know page (8 words)",
+    "Six passages, each at Level A and Level B, each followed by its questions page: Young Martin, The Bus Boycott, Peaceful Protest, The March on Washington, New Laws and a Prize, Remembering Dr. King",
+    "Timeline cards and a Dr. King timeline (8 events)",
+    "My Dream opinion writing page and a Helping Others plan",
+    "Answer key with the paragraph where each answer is found, at each level",
+    "A low-ink copy of the whole pack with the same page numbers"
+   ],
+   "files": [
+    "MLK-Reading-Passages-Grades-2-3.pdf (38 pages)",
+    "MLK-Reading-Passages-Grades-2-3-Low-Ink.pdf (38 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RI.2.1, RI.2.3, RI.2.4, RI.3.1, RI.3.3, RI.3.4, W.2.1, W.3.1"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "How the questions work",
+     "html": "<ul><li>Questions 1 to 3 are multiple choice</li><li>Question 4 asks children to find and write a detail and to name the paragraph where they found it</li><li>The answer key gives the paragraph for every answer, so children can check their evidence</li></ul>"
+    },
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Two levels that share paragraphs and questions, so a mixed class can work on the same passage</li><li>A paragraph-referenced answer key that builds the habit of citing text evidence</li><li>Every fact checked against named sources, listed on the fact-check pages</li><li>Timeline, opinion writing and a helping-others plan for a full MLK week</li></ul> <p>All passages are original text by The Teacher Vault. No speeches or writings by Dr. King are reproduced. Not affiliated with or endorsed by the King Center or the Estate of Martin Luther King, Jr.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 9 (PASSAGE 1 QUESTIONS · LEVEL A); page 10 (PASSAGE 1 OF 6 · LEVEL B).",
+  "imageOriginal": "/images/us-products/mlk-reading-passages-grades-2-3.webp",
+  "seo": {
+   "title": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages (Printable PDF) | The Teacher Vault USA",
+   "description": "Six fact-checked nonfiction passages about Martin Luther King Jr., each at a 2nd grade and a 3rd grade level with the same questions, plus timeline cards, opinion writing and a paragraph-referenced answer key."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "black-history-month-reading-grades-2-3",
@@ -732,7 +1349,7 @@
   "title": "Black History Month Reading Comprehension for 2nd and 3rd Grade",
   "summary": "Ten fact-checked Black History Month biography passages for 2nd and 3rd grade at two reading levels, with paragraph-referenced text-evidence questions, timeline cards, informative writing, answer keys and a low-ink PDF.",
   "url": "/us/black-history-month-reading-grades-2-3",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/black-history-month-reading-grades-2-3",
   "price": "6.00",
   "currency": "USD",
@@ -755,18 +1372,100 @@
   ],
   "ageMin": 7,
   "ageMax": 9,
-  "image": "/images/us-products/black-history-month-reading-grades-2-3.webp",
+  "image": "/images/products/black-history-month-reading-grades-2-3/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/black-history-month-reading-grades-2-3-sample.webp",
-    "alt": "Sample page from Black History Month Reading Comprehension for 2nd and 3rd Grade"
+    "src": "/images/products/black-history-month-reading-grades-2-3/p01.webp",
+    "thumb": "/images/products/black-history-month-reading-grades-2-3/p01-thumb.webp",
+    "alt": "Black History Month Reading Comprehension for 2nd and 3rd Grade, page 1: Black History Month"
+   },
+   {
+    "src": "/images/products/black-history-month-reading-grades-2-3/p08.webp",
+    "thumb": "/images/products/black-history-month-reading-grades-2-3/p08-thumb.webp",
+    "alt": "Black History Month Reading Comprehension for 2nd and 3rd Grade, page 8: Teacher"
+   },
+   {
+    "src": "/images/products/black-history-month-reading-grades-2-3/p16.webp",
+    "thumb": "/images/products/black-history-month-reading-grades-2-3/p16-thumb.webp",
+    "alt": "Black History Month Reading Comprehension for 2nd and 3rd Grade, page 16: Harriet Tubman: A Guide to Freedom"
+   },
+   {
+    "src": "/images/products/black-history-month-reading-grades-2-3/p25.webp",
+    "thumb": "/images/products/black-history-month-reading-grades-2-3/p25-thumb.webp",
+    "alt": "Black History Month Reading Comprehension for 2nd and 3rd Grade, page 25: Bessie Coleman: Queen of the Air"
+   },
+   {
+    "src": "/images/products/black-history-month-reading-grades-2-3/p34.webp",
+    "thumb": "/images/products/black-history-month-reading-grades-2-3/p34-thumb.webp",
+    "alt": "Black History Month Reading Comprehension for 2nd and 3rd Grade, page 34: Jackie Robinson: Breaking Barriers in"
+   },
+   {
+    "src": "/images/products/black-history-month-reading-grades-2-3/p44.webp",
+    "thumb": "/images/products/black-history-month-reading-grades-2-3/p44-thumb.webp",
+    "alt": "Black History Month Reading Comprehension for 2nd and 3rd Grade, page 44: Katherine Johnson: Math for Spaceflight"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/black-history-month-reading-grades-2-3-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "details": {
+   "intro": "Level A (one star) is written with 2nd grade readers in mind and Level B (two stars) with 3rd grade readers. Both levels have the same numbered paragraphs and the same four questions, so you can teach one lesson, give each child the level that suits them, and go over the answers together. Dr. Martin Luther King Jr. is not featured, so this pack pairs cleanly with our separate MLK reading pack without repeating content.",
+   "facts": [
+    [
+     "Passages",
+     "10 biographies, each at two levels"
+    ],
+    [
+     "Standards",
+     "CCSS RI.2.1–4, RI.2.9, RI.3.1–4, RI.3.9, W.2.2, W.3.2"
+    ]
+   ],
+   "includes": [
+    "Teacher start-here page with reading levels and word counts (page 2)",
+    "February pacing plan with a four-week schedule and flexible ways to use the pack (page 3)",
+    "Talking about hard history: calm, age-appropriate classroom guidance (page 4)",
+    "Common Core State Standards quoted word for word, with a map showing where each standard is practiced (page 5)",
+    "Fact-check pages listing every fact used and the source it was checked against (pages 6–9)",
+    "Words to Know vocabulary page with 8 key words (page 10)",
+    "Ten biography passages, each at Level A and Level B, with a matching question page for each level (pages 11–50): Frederick Douglass, Harriet Tubman, George Washington Carver, Bessie Coleman, Garrett Morgan, Jackie Robinson, Rosa Parks, Ruby Bridges, Katherine Johnson and Dr. Mae Jemison",
+    "Timeline cards and a Black History timeline (pages 51–52)",
+    "Compare two trailblazers chart with a challenge question (page 53)",
+    "A trailblazer I learned about informative writing page (page 54)",
+    "Answer keys with the paragraph for every answer and the standard for each question (pages 55–57), plus license and credits (page 58)",
+    "A low-ink copy of the whole 58-page pack with identical page numbers for easy photocopying, plus a Start-Here.txt guide"
+   ],
+   "files": [
+    "Black-History-Month-Reading-Grades-2-3.pdf (58 pages)",
+    "Black-History-Month-Reading-Grades-2-3-Low-Ink.pdf (58 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RI.2.1, RI.2.2, RI.2.3, RI.2.4, RI.2.9, RI.3.1, RI.3.2, RI.3.3, RI.3.4, RI.3.9, W.2.2, W.3.2"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "How the questions work",
+     "html": "<ul><li>Questions 1 to 3 are multiple choice</li><li>Question 4 asks students to write an answer in a sentence and name the paragraph where they found their evidence</li><li>The answer key gives the paragraph number and Common Core standard for every question</li></ul>"
+    },
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Two reading levels that share numbered paragraphs and identical questions, so a mixed class can work on the same biography together</li><li>Every fact checked against named primary and museum sources, listed on the fact-check pages</li><li>No overlap with our Martin Luther King Jr. reading pack, so you can teach both in January and February</li><li>Complete February coverage: reading passages, vocabulary, timeline, comparison chart and informative writing</li></ul> <p>All passages are original text by The Teacher Vault. Single-teacher classroom license: print and copy for your own students or share on a password-protected class platform (such as Google Classroom or Seesaw) for your own class only.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 14 (PASSAGE 1 QUESTIONS · LEVEL B); page 15 (PASSAGE 2 OF 10 · LEVEL A).",
+  "imageOriginal": "/images/us-products/black-history-month-reading-grades-2-3.webp",
+  "seo": {
+   "title": "Black History Month Reading Comprehension for 2nd and 3rd Grade (Printable PDF) | The Teacher Vault USA",
+   "description": "Ten fact-checked Black History Month biography passages for 2nd and 3rd grade at two reading levels, with paragraph-referenced text-evidence questions, timeline cards, informative writing, answer keys and a low-ink PDF."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "presidents-day-reading-grade-2",
@@ -775,7 +1474,7 @@
   "title": "Presidents’ Day Reading Comprehension for 2nd Grade",
   "summary": "A no-prep 2nd grade Presidents’ Day reading pack: four original fiction and nonfiction texts at two levels, Common Core-tagged questions, paired texts, a timeline, money math, opinion writing and explained answer keys.",
   "url": "/us/presidents-day-reading-grade-2",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/presidents-day-reading-grade-2",
   "price": "2.50",
   "currency": "USD",
@@ -796,18 +1495,93 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/presidents-day-reading-grade-2.webp",
+  "image": "/images/products/presidents-day-reading-grade-2/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/presidents-day-reading-grade-2-sample.webp",
-    "alt": "Sample page from Presidents’ Day Reading Comprehension for 2nd Grade"
+    "src": "/images/products/presidents-day-reading-grade-2/p01.webp",
+    "thumb": "/images/products/presidents-day-reading-grade-2/p01-thumb.webp",
+    "alt": "Presidents’ Day Reading Comprehension for 2nd Grade, page 1: Presidents’ Day"
+   },
+   {
+    "src": "/images/products/presidents-day-reading-grade-2/p05.webp",
+    "thumb": "/images/products/presidents-day-reading-grade-2/p05-thumb.webp",
+    "alt": "Presidents’ Day Reading Comprehension for 2nd Grade, page 5: What Is Presidents’ Day?"
+   },
+   {
+    "src": "/images/products/presidents-day-reading-grade-2/p10.webp",
+    "thumb": "/images/products/presidents-day-reading-grade-2/p10-thumb.webp",
+    "alt": "Presidents’ Day Reading Comprehension for 2nd Grade, page 10: George Washington"
+   },
+   {
+    "src": "/images/products/presidents-day-reading-grade-2/p15.webp",
+    "thumb": "/images/products/presidents-day-reading-grade-2/p15-thumb.webp",
+    "alt": "Presidents’ Day Reading Comprehension for 2nd Grade, page 15: Abraham Lincoln"
+   },
+   {
+    "src": "/images/products/presidents-day-reading-grade-2/p21.webp",
+    "thumb": "/images/products/presidents-day-reading-grade-2/p21-thumb.webp",
+    "alt": "Presidents’ Day Reading Comprehension for 2nd Grade, page 21: Fact or Opinion?"
+   },
+   {
+    "src": "/images/products/presidents-day-reading-grade-2/p26.webp",
+    "thumb": "/images/products/presidents-day-reading-grade-2/p26-thumb.webp",
+    "alt": "Presidents’ Day Reading Comprehension for 2nd Grade, page 26: What Should We Call the Holiday?"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/presidents-day-reading-grade-2-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-18"
+  "added": "2026-12-18",
+  "details": {
+   "intro": "Students read about how the holiday began, George Washington, Abraham Lincoln and a fiction story about two kids who hunt for presidents in Nana’s coin jar. Then they sort facts from opinions, compare the two presidents, put a timeline in order, use a February calendar, solve money word problems and write their own opinion. The start-here page includes a five-day plan for Presidents’ Day 2027 (Monday, February 15).",
+   "facts": [
+    [
+     "Texts",
+     "4 texts (fiction + nonfiction), each at two levels"
+    ],
+    [
+     "Standards",
+     "CCSS RL.2.1, RL.2.3, RL.2.5, RL.2.6, RI.2.1–2.6, RI.2.9, RF.2.4, W.2.1, 2.MD.C.8"
+    ]
+   ],
+   "includes": [
+    "Teacher start-here page with a texts and standards table, a five-day plan and a note on sensitive topics",
+    "Common Core page with the standards quoted word for word",
+    "Four texts at Level A and Level B: What Is Presidents’ Day? , George Washington , Abraham Lincoln and the story The Coin Jar Detectives",
+    "Five questions for every text and level, plus a Think and Talk partner prompt",
+    "Vocabulary page, Fact or Opinion? cut-and-sort and a Compare the Presidents chart",
+    "Timeline cut-and-order, a February 2027 calendar page and six money word problems",
+    "What Should We Call the Holiday? opinion writing, a fluency tracker and a certificate",
+    "Answer keys with a reason for every answer, plus a low-ink copy of the whole pack"
+   ],
+   "files": [
+    "Presidents-Day-Reading-Grade-2.pdf (35 pages)",
+    "Presidents-Day-Reading-Grade-2-Low-Ink.pdf (35 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 2.MD.C.8, RF.2.4, RI.2.1, RI.2.2, RI.2.3, RI.2.4, RI.2.5, RI.2.6, RI.2.9, RL.2.1, RL.2.3, RL.2.5, RL.2.6, W.2.1"
+   ],
+   "differentiation": [
+    "Word banks on the supported pages for students who need help with vocabulary.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Fiction and nonfiction on one topic, so you can teach story structure and informational text together</li><li>Two levels of every text for mixed-ability classes</li><li>Coin and bill problems that link reading to 2.MD.C.8</li><li>Facts are checked and listed with sources on the last page</li></ul> <p>All content is original work by The Teacher Vault.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 8 (TEXT 2 · NONFICTION: BIOGRAPHY · ★ LEVEL A); page 9 (TEXT 2 · QUESTIONS · ★ LEVEL A).",
+  "imageOriginal": "/images/us-products/presidents-day-reading-grade-2.webp",
+  "seo": {
+   "title": "Presidents’ Day Reading Comprehension for 2nd Grade (Printable PDF) | The Teacher Vault USA",
+   "description": "A no-prep 2nd grade Presidents’ Day reading pack: four original fiction and nonfiction texts at two levels, Common Core-tagged questions, paired texts, a timeline, money math, opinion writing and explained answer keys."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "groundhog-day-reading-grade-2",
@@ -816,7 +1590,7 @@
   "title": "Groundhog Day Reading Comprehension for 2nd Grade",
   "summary": "A no-prep 2nd grade Groundhog Day reading pack: four original fiction and nonfiction texts at two levels, Common Core-tagged questions, paired texts, graphs of Phil’s real predictions, opinion writing and explained answer keys.",
   "url": "/us/groundhog-day-reading-grade-2",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/groundhog-day-reading-grade-2",
   "price": "4.00",
   "currency": "USD",
@@ -836,18 +1610,93 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/groundhog-day-reading-grade-2.webp",
+  "image": "/images/products/groundhog-day-reading-grade-2/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/groundhog-day-reading-grade-2-sample.webp",
-    "alt": "Sample page from Groundhog Day Reading Comprehension for 2nd Grade"
+    "src": "/images/products/groundhog-day-reading-grade-2/p01.webp",
+    "thumb": "/images/products/groundhog-day-reading-grade-2/p01-thumb.webp",
+    "alt": "Groundhog Day Reading Comprehension for 2nd Grade, page 1: Groundhog Day"
+   },
+   {
+    "src": "/images/products/groundhog-day-reading-grade-2/p05.webp",
+    "thumb": "/images/products/groundhog-day-reading-grade-2/p05-thumb.webp",
+    "alt": "Groundhog Day Reading Comprehension for 2nd Grade, page 5: Meet the Groundhog"
+   },
+   {
+    "src": "/images/products/groundhog-day-reading-grade-2/p10.webp",
+    "thumb": "/images/products/groundhog-day-reading-grade-2/p10-thumb.webp",
+    "alt": "Groundhog Day Reading Comprehension for 2nd Grade, page 10: How Groundhog Day Began"
+   },
+   {
+    "src": "/images/products/groundhog-day-reading-grade-2/p15.webp",
+    "thumb": "/images/products/groundhog-day-reading-grade-2/p15-thumb.webp",
+    "alt": "Groundhog Day Reading Comprehension for 2nd Grade, page 15: Fill in the bubble for the best answer. Write full sentences on the lines. Look back at the text – i"
+   },
+   {
+    "src": "/images/products/groundhog-day-reading-grade-2/p20.webp",
+    "thumb": "/images/products/groundhog-day-reading-grade-2/p20-thumb.webp",
+    "alt": "Groundhog Day Reading Comprehension for 2nd Grade, page 20: Groundhog Day Words"
+   },
+   {
+    "src": "/images/products/groundhog-day-reading-grade-2/p26.webp",
+    "thumb": "/images/products/groundhog-day-reading-grade-2/p26-thumb.webp",
+    "alt": "Groundhog Day Reading Comprehension for 2nd Grade, page 26: Should We Ask a Groundhog?"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/groundhog-day-reading-grade-2-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "details": {
+   "intro": "Students read about groundhogs, how Groundhog Day began, the science of shadows and a fiction story about a class that tests the groundhog’s prediction. Then they sort facts from traditions, compare two texts, graph Punxsutawney Phil’s real predictions and write their own opinion. The start-here page includes a five-day plan for Groundhog Day 2027 (Tuesday, February 2).",
+   "facts": [
+    [
+     "Texts",
+     "4 texts (fiction + nonfiction), each at two levels"
+    ],
+    [
+     "Standards",
+     "CCSS RL.2.1, RL.2.3, RL.2.5, RI.2.1–2.6, RI.2.9, RF.2.4, W.2.1, 2.MD.D.10"
+    ]
+   ],
+   "includes": [
+    "Teacher start-here page with a texts and standards table and a five-day plan",
+    "Common Core page with the standards quoted word for word",
+    "Four texts at Level A and Level B: Meet the Groundhog , How Groundhog Day Began , Shadow or No Shadow? and the story Wes and the Weather Wall",
+    "Five questions for every text and level, plus a Think and Talk partner prompt",
+    "Vocabulary page, Fact or Tradition? cut-and-sort and a paired-text page",
+    "Picture graph and bar graph of Phil’s real predictions for 2017–2026, plus a class prediction graph",
+    "Should We Ask a Groundhog? opinion writing, a fluency tracker and a certificate",
+    "Answer keys with a reason for every answer, plus a low-ink copy of the whole pack"
+   ],
+   "files": [
+    "Groundhog-Day-Reading-Grade-2.pdf (34 pages)",
+    "Groundhog-Day-Reading-Grade-2-Low-Ink.pdf (34 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 2.MD.D.10, RF.2.4, RI.2.1, RI.2.2, RI.2.3, RI.2.4, RI.2.5, RI.2.6, RI.2.9, RL.2.1, RL.2.3, RL.2.5, W.2.1"
+   ],
+   "differentiation": [
+    "Word banks on the supported pages for students who need help with vocabulary.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Fiction and nonfiction on one topic, so you can teach story structure and informational text together</li><li>Two levels of every text for mixed-ability classes</li><li>Real data to graph, linking reading to 2.MD.D.10</li><li>Facts are checked and listed on the credits page</li></ul> <p>All content is original work by The Teacher Vault.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 8 (TEXT 2 · NONFICTION · ★ LEVEL A); page 9 (TEXT 2 · QUESTIONS · ★ LEVEL A).",
+  "imageOriginal": "/images/us-products/groundhog-day-reading-grade-2.webp",
+  "seo": {
+   "title": "Groundhog Day Reading Comprehension for 2nd Grade (Printable PDF) | The Teacher Vault USA",
+   "description": "A no-prep 2nd grade Groundhog Day reading pack: four original fiction and nonfiction texts at two levels, Common Core-tagged questions, paired texts, graphs of Phil’s real predictions, opinion writing and explained answer keys."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "100th-day-of-school-grade-2",
@@ -856,7 +1705,7 @@
   "title": "100th Day of School Math & Literacy Pack for 2nd Grade",
   "summary": "A no-prep 2nd grade 100th Day of School pack: 12 two-level math pages, an original story and nonfiction text, irregular plurals, two writing pages and answer keys for everything, tagged to Common Core.",
   "url": "/us/100th-day-of-school-grade-2",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/100th-day-of-school-grade-2",
   "price": "4.95",
   "currency": "USD",
@@ -877,18 +1726,95 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/100th-day-of-school-grade-2.webp",
+  "image": "/images/products/100th-day-of-school-grade-2/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/100th-day-of-school-grade-2-sample.webp",
-    "alt": "Sample page from 100th Day of School Math & Literacy Pack for 2nd Grade"
+    "src": "/images/products/100th-day-of-school-grade-2/p01.webp",
+    "thumb": "/images/products/100th-day-of-school-grade-2/p01-thumb.webp",
+    "alt": "100th Day of School Math & Literacy Pack for 2nd Grade, page 1: 100th Day"
+   },
+   {
+    "src": "/images/products/100th-day-of-school-grade-2/p05.webp",
+    "thumb": "/images/products/100th-day-of-school-grade-2/p05-thumb.webp",
+    "alt": "100th Day of School Math & Literacy Pack for 2nd Grade, page 5: Ways to Make 100"
+   },
+   {
+    "src": "/images/products/100th-day-of-school-grade-2/p09.webp",
+    "thumb": "/images/products/100th-day-of-school-grade-2/p09-thumb.webp",
+    "alt": "100th Day of School Math & Literacy Pack for 2nd Grade, page 9: 100 Cents Make a Dollar"
+   },
+   {
+    "src": "/images/products/100th-day-of-school-grade-2/p14.webp",
+    "thumb": "/images/products/100th-day-of-school-grade-2/p14-thumb.webp",
+    "alt": "100th Day of School Math & Literacy Pack for 2nd Grade, page 14: Use mental math. Fill in each row."
+   },
+   {
+    "src": "/images/products/100th-day-of-school-grade-2/p19.webp",
+    "thumb": "/images/products/100th-day-of-school-grade-2/p19-thumb.webp",
+    "alt": "100th Day of School Math & Literacy Pack for 2nd Grade, page 19: All About 100"
+   },
+   {
+    "src": "/images/products/100th-day-of-school-grade-2/p24.webp",
+    "thumb": "/images/products/100th-day-of-school-grade-2/p24-thumb.webp",
+    "alt": "100th Day of School Math & Literacy Pack for 2nd Grade, page 24: What would be the best thing to have 100 of? (100 books? 100 puppies? 100 pencils?) Give your opinio"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/100th-day-of-school-grade-2-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "details": {
+   "intro": "Each math activity comes at Level A and Level B, so the whole class can work on the same page at the right challenge. The teacher start-here page has a page-by-page standards table and a simple schedule for the day. Print, add pencils and crayons, and you are ready.",
+   "facts": [
+    [
+     "Math",
+     "6 activities, each at two levels"
+    ],
+    [
+     "Standards",
+     "CCSS 2.OA.A.1, 2.NBT.A.1–A.4, 2.NBT.B.5, 2.NBT.B.8, 2.MD.C.8, RL.2.1–2.3, RI.2.1, RI.2.4, RI.2.5, L.2.1b, W.2.1, W.2.8"
+    ]
+   ],
+   "includes": [
+    "Teacher start-here page with a standards table and a simple 100th Day schedule",
+    "Common Core page with the standards quoted word for word",
+    "Student packet cover with a checklist",
+    "12 math pages (6 activities at Level A and Level B): Ways to Make 100, Skip-Count Trails, 100 Cents Make a Dollar, Hundreds, Tens, and Ones, 10 or 100 More or Less, 100th Day Word Problems",
+    "Original story, The Hundred Marble Jar , with 8 questions",
+    "Nonfiction text, All About 100 , with subheadings, a glossary and 6 questions",
+    "One and a Hundred: irregular plurals at two levels",
+    "Writing pages: I Am 100 Days Smarter and If I Had 100… (opinion)",
+    "100-Second Challenges and a certificate",
+    "Answer keys for every page, plus a low-ink copy of the whole pack"
+   ],
+   "files": [
+    "100th-Day-of-School-Pack-Grade-2.pdf (32 pages)",
+    "100th-Day-of-School-Pack-Grade-2-Low-Ink.pdf (32 pages)",
+    "Start-Here.txt"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: 2.MD.C.8, 2.NBT.A.1, 2.NBT.A.2, 2.NBT.A.3, 2.NBT.A.4, 2.NBT.B.5, 2.NBT.B.8, 2.OA.A.1, L.2.1b, RI.2.1, RI.2.4, RI.2.5, RL.2.1, RL.2.2, RL.2.3, W.2.1, W.2.8"
+   ],
+   "differentiation": [
+    "Word banks on the supported pages for students who need help with vocabulary.",
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Why teachers will like it",
+     "html": "<ul><li>Full answer keys, including every skip-count trail, coin total and word problem</li><li>Two levels for each math activity for mixed-ability classes</li><li>Real grade-level skills, not just coloring, tagged to the standard each page practices</li><li>Facts in the nonfiction text are checked and listed on the credits page</li></ul> <p>All content is original work by The Teacher Vault.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 8 (MATH · ★★ LEVEL B); page 9 (MATH · ★ LEVEL A).",
+  "imageOriginal": "/images/us-products/100th-day-of-school-grade-2.webp",
+  "seo": {
+   "title": "100th Day of School Math & Literacy Pack for 2nd Grade (Printable PDF) | The Teacher Vault USA",
+   "description": "A no-prep 2nd grade 100th Day of School pack: 12 two-level math pages, an original story and nonfiction text, irregular plurals, two writing pages and answer keys for everything, tagged to Common Core."
+  },
+  "newsletterCampaign": "us"
  },
  {
   "id": "screen-free-multiplication-facts-pack",
@@ -897,7 +1823,7 @@
   "title": "Screen-Free Multiplication Facts Pack",
   "summary": "Six weeks of low-pressure multiplication facts practice for Grades 3–5, with no screens needed.",
   "url": "/us/screen-free-multiplication-facts-pack",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-multiplication-facts",
   "price": "3.99",
   "currency": "USD",
@@ -918,18 +1844,88 @@
   ],
   "ageMin": 8,
   "ageMax": 11,
-  "image": "/images/us-products/screen-free-multiplication-facts-pack.webp",
+  "image": "/images/products/screen-free-multiplication-facts-pack/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/screen-free-multiplication-facts-pack-sample.webp",
-    "alt": "Sample page from Screen-Free Multiplication Facts Pack"
+    "src": "/images/products/screen-free-multiplication-facts-pack/p01.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/p01-thumb.webp",
+    "alt": "Screen-Free Multiplication Facts Pack, page 1: Screen-Free"
+   },
+   {
+    "src": "/images/products/screen-free-multiplication-facts-pack/p04.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/p04-thumb.webp",
+    "alt": "Screen-Free Multiplication Facts Pack, page 4: 2s, 5s and 10s"
+   },
+   {
+    "src": "/images/products/screen-free-multiplication-facts-pack/p07.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/p07-thumb.webp",
+    "alt": "Screen-Free Multiplication Facts Pack, page 7: Core / Challenge"
+   },
+   {
+    "src": "/images/products/screen-free-multiplication-facts-pack/p10.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/p10-thumb.webp",
+    "alt": "Screen-Free Multiplication Facts Pack, page 10: Accessible"
+   },
+   {
+    "src": "/images/products/screen-free-multiplication-facts-pack/p13.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/p13-thumb.webp",
+    "alt": "Screen-Free Multiplication Facts Pack, page 13: 9s, 11s and 12s"
+   },
+   {
+    "src": "/images/products/screen-free-multiplication-facts-pack/p17.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/p17-thumb.webp",
+    "alt": "Screen-Free Multiplication Facts Pack, page 17: Week 1: 2s, 5s and 10s"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/screen-free-multiplication-facts-pack-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "A practical, print-friendly pack for the 2s through 12s and related division facts, at home or in class. Choose an Accessible or Core / Challenge sheet each week, then use the six screen-free games and the tracker to keep practice short, regular and positive.",
+   "facts": [
+    [
+     "Practice",
+     "12 sheets, 300 questions"
+    ],
+    [
+     "Covers",
+     "Facts to 12 × 12 and division facts"
+    ]
+   ],
+   "includes": [
+    "Guidance for grown-ups and a six-week plan",
+    "Six screen-free games using everyday materials",
+    "Accessible and Core / Challenge sheets for each week: 12 sheets, 300 questions",
+    "Skip-counting strips and array questions on the Accessible sheets",
+    "Missing factors, division facts and a word problem on every Core / Challenge sheet",
+    "Reusable progress tracker and a 12 × 12 “facts I know” grid",
+    "Answer keys for every sheet"
+   ],
+   "files": [
+    "screen-free-multiplication-facts-pack.pdf (22 pages)",
+    "screen-free-multiplication-facts-pack-low-ink.pdf (22 pages)"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Parents and teachers of children in Grades 3–5 who want calm, regular facts practice. This is structured practice, not a timed test or a complete math curriculum.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (W E E K 2 · AC C E S S I B L E); page 7 (WEEK 2 · CORE / CHALLENGE).",
+  "imageOriginal": "/images/us-products/screen-free-multiplication-facts-pack.webp",
+  "seo": {
+   "title": "Screen-Free Multiplication Facts Pack (Printable PDF) | The Teacher Vault USA",
+   "description": "Six weeks of low-pressure multiplication facts practice for Grades 3–5, with no screens needed."
+  },
+  "altUrl": "/screen-free-times-tables-pack",
+  "newsletterCampaign": "us"
  },
  {
   "id": "grades-6-8-math-gap-finder",
@@ -938,7 +1934,7 @@
   "title": "Grades 6–8 Math Gap Finder",
   "summary": "Find the gaps before you teach the unit.",
   "url": "/us/grades-6-8-math-gap-finder",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-grades-6-8-math-gap",
   "price": "3.99",
   "currency": "USD",
@@ -960,18 +1956,87 @@
   ],
   "ageMin": 11,
   "ageMax": 14,
-  "image": "/images/us-products/grades-6-8-math-gap-finder.webp",
+  "image": "/images/products/grades-6-8-math-gap-finder/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/grades-6-8-math-gap-finder-sample.webp",
-    "alt": "Sample page from Grades 6–8 Math Gap Finder"
+    "src": "/images/products/grades-6-8-math-gap-finder/p01.webp",
+    "thumb": "/images/products/grades-6-8-math-gap-finder/p01-thumb.webp",
+    "alt": "Grades 6–8 Math Gap Finder, page 1: Math Gap Finder"
+   },
+   {
+    "src": "/images/products/grades-6-8-math-gap-finder/p02.webp",
+    "thumb": "/images/products/grades-6-8-math-gap-finder/p02-thumb.webp",
+    "alt": "Grades 6–8 Math Gap Finder, page 2: How to Use the Gap Finder"
+   },
+   {
+    "src": "/images/products/grades-6-8-math-gap-finder/p04.webp",
+    "thumb": "/images/products/grades-6-8-math-gap-finder/p04-thumb.webp",
+    "alt": "Grades 6–8 Math Gap Finder, page 4: Algebra"
+   },
+   {
+    "src": "/images/products/grades-6-8-math-gap-finder/p06.webp",
+    "thumb": "/images/products/grades-6-8-math-gap-finder/p06-thumb.webp",
+    "alt": "Grades 6–8 Math Gap Finder, page 6: Statistics and Probability"
+   },
+   {
+    "src": "/images/products/grades-6-8-math-gap-finder/p07.webp",
+    "thumb": "/images/products/grades-6-8-math-gap-finder/p07-thumb.webp",
+    "alt": "Grades 6–8 Math Gap Finder, page 7: Common wrong answers and what they suggest"
+   },
+   {
+    "src": "/images/products/grades-6-8-math-gap-finder/p09.webp",
+    "thumb": "/images/products/grades-6-8-math-gap-finder/p09-thumb.webp",
+    "alt": "Grades 6–8 Math Gap Finder, page 9: Geometry and Measurement"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/grades-6-8-math-gap-finder-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "Quick start-of-unit diagnostic checks for Number, Algebra, Geometry and Measurement, and Statistics and Probability. In 10–15 minutes you can see which prerequisite skills your class has secured, which are shaky, and who needs a reteach.",
+   "facts": [
+    [
+     "Time per check",
+     "10–15 minutes"
+    ],
+    [
+     "Questions",
+     "48 (12 per topic)"
+    ]
+   ],
+   "includes": [
+    "Teacher guide: how to run, grade and act on a check",
+    "Four one-page checks: Number, Algebra, Geometry and Measurement, Statistics and Probability",
+    "48 questions rising from Grade 6 to Grade 8 skills, each tagged with its sub-skill",
+    "Answer keys listing common wrong answers and the misconception behind each one",
+    "“Ready to move on?” class tracker",
+    "Student self-assessment strips: I can / Nearly / Not yet"
+   ],
+   "files": [
+    "grades-6-8-math-gap-finder.pdf (12 pages)",
+    "grades-6-8-math-gap-finder-low-ink.pdf (12 pages)"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Middle school math teachers and tutors. Questions draw on the Grade 6–8 Common Core math domains; check your state standards for exact grade placement.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 3 (S TA R T- O F - U N I T C H E C K · G R A D E S 6 – 8); page 4 (S TA R T- O F - U N I T C H E C K · G R A D E S 6 – 8).",
+  "imageOriginal": "/images/us-products/grades-6-8-math-gap-finder.webp",
+  "seo": {
+   "title": "Grades 6–8 Math Gap Finder (Printable PDF) | The Teacher Vault USA",
+   "description": "Find the gaps before you teach the unit."
+  },
+  "altUrl": "/ks3-maths-gap-finder",
+  "newsletterCampaign": "us"
  },
  {
   "id": "snow-day-indoor-activity-pack",
@@ -980,7 +2045,7 @@
   "title": "Snow Day Indoor Activity Pack",
   "summary": "Snow day? Stuck inside? Turn it into a brilliant day with 12 pages of screen-free activities kids actually want to do.",
   "url": "/us/snow-day-indoor-activity-pack",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-snow-day-pack",
   "price": "5.99",
   "currency": "USD",
@@ -1007,18 +2072,92 @@
   ],
   "ageMin": 5,
   "ageMax": 11,
-  "image": "/images/us-products/snow-day-indoor-activity-pack.webp",
+  "image": "/images/products/snow-day-indoor-activity-pack/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/snow-day-indoor-activity-pack-sample.webp",
-    "alt": "Sample page from Snow Day Indoor Activity Pack"
+    "src": "/images/products/snow-day-indoor-activity-pack/p01.webp",
+    "thumb": "/images/products/snow-day-indoor-activity-pack/p01-thumb.webp",
+    "alt": "Snow Day Indoor Activity Pack, page 1: Snow Day"
+   },
+   {
+    "src": "/images/products/snow-day-indoor-activity-pack/p02.webp",
+    "thumb": "/images/products/snow-day-indoor-activity-pack/p02-thumb.webp",
+    "alt": "Snow Day Indoor Activity Pack, page 2: How to Use This Pack"
+   },
+   {
+    "src": "/images/products/snow-day-indoor-activity-pack/p04.webp",
+    "thumb": "/images/products/snow-day-indoor-activity-pack/p04-thumb.webp",
+    "alt": "Snow Day Indoor Activity Pack, page 4: Indoor Winter Scavenger Hunt"
+   },
+   {
+    "src": "/images/products/snow-day-indoor-activity-pack/p06.webp",
+    "thumb": "/images/products/snow-day-indoor-activity-pack/p06-thumb.webp",
+    "alt": "Snow Day Indoor Activity Pack, page 6: Snowflake Maze"
+   },
+   {
+    "src": "/images/products/snow-day-indoor-activity-pack/p07.webp",
+    "thumb": "/images/products/snow-day-indoor-activity-pack/p07-thumb.webp",
+    "alt": "Snow Day Indoor Activity Pack, page 7: 7-Day Weather Watcher"
+   },
+   {
+    "src": "/images/products/snow-day-indoor-activity-pack/p09.webp",
+    "thumb": "/images/products/snow-day-indoor-activity-pack/p09-thumb.webp",
+    "alt": "Snow Day Indoor Activity Pack, page 9: Design a Snow Friend"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/snow-day-indoor-activity-pack-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "Print this pack when school is canceled and the snow won't stop, and you've got a whole day planned: puzzles, kitchen science, a weather log, drawing, family bingo and a certificate to finish.",
+   "facts": [
+    [
+     "Great for",
+     "Snow days, cold snaps, winter break"
+    ],
+    [
+     "Paper",
+     "US Letter"
+    ]
+   ],
+   "includes": [
+    "Cover + how-to page with a simple snow day plan",
+    "40 boredom busters checklist",
+    "Indoor winter scavenger hunt (find it, check it, draw it)",
+    "Winter word search: 14 words",
+    "Snowflake maze",
+    "7-day weather watcher log in °F",
+    "Kitchen science: 3 icy experiments (frost on a can, ice fishing, the great melting race)",
+    "Design a snow friend: drawing page + story starter",
+    "Cozy day bingo for the whole family",
+    "Snow Day Champion certificate",
+    "Answer key"
+   ],
+   "files": [
+    "snow-day-indoor-activity-pack.pdf (12 pages)",
+    "snow-day-indoor-activity-pack-low-ink.pdf (12 pages)"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Parents, grandparents, sitters and teachers with children aged roughly 5–10. The science uses everyday items (ice, salt, string, a clean can) and needs a grown-up helper.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 3 (CHECK THEM OFF); page 4 (F I N D I T, C H E C K I T, D R AW I T).",
+  "imageOriginal": "/images/us-products/snow-day-indoor-activity-pack.webp",
+  "seo": {
+   "title": "Snow Day Indoor Activity Pack (Printable PDF) | The Teacher Vault USA",
+   "description": "Snow day? Stuck inside? Turn it into a brilliant day with 12 pages of screen-free activities kids actually want to do."
+  },
+  "altUrl": "/cold-day-indoor-activity-pack",
+  "newsletterCampaign": "us"
  },
  {
   "id": "thanksgiving-kids-table-pack",
@@ -1027,7 +2166,7 @@
   "title": "Thanksgiving Kids’ Table Activity Pack",
   "summary": "Keep the kids&#x27; table happy, busy and grateful this Thanksgiving, with no screens needed.",
   "url": "/us/thanksgiving-kids-table-pack",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-thanksgiving-kids-table",
   "price": "6.99",
   "currency": "USD",
@@ -1053,18 +2192,93 @@
   ],
   "ageMin": 5,
   "ageMax": 11,
-  "image": "/images/us-products/thanksgiving-kids-table-pack.webp",
+  "image": "/images/products/thanksgiving-kids-table-pack-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/thanksgiving-kids-table-pack-sample.webp",
-    "alt": "Sample page from Thanksgiving Kids’ Table Activity Pack"
+    "src": "/images/products/thanksgiving-kids-table-pack-us/p01.webp",
+    "thumb": "/images/products/thanksgiving-kids-table-pack-us/p01-thumb.webp",
+    "alt": "Thanksgiving Kids’ Table Activity Pack, page 1: Keep the Kids’ Table"
+   },
+   {
+    "src": "/images/products/thanksgiving-kids-table-pack-us/p02.webp",
+    "thumb": "/images/products/thanksgiving-kids-table-pack-us/p02-thumb.webp",
+    "alt": "Thanksgiving Kids’ Table Activity Pack, page 2: Kids’ Table Host Checklist"
+   },
+   {
+    "src": "/images/products/thanksgiving-kids-table-pack-us/p04.webp",
+    "thumb": "/images/products/thanksgiving-kids-table-pack-us/p04-thumb.webp",
+    "alt": "Thanksgiving Kids’ Table Activity Pack, page 4: Thanksgiving Table Bingo"
+   },
+   {
+    "src": "/images/products/thanksgiving-kids-table-pack-us/p06.webp",
+    "thumb": "/images/products/thanksgiving-kids-table-pack-us/p06-thumb.webp",
+    "alt": "Thanksgiving Kids’ Table Activity Pack, page 6: Harvest Word Search"
+   },
+   {
+    "src": "/images/products/thanksgiving-kids-table-pack-us/p07.webp",
+    "thumb": "/images/products/thanksgiving-kids-table-pack-us/p07-thumb.webp",
+    "alt": "Thanksgiving Kids’ Table Activity Pack, page 7: Leaf-Path Maze"
+   },
+   {
+    "src": "/images/products/thanksgiving-kids-table-pack-us/p09.webp",
+    "thumb": "/images/products/thanksgiving-kids-table-pack-us/p09-thumb.webp",
+    "alt": "Thanksgiving Kids’ Table Activity Pack, page 9: Would You Rather…?"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/thanksgiving-kids-table-pack-us-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "Print the pack the night before, lay it out at each seat, and the little ones have games, conversation starters and quiet activities from the first bite to the last slice of pie.",
+   "facts": [
+    [
+     "Includes",
+     "Bingo, placemat, word search, maze and talk cards"
+    ],
+    [
+     "Paper",
+     "US Letter"
+    ]
+   ],
+   "includes": [
+    "Kids' table host checklist for grown-ups",
+    "My Thanksgiving Placemat: draw your dinner, all about me, thankful list and tic-tac-toe",
+    "Thanksgiving Table Bingo: 2 different cards",
+    "Harvest word search: 16 words",
+    "Leaf-path maze",
+    "12 gratitude talk cards",
+    "8 silly “Would you rather…?” cards",
+    "Fold-over place cards and 8 thankful leaves",
+    "Feast word scramble + bonus word challenge",
+    "Full answer key"
+   ],
+   "files": [
+    "thanksgiving-kids-table-pack.pdf (12 pages)",
+    "thanksgiving-kids-table-pack-low-ink.pdf (12 pages)"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "A low-ink version is included for cheaper printing.",
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Families hosting Thanksgiving or Friendsgiving, grandparents with a table full of grandkids, and teachers wanting a festive activity for ages 4–10.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 3 (P L AC E M AT); page 4 (TA B L E B I N G O · CA R D 1).",
+  "imageOriginal": "/images/us-products/thanksgiving-kids-table-pack.webp",
+  "seo": {
+   "title": "Thanksgiving Kids’ Table Activity Pack (Printable PDF) | The Teacher Vault USA",
+   "description": "Keep the kids&#x27; table happy, busy and grateful this Thanksgiving, with no screens needed."
+  },
+  "altUrl": "/thanksgiving-kids-table-pack",
+  "newsletterCampaign": "us",
+  "seasonalEnd": "2026-11-26"
  },
  {
   "id": "christmas-countdown-planner-2026",
@@ -1073,7 +2287,7 @@
   "title": "Christmas Countdown Planner 2026",
   "summary": "Thanksgiving to Christmas Eve in five calm weeks, with every date that matters in one place.",
   "url": "/us/christmas-countdown-planner-2026",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-christmas-countdown-2026",
   "price": "6.99",
   "currency": "USD",
@@ -1099,18 +2313,96 @@
   ],
   "ageMin": 5,
   "ageMax": 11,
-  "image": "/images/us-products/christmas-countdown-planner-2026-us.webp",
+  "image": "/images/products/christmas-countdown-planner-2026-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/christmas-countdown-planner-2026-us-sample.webp",
-    "alt": "Sample page from Christmas Countdown Planner 2026"
+    "src": "/images/products/christmas-countdown-planner-2026-us/p01.webp",
+    "thumb": "/images/products/christmas-countdown-planner-2026-us/p01-thumb.webp",
+    "alt": "Christmas Countdown Planner 2026, page 1: Christmas Countdown"
+   },
+   {
+    "src": "/images/products/christmas-countdown-planner-2026-us/p02.webp",
+    "thumb": "/images/products/christmas-countdown-planner-2026-us/p02-thumb.webp",
+    "alt": "Christmas Countdown Planner 2026, page 2: Key Dates for the 2026 Holidays"
+   },
+   {
+    "src": "/images/products/christmas-countdown-planner-2026-us/p04.webp",
+    "thumb": "/images/products/christmas-countdown-planner-2026-us/p04-thumb.webp",
+    "alt": "Christmas Countdown Planner 2026, page 4: Weeks 3 & 2: Buy, Ship and Decorate"
+   },
+   {
+    "src": "/images/products/christmas-countdown-planner-2026-us/p05.webp",
+    "thumb": "/images/products/christmas-countdown-planner-2026-us/p05-thumb.webp",
+    "alt": "Christmas Countdown Planner 2026, page 5: Week 1: Finish, Prep and Enjoy"
+   },
+   {
+    "src": "/images/products/christmas-countdown-planner-2026-us/p07.webp",
+    "thumb": "/images/products/christmas-countdown-planner-2026-us/p07-thumb.webp",
+    "alt": "Christmas Countdown Planner 2026, page 7: Online Order Tracker"
+   },
+   {
+    "src": "/images/products/christmas-countdown-planner-2026-us/p08.webp",
+    "thumb": "/images/products/christmas-countdown-planner-2026-us/p08-thumb.webp",
+    "alt": "Christmas Countdown Planner 2026, page 8: Holiday Food & Grocery Planner"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/christmas-countdown-planner-2026-us-free-sample.pdf",
   "lowInk": true,
   "value": false,
   "featured": false,
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "details": {
+   "intro": "This printable planner breaks the 2026 holidays into five simple weeks. Each week has one clear focus and a short checklist, and the key dates page puts Black Friday, Hanukkah, Kwanzaa and the USPS holiday shipping deadlines in one place.",
+   "facts": [
+    [
+     "Covers",
+     "Thanksgiving week to Christmas Eve 2026"
+    ],
+    [
+     "Key dates",
+     "USPS shipping deadlines and holidays"
+    ],
+    [
+     "Use it",
+     "Print on Letter or use on a tablet"
+    ]
+   ],
+   "includes": [
+    "Cover page",
+    "Key dates for the 2026 holidays, including USPS deadlines",
+    "Weeks 5 & 4: plan and make your lists, with a gift budget",
+    "Weeks 3 & 2: buy, ship and decorate",
+    "Week 1: finish, prep and enjoy, with a Christmas Eve countdown",
+    "Holiday card & package list (25 rows)",
+    "Online order tracker",
+    "Holiday food & grocery planner",
+    "Home-ready checklist, including tree and fire safety",
+    "December 2026 calendar with deadlines marked",
+    "After Christmas: returns, thank-you notes and notes for next year"
+   ],
+   "files": [
+    "christmas-countdown-planner-2026-us.pdf (11 pages)",
+    "christmas-countdown-planner-2026-us-low-ink.pdf (11 pages)"
+   ],
+   "differentiation": [
+    "Teaching tip: pair less confident readers with a partner, or show a page on the board and work through the first question together."
+   ],
+   "sections": [
+    {
+     "title": "Who it’s for",
+     "html": "<p>Busy parents, holiday hosts, anyone who ships cards and gifts, and anyone who&#x27;d rather enjoy December than spend it catching up. USPS dates are the published recommendations at the time of writing; always check usps.com before you ship.</p>"
+    }
+   ]
+  },
+  "sampleNote": "2 pages from the full resource: page 3 (PLAN); page 4 (Weeks 3 & 2: Buy, Ship and Decorate).",
+  "imageOriginal": "/images/us-products/christmas-countdown-planner-2026-us.webp",
+  "seo": {
+   "title": "Christmas Countdown Planner 2026 (Printable PDF) | The Teacher Vault USA",
+   "description": "Thanksgiving to Christmas Eve in five calm weeks, with every date that matters in one place."
+  },
+  "altUrl": "/christmas-countdown-planner-2026",
+  "newsletterCampaign": "us",
+  "seasonalEnd": "2026-12-24"
  },
  {
   "id": "report-writer-pro",
@@ -1137,7 +2429,13 @@
   "ageMin": null,
   "ageMax": null,
   "image": "/images/us-products/report-writer-pro.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/products/report-writer-pro-us/s1.webp",
+    "thumb": "/images/products/report-writer-pro-us/s1-thumb.webp",
+    "alt": "Report Writer Pro screenshot 1: the opening screen"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": false,
@@ -1169,7 +2467,13 @@
   "ageMin": null,
   "ageMax": null,
   "image": "/images/us-products/lesson-planner-pro.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/products/lesson-planner-pro-us/s1.webp",
+    "thumb": "/images/products/lesson-planner-pro-us/s1-thumb.webp",
+    "alt": "Lesson Planner Pro screenshot 1: the opening screen"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": false,
@@ -1202,7 +2506,13 @@
   "ageMin": null,
   "ageMax": null,
   "image": "/images/us-products/mark-my-class-pro.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/products/mark-my-class-pro-us/s1.webp",
+    "thumb": "/images/products/mark-my-class-pro-us/s1-thumb.webp",
+    "alt": "Mark My Class Pro screenshot 1: the opening screen"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": false,
@@ -1234,7 +2544,13 @@
   "ageMin": null,
   "ageMax": null,
   "image": "/images/us-products/feedback-fixer-pro.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/products/feedback-fixer-pro-us/s1.webp",
+    "thumb": "/images/products/feedback-fixer-pro-us/s1-thumb.webp",
+    "alt": "Feedback Fixer Pro screenshot 1: the opening screen"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": false,
@@ -1266,7 +2582,13 @@
   "ageMin": null,
   "ageMax": null,
   "image": "/images/us-products/rubric-generator-pro.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/products/rubric-generator-pro-us/s1.webp",
+    "thumb": "/images/products/rubric-generator-pro-us/s1-thumb.webp",
+    "alt": "Rubric Generator Pro screenshot 1: the opening screen"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": false,
@@ -1299,7 +2621,13 @@
   "ageMin": null,
   "ageMax": null,
   "image": "/images/us-products/task-twist-pro.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/products/task-twist-pro-us/s1.webp",
+    "thumb": "/images/products/task-twist-pro-us/s1-thumb.webp",
+    "alt": "Task Twist Pro screenshot 1: the opening screen"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": false,
@@ -1313,7 +2641,7 @@
   "title": "A Christmas Carol (School Play)",
   "summary": "Chains, spirits, carols, a graveyard at midnight and the most famous change of heart in literature, with more than 30 real Dickens quotations.",
   "url": "/us/school-plays/a-christmas-carol",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/a-christmas-carol-us",
   "price": "9.99",
   "currency": "USD",
@@ -1323,7 +2651,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 25,
   "gradeBands": [
    "3-5",
    "6-8"
@@ -1337,18 +2665,108 @@
   ],
   "ageMin": 9,
   "ageMax": 14,
-  "image": "/images/us-products/plays/a-christmas-carol.webp",
+  "image": "/images/products/play-a-christmas-carol-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/a-christmas-carol-sample.webp",
-    "alt": "Sample page from A Christmas Carol (School Play)"
+    "src": "/images/products/play-a-christmas-carol-us/p01.webp",
+    "thumb": "/images/products/play-a-christmas-carol-us/p01-thumb.webp",
+    "alt": "A Christmas Carol, page 1: A Christmas Carol"
+   },
+   {
+    "src": "/images/products/play-a-christmas-carol-us/p04.webp",
+    "thumb": "/images/products/play-a-christmas-carol-us/p04-thumb.webp",
+    "alt": "A Christmas Carol, page 4: Dickens's Words: Key Quotations by Stave"
+   },
+   {
+    "src": "/images/products/play-a-christmas-carol-us/p07.webp",
+    "thumb": "/images/products/play-a-christmas-carol-us/p07-thumb.webp",
+    "alt": "A Christmas Carol, page 7: The Script"
+   },
+   {
+    "src": "/images/products/play-a-christmas-carol-us/p15.webp",
+    "thumb": "/images/products/play-a-christmas-carol-us/p15-thumb.webp",
+    "alt": "A Christmas Carol, page 15: Scene 6 (Stave Five): Christmas Morning"
+   },
+   {
+    "src": "/images/products/play-a-christmas-carol-us/p19.webp",
+    "thumb": "/images/products/play-a-christmas-carol-us/p19-thumb.webp",
+    "alt": "A Christmas Carol, page 19: Come In and Know Me Better"
+   },
+   {
+    "src": "/images/products/play-a-christmas-carol-us/p23.webp",
+    "thumb": "/images/products/play-a-christmas-carol-us/p23-thumb.webp",
+    "alt": "A Christmas Carol, page 23: Costumes, Props and Staging"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-a-christmas-carol-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "Dickens called it a “Ghost Story of Christmas,” and this adaptation keeps the chills, the warmth and the best lines while making them quick and stageable for upper elementary and middle school. Six Narrators carry the story, often in Dickens's own sentences, so the audience hears the music of his language. More than 30 short quotations are Dickens's own words, shown in bold and placed in the stave where they appear in the 1843 novella.",
+   "facts": [
+    [
+     "Running time",
+     "About 30 minutes"
+    ],
+    [
+     "Cast",
+     "20–32 children (34 named roles, easy doubling)"
+    ],
+    [
+     "Songs",
+     "6 carols and songs"
+    ]
+   ],
+   "includes": [
+    "More than 30 real Dickens quotations in bold, placed in the stave where they appear",
+    "A key quotations page, stave by stave",
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "a-christmas-carol-us.pdf (25 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: L.5.5, L.6.5, RL.5.2, RL.5.3, RL.6.2, RL.6.3, RL.6.7"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Prologue: Marley Was Dead</li><li>Scene 1 (Stave One): The Counting-House</li><li>Scene 2 (Stave One): Marley&#x27;s Ghost</li><li>Scene 3 (Stave Two): The Ghost of Christmas Past</li><li>Scene 4 (Stave Three): The Ghost of Christmas Present</li><li>Scene 5 (Stave Four): The Ghost of Christmas Yet to Come</li><li>Scene 6 (Stave Five): Christmas Morning</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>God Rest Ye Merry, Gentlemen</b> (tune: Traditional English carol)</li><li><b>Fezziwig&#x27;s Ball</b> (tune: Deck the Hall)</li><li><b>Come In and Know Me Better</b> (tune: Good King Wenceslas)</li><li><b>Here Comes the Pudding</b> (tune: Here We Come A-wassailing)</li><li><b>The Empty Chair</b> (tune: The Coventry Carol)</li><li><b>Ring Out on Christmas Day</b> (tune: Ding Dong! Merrily on High)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 8 (Scene 1 (Stave One): The Counting-House); page 9 (Scene 2 (Stave One): Marley's Ghost).",
+  "imageOriginal": "/images/us-products/plays/a-christmas-carol.webp",
+  "seo": {
+   "title": "A Christmas Carol: School Play Script (Grades 4–6 and middle school) | The Teacher Vault USA",
+   "description": "Chains, spirits, carols, a graveyard at midnight and the most famous change of heart in literature, with more than 30 real Dickens quotations."
+  },
+  "altUrl": "/school-plays/a-christmas-carol",
+  "newsletterCampaign": "us",
+  "seasonWindow": [
+   "09-01",
+   "12-25"
+  ]
  },
  {
   "id": "play-jack-and-the-beanstalk",
@@ -1357,7 +2775,7 @@
   "title": "Jack and the Beanstalk (School Play)",
   "summary": "Boo the villain, cheer the cow and shout &quot;He&#x27;s behind you!&quot; A holiday comedy where the audience joins in.",
   "url": "/us/school-plays/jack-and-the-beanstalk",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/jack-and-the-beanstalk-us",
   "price": "9.99",
   "currency": "USD",
@@ -1367,7 +2785,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 21,
   "gradeBands": [
    "K",
    "1-2",
@@ -1381,18 +2799,103 @@
   ],
   "ageMin": 5,
   "ageMax": 9,
-  "image": "/images/us-products/plays/jack-and-the-beanstalk.webp",
+  "image": "/images/products/play-jack-and-the-beanstalk-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/jack-and-the-beanstalk-sample.webp",
-    "alt": "Sample page from Jack and the Beanstalk (School Play)"
+    "src": "/images/products/play-jack-and-the-beanstalk-us/p01.webp",
+    "thumb": "/images/products/play-jack-and-the-beanstalk-us/p01-thumb.webp",
+    "alt": "Jack and the Beanstalk, page 1: Jack and the"
+   },
+   {
+    "src": "/images/products/play-jack-and-the-beanstalk-us/p03.webp",
+    "thumb": "/images/products/play-jack-and-the-beanstalk-us/p03-thumb.webp",
+    "alt": "Jack and the Beanstalk, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-jack-and-the-beanstalk-us/p06.webp",
+    "thumb": "/images/products/play-jack-and-the-beanstalk-us/p06-thumb.webp",
+    "alt": "Jack and the Beanstalk, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-jack-and-the-beanstalk-us/p09.webp",
+    "thumb": "/images/products/play-jack-and-the-beanstalk-us/p09-thumb.webp",
+    "alt": "Jack and the Beanstalk, page 9: Scene 3: Mama Trott's Kitchen"
+   },
+   {
+    "src": "/images/products/play-jack-and-the-beanstalk-us/p13.webp",
+    "thumb": "/images/products/play-jack-and-the-beanstalk-us/p13-thumb.webp",
+    "alt": "Jack and the Beanstalk, page 13: Here We Go Round the Village Green"
+   },
+   {
+    "src": "/images/products/play-jack-and-the-beanstalk-us/p16.webp",
+    "thumb": "/images/products/play-jack-and-the-beanstalk-us/p16-thumb.webp",
+    "alt": "Jack and the Beanstalk, page 16: Up the Beanstalk"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-jack-and-the-beanstalk-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "A bright, noisy, joyful retelling of the famous tale, written in the style of a British Christmas pantomime: a villain to boo, a larger-than-life mom, a two-person cow, a sing-along and a big walkdown finale. Lines are short and repetitive, so five- to eight-year-olds learn them quickly, and the audience joins in throughout.",
+   "facts": [
+    [
+     "Running time",
+     "About 20 minutes"
+    ],
+    [
+     "Cast",
+     "20–30 children (22 named parts + groups)"
+    ],
+    [
+     "Songs",
+     "6 songs with new words to traditional tunes"
+    ]
+   ],
+   "includes": [
+    "An audience-participation guide (boos, cheers and 'He's behind you!')",
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "jack-and-the-beanstalk-us.pdf (21 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RL.1.3, RL.2.9, RL.K.9"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: Little Beanfield</li><li>Scene 2: The Road to Market</li><li>Scene 3: Mama Trott&#x27;s Kitchen</li><li>Scene 4: The Giant&#x27;s Castle</li><li>Scene 5: Back in Little Beanfield</li><li>Scene 6: Sing-Along and Finale</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Here We Go Round the Village Green</b> (tune: Here We Go Round the Mulberry Bush)</li><li><b>Oh Dear, Poor Daisy</b> (tune: Oh Dear, What Can the Matter Be?)</li><li><b>Magic Beans</b> (tune: Oats, Peas, Beans and Barley Grow)</li><li><b>Up the Beanstalk</b> (tune: The Grand Old Duke of York)</li><li><b>D-A-I-S-Y (the audience song)</b> (tune: Bingo)</li><li><b>We Wish You a Beanstalk Christmas</b> (tune: We Wish You a Merry Christmas)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (MAMA TROTT).",
+  "imageOriginal": "/images/us-products/plays/jack-and-the-beanstalk.webp",
+  "seo": {
+   "title": "Jack and the Beanstalk: School Play Script (Grades K–3) | The Teacher Vault USA",
+   "description": "Boo the villain, cheer the cow and shout &quot;He&#x27;s behind you!&quot; A holiday comedy where the audience joins in."
+  },
+  "altUrl": "/school-plays/jack-and-the-beanstalk",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-lost-and-found",
@@ -1401,7 +2904,7 @@
   "title": "Lost and Found (School Play)",
   "summary": "When the lights go out, the lost and found box comes alive, and everything in it is trying to get home.",
   "url": "/us/school-plays/lost-and-found",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/lost-and-found-us",
   "price": "9.99",
   "currency": "USD",
@@ -1411,7 +2914,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 21,
   "gradeBands": [
    "3-5"
   ],
@@ -1422,18 +2925,103 @@
   ],
   "ageMin": 8,
   "ageMax": 11,
-  "image": "/images/us-products/plays/lost-and-found.webp",
+  "image": "/images/products/play-lost-and-found/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/lost-and-found-sample.webp",
-    "alt": "Sample page from Lost and Found (School Play)"
+    "src": "/images/products/play-lost-and-found/p01.webp",
+    "thumb": "/images/products/play-lost-and-found/p01-thumb.webp",
+    "alt": "Lost and Found, page 1: Lost and Found"
+   },
+   {
+    "src": "/images/products/play-lost-and-found/p03.webp",
+    "thumb": "/images/products/play-lost-and-found/p03-thumb.webp",
+    "alt": "Lost and Found, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-lost-and-found/p06.webp",
+    "thumb": "/images/products/play-lost-and-found/p06-thumb.webp",
+    "alt": "Lost and Found, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-lost-and-found/p09.webp",
+    "thumb": "/images/products/play-lost-and-found/p09-thumb.webp",
+    "alt": "Lost and Found, page 9: Scene 3: Wednesday: The Bear in the Book Nook"
+   },
+   {
+    "src": "/images/products/play-lost-and-found/p13.webp",
+    "thumb": "/images/products/play-lost-and-found/p13-thumb.webp",
+    "alt": "Lost and Found, page 13: Who Forgot Me?"
+   },
+   {
+    "src": "/images/products/play-lost-and-found/p16.webp",
+    "thumb": "/images/products/play-lost-and-found/p16-thumb.webp",
+    "alt": "Lost and Found, page 16: Ten Lost Things"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-lost-and-found-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "A comedy (with a fly called Kevin, a recorder that only knows one note and a chorus of nameless sweaters) that is also a play about belonging. Audiences laugh a lot and usually reach for a tissue near the end. It includes an alternate ending for a fifth-grade promotion or moving-up ceremony.",
+   "facts": [
+    [
+     "Running time",
+     "About 25 minutes"
+    ],
+    [
+     "Cast",
+     "20–32+ children (29 named parts + groups)"
+    ],
+    [
+     "Songs",
+     "5 songs to traditional tunes"
+    ]
+   ],
+   "includes": [
+    "An alternate final scene for 5th-grade promotion",
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "lost-and-found-us.pdf (21 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RL.3.3, RL.4.3, SL.3.6, SL.5.6"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: Monday: The Notice</li><li>Scene 2: Tuesday: Operation Sneaker</li><li>Scene 3: Wednesday: The Bear in the Book Nook</li><li>Scene 4: Thursday: The Great Parade</li><li>Scene 5: Friday Morning: The Clear-Out</li><li>Scene 6: Where We Belong</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Who Forgot Me?</b> (tune: Frère Jacques (Are You Sleeping?))</li><li><b>Every Stitch</b> (tune: Lavender&#x27;s Blue)</li><li><b>Hush Now, Lily</b> (tune: Hush, Little Baby)</li><li><b>Ten Lost Things</b> (tune: The Ants Go Marching)</li><li><b>Where We Belong</b> (tune: Skip to My Lou)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (GYM SHORTS).",
+  "imageOriginal": "/images/us-products/plays/lost-and-found.webp",
+  "seo": {
+   "title": "Lost and Found: School Play Script (Grades 3–5) | The Teacher Vault USA",
+   "description": "When the lights go out, the lost and found box comes alive, and everything in it is trying to get home."
+  },
+  "altUrl": "/school-plays/lost-property",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-run-run-gingerbread-man",
@@ -1442,7 +3030,7 @@
   "title": "Run, Run, Gingerbread Man (School Play)",
   "summary": "The traditional tale, retold with a big chase chant for everyone, and an optional gentler ending.",
   "url": "/us/school-plays/run-run-gingerbread-man",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/run-run-gingerbread-man-us",
   "price": "9.99",
   "currency": "USD",
@@ -1452,7 +3040,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 16,
   "gradeBands": [
    "K",
    "1-2"
@@ -1463,18 +3051,102 @@
   ],
   "ageMin": 5,
   "ageMax": 7,
-  "image": "/images/us-products/plays/run-run-gingerbread-man.webp",
+  "image": "/images/products/play-run-run-gingerbread-man-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/run-run-gingerbread-man-sample.webp",
-    "alt": "Sample page from Run, Run, Gingerbread Man (School Play)"
+    "src": "/images/products/play-run-run-gingerbread-man-us/p01.webp",
+    "thumb": "/images/products/play-run-run-gingerbread-man-us/p01-thumb.webp",
+    "alt": "Run, Run, Gingerbread Man, page 1: Run, Run"
+   },
+   {
+    "src": "/images/products/play-run-run-gingerbread-man-us/p03.webp",
+    "thumb": "/images/products/play-run-run-gingerbread-man-us/p03-thumb.webp",
+    "alt": "Run, Run, Gingerbread Man, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-run-run-gingerbread-man-us/p05.webp",
+    "thumb": "/images/products/play-run-run-gingerbread-man-us/p05-thumb.webp",
+    "alt": "Run, Run, Gingerbread Man, page 5: The Script"
+   },
+   {
+    "src": "/images/products/play-run-run-gingerbread-man-us/p07.webp",
+    "thumb": "/images/products/play-run-run-gingerbread-man-us/p07-thumb.webp",
+    "alt": "Run, Run, Gingerbread Man, page 7: Scene 3: Across the Fields"
+   },
+   {
+    "src": "/images/products/play-run-run-gingerbread-man-us/p10.webp",
+    "thumb": "/images/products/play-run-run-gingerbread-man-us/p10-thumb.webp",
+    "alt": "Run, Run, Gingerbread Man, page 10: Mix the Gingerbread"
+   },
+   {
+    "src": "/images/products/play-run-run-gingerbread-man-us/p12.webp",
+    "thumb": "/images/products/play-run-run-gingerbread-man-us/p12-thumb.webp",
+    "alt": "Run, Run, Gingerbread Man, page 12: The Cheeky Gingerbread Man"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-run-run-gingerbread-man-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "Written for the very youngest performers, around one of the best-loved traditional tales. The chase gets longer and louder in every scene, and the whole cast (and the audience) joins in with the famous refrain each time the Gingerbread Man escapes. The pack includes the traditional ending and an optional gentler ending in which the Gingerbread Man spots the Fox's crossed fingers and escapes. Choose the one that suits your children.",
+   "facts": [
+    [
+     "Running time",
+     "About 15 minutes"
+    ],
+    [
+     "Cast",
+     "15–30 children + 1–3 narrators"
+    ],
+    [
+     "Songs",
+     "3 songs to traditional tunes + the Gingerbread Chant"
+    ]
+   ],
+   "includes": [
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "run-run-gingerbread-man-us.pdf (16 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RL.1.2, RL.K.2, RL.K.9"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: The Little Cottage</li><li>Scene 2: Down the Lane</li><li>Scene 3: Across the Fields</li><li>Scene 4: The River</li><li>Scene 5: Home Again</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Mix the Gingerbread</b> (tune: Polly Put the Kettle On)</li><li><b>The Gingerbread Chant</b> (tune: Clap-along chant (the traditional refrain))</li><li><b>The Cheeky Gingerbread Man</b> (tune: The Grand Old Duke of York)</li><li><b>The Sly Old Fox</b> (tune: Pop Goes the Weasel)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 5 (The Script); page 6 (Scene 2: Down the Lane).",
+  "imageOriginal": "/images/us-products/plays/run-run-gingerbread-man.webp",
+  "seo": {
+   "title": "Run, Run, Gingerbread Man: School Play Script (Pre-K to Grade 1) | The Teacher Vault USA",
+   "description": "The traditional tale, retold with a big chase chant for everyone, and an optional gentler ending."
+  },
+  "altUrl": "/school-plays/run-run-gingerbread-man",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-the-busy-inn",
@@ -1483,7 +3155,7 @@
   "title": "The Busy Inn (School Play)",
   "summary": "The Christmas story, told by the innkeeper&#x27;s family on the busiest night of the year. For Christian schools, churches and Sunday schools.",
   "url": "/us/school-plays/the-busy-inn",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/the-busy-inn-us",
   "price": "9.99",
   "currency": "USD",
@@ -1493,7 +3165,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 21,
   "gradeBands": [
    "1-2"
   ],
@@ -1502,18 +3174,103 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/plays/the-busy-inn.webp",
+  "image": "/images/products/play-the-busy-inn-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/the-busy-inn-sample.webp",
-    "alt": "Sample page from The Busy Inn (School Play)"
+    "src": "/images/products/play-the-busy-inn-us/p01.webp",
+    "thumb": "/images/products/play-the-busy-inn-us/p01-thumb.webp",
+    "alt": "The Busy Inn, page 1: The Busy Inn"
+   },
+   {
+    "src": "/images/products/play-the-busy-inn-us/p03.webp",
+    "thumb": "/images/products/play-the-busy-inn-us/p03-thumb.webp",
+    "alt": "The Busy Inn, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-the-busy-inn-us/p06.webp",
+    "thumb": "/images/products/play-the-busy-inn-us/p06-thumb.webp",
+    "alt": "The Busy Inn, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-the-busy-inn-us/p09.webp",
+    "thumb": "/images/products/play-the-busy-inn-us/p09-thumb.webp",
+    "alt": "The Busy Inn, page 9: Scene 4: The Hillside"
+   },
+   {
+    "src": "/images/products/play-the-busy-inn-us/p13.webp",
+    "thumb": "/images/products/play-the-busy-inn-us/p13-thumb.webp",
+    "alt": "The Busy Inn, page 13: Knock, Knock! Is There Room?"
+   },
+   {
+    "src": "/images/products/play-the-busy-inn-us/p16.webp",
+    "thumb": "/images/products/play-the-busy-inn-us/p16-thumb.webp",
+    "alt": "The Busy Inn, page 16: Follow the Special Star"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-the-busy-inn-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "A traditional nativity, told with warmth, respect and a sprinkle of gentle humor through the eyes of the family who run the Busy Inn in Bethlehem. All the familiar parts are here: Mary and Joseph, the Angel Gabriel, shepherds and their sheep, three kings, a sky full of stars and the animals in the stable.",
+   "facts": [
+    [
+     "Running time",
+     "About 20 minutes"
+    ],
+    [
+     "Cast",
+     "20–40 children + 1–3 narrators"
+    ],
+    [
+     "Songs",
+     "4 traditional carols + 3 new songs to traditional tunes"
+    ]
+   ],
+   "includes": [
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "the-busy-inn-us.pdf (21 pages)"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: A Visitor for Mary</li><li>Scene 2: The Busy Inn</li><li>Scene 3: Knock, Knock!</li><li>Scene 4: The Hillside</li><li>Scene 5: The Stable</li><li>Scene 6: The Special Star</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>The Busy, Busy Inn</b> (tune: Here We Go Round the Mulberry Bush)</li><li><b>Knock, Knock! Is There Room?</b> (tune: The Farmer in the Dell)</li><li><b>Hark! The Herald Angels Sing</b> (tune: Traditional carol (Mendelssohn), words by Charles Wesley)</li><li><b>Away in a Manger</b> (tune: Traditional carol (Mueller tune))</li><li><b>Follow the Special Star</b> (tune: Twinkle, Twinkle, Little Star)</li><li><b>We Three Kings</b> (tune: Traditional carol (John Henry Hopkins Jr.))</li><li><b>Silent Night</b> (tune: Traditional carol (Franz Gruber), English words by John Freeman Young)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (Scene 2: The Busy Inn).",
+  "imageOriginal": "/images/us-products/plays/the-busy-inn.webp",
+  "seo": {
+   "title": "The Busy Inn: School Play Script (Pre-K to Grade 2) | The Teacher Vault USA",
+   "description": "The Christmas story, told by the innkeeper&#x27;s family on the busiest night of the year. For Christian schools, churches and Sunday schools."
+  },
+  "altUrl": "/school-plays/the-busy-inn",
+  "newsletterCampaign": "us",
+  "seasonWindow": [
+   "09-01",
+   "12-25"
+  ]
  },
  {
   "id": "play-the-moon-who-was-scared-of-the-dark",
@@ -1522,7 +3279,7 @@
   "title": "The Moon Who Was Scared of the Dark (School Play)",
   "summary": "A gentle winter play about facing fears with friends, and a perfect non-religious choice for a winter concert.",
   "url": "/us/school-plays/the-moon-who-was-scared-of-the-dark",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/the-moon-who-was-scared-of-the-dark-us",
   "price": "9.99",
   "currency": "USD",
@@ -1532,7 +3289,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 20,
   "gradeBands": [
    "1-2"
   ],
@@ -1541,18 +3298,102 @@
   ],
   "ageMin": 7,
   "ageMax": 8,
-  "image": "/images/us-products/plays/the-moon-who-was-scared-of-the-dark.webp",
+  "image": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/the-moon-who-was-scared-of-the-dark-sample.webp",
-    "alt": "Sample page from The Moon Who Was Scared of the Dark (School Play)"
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p01.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p01-thumb.webp",
+    "alt": "The Moon Who Was Scared of the Dark, page 1: The Moon Who Was"
+   },
+   {
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p03.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p03-thumb.webp",
+    "alt": "The Moon Who Was Scared of the Dark, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p06.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p06-thumb.webp",
+    "alt": "The Moon Who Was Scared of the Dark, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p09.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p09-thumb.webp",
+    "alt": "The Moon Who Was Scared of the Dark, page 9: Scene 4: The Fireflies"
+   },
+   {
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p12.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p12-thumb.webp",
+    "alt": "The Moon Who Was Scared of the Dark, page 12: Scene 7: The Moon Glows"
+   },
+   {
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p15.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/p15-thumb.webp",
+    "alt": "The Moon Who Was Scared of the Dark, page 15: Little Light"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-the-moon-who-was-scared-of-the-dark-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "On the longest night of winter, the Moon is too scared to rise. One by one, the night creatures share a brave idea: a big breath, standing tall, counting to three, remembering your little light and holding a friend's hand. When Little Mouse needs help to find the way home, the Moon finds the courage to glow.",
+   "facts": [
+    [
+     "Running time",
+     "About 15 minutes"
+    ],
+    [
+     "Cast",
+     "15–30 children + 1–3 narrators"
+    ],
+    [
+     "Songs",
+     "4 songs to traditional tunes + a chant"
+    ]
+   ],
+   "includes": [
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "the-moon-who-was-scared-of-the-dark-us.pdf (20 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: SL.1.6, SL.K.6"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: Night Falls</li><li>Scene 2: Owl</li><li>Scene 3: Fox</li><li>Scene 4: The Fireflies</li><li>Scene 5: The Raccoons</li><li>Scene 6: The Sleepy Star</li><li>Scene 7: The Moon Glows</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Night Is Coming</b> (tune: Twinkle, Twinkle, Little Star)</li><li><b>The Bravery Song</b> (tune: Here We Go Round the Mulberry Bush)</li><li><b>Little Light</b> (tune: London Bridge Is Falling Down)</li><li><b>Glow, Moon, Glow</b> (tune: Row, Row, Row Your Boat)</li><li><b>The Raccoon Chant</b> (tune: Spoken chant (tap knees on the beat))</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (Scene 2: Owl).",
+  "imageOriginal": "/images/us-products/plays/the-moon-who-was-scared-of-the-dark.webp",
+  "seo": {
+   "title": "The Moon Who Was Scared of the Dark: School Play Script (Pre-K to Grade 2) | The Teacher Vault USA",
+   "description": "A gentle winter play about facing fears with friends, and a perfect non-religious choice for a winter concert."
+  },
+  "altUrl": "/school-plays/the-moon-who-was-scared-of-the-dark",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-the-odd-sock",
@@ -1561,7 +3402,7 @@
   "title": "The Odd Sock (School Play)",
   "summary": "A funny, warm-hearted play about being different. You don&#x27;t have to match to be friends!",
   "url": "/us/school-plays/the-odd-sock",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/the-odd-sock-us",
   "price": "9.99",
   "currency": "USD",
@@ -1571,7 +3412,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 19,
   "gradeBands": [
    "K",
    "1-2"
@@ -1582,18 +3423,102 @@
   ],
   "ageMin": 5,
   "ageMax": 7,
-  "image": "/images/us-products/plays/the-odd-sock.webp",
+  "image": "/images/products/play-the-odd-sock-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/the-odd-sock-sample.webp",
-    "alt": "Sample page from The Odd Sock (School Play)"
+    "src": "/images/products/play-the-odd-sock-us/p01.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/p01-thumb.webp",
+    "alt": "The Odd Sock, page 1: The Odd Sock"
+   },
+   {
+    "src": "/images/products/play-the-odd-sock-us/p03.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/p03-thumb.webp",
+    "alt": "The Odd Sock, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-the-odd-sock-us/p06.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/p06-thumb.webp",
+    "alt": "The Odd Sock, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-the-odd-sock-us/p09.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/p09-thumb.webp",
+    "alt": "The Odd Sock, page 9: Scene 3: The Clothesline"
+   },
+   {
+    "src": "/images/products/play-the-odd-sock-us/p11.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/p11-thumb.webp",
+    "alt": "The Odd Sock, page 11: Scene 5: The Sock Drawer"
+   },
+   {
+    "src": "/images/products/play-the-odd-sock-us/p14.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/p14-thumb.webp",
+    "alt": "The Odd Sock, page 14: Bubbles Go Round"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-the-odd-sock-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "Thank you for choosing The Odd Sock, an original play for the youngest performers in school. Every line is short, every song is easy to learn, and there are lots of chances to move, sing and join in together, so nobody has to feel nervous about being on their own.",
+   "facts": [
+    [
+     "Running time",
+     "About 15 minutes"
+    ],
+    [
+     "Cast",
+     "15–30 children + 1–3 narrators"
+    ],
+    [
+     "Songs",
+     "3 songs to traditional tunes + a chant"
+    ]
+   ],
+   "includes": [
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "the-odd-sock-us.pdf (19 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: SL.1.1, SL.1.6, SL.K.1, SL.K.6"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: The Laundry Hamper</li><li>Scene 2: The Washing Machine</li><li>Scene 3: The Clothesline</li><li>Scene 4: The Dryer</li><li>Scene 5: The Sock Drawer</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Where&#x27;s My Partner?</b> (tune: Frère Jacques (Are You Sleeping?))</li><li><b>Bubbles Go Round</b> (tune: Row, Row, Row Your Boat)</li><li><b>The Clothespin Chant</b> (tune: Call-and-response chant (clap the beat))</li><li><b>It&#x27;s OK to Be Odd</b> (tune: London Bridge Is Falling Down)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (♫ Song: Where's My Partner? (tune: Frère Jacques (Are You Sleeping?)).).",
+  "imageOriginal": "/images/us-products/plays/the-odd-sock.webp",
+  "seo": {
+   "title": "The Odd Sock: School Play Script (Pre-K to Grade 1) | The Teacher Vault USA",
+   "description": "A funny, warm-hearted play about being different. You don&#x27;t have to match to be friends!"
+  },
+  "altUrl": "/school-plays/the-odd-sock",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-the-pied-piper-of-hamelin",
@@ -1602,7 +3527,7 @@
   "title": "The Pied Piper of Hamelin (School Play)",
   "summary": "A town full of rats, a Mayor full of excuses and a Piper who always keeps his word. A musical play about keeping promises.",
   "url": "/us/school-plays/the-pied-piper-of-hamelin",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/the-pied-piper-of-hamelin-us",
   "price": "9.99",
   "currency": "USD",
@@ -1612,7 +3537,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 23,
   "gradeBands": [
    "3-5"
   ],
@@ -1623,18 +3548,104 @@
   ],
   "ageMin": 8,
   "ageMax": 11,
-  "image": "/images/us-products/plays/the-pied-piper-of-hamelin.webp",
+  "image": "/images/products/play-the-pied-piper-of-hamelin-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/the-pied-piper-of-hamelin-sample.webp",
-    "alt": "Sample page from The Pied Piper of Hamelin (School Play)"
+    "src": "/images/products/play-the-pied-piper-of-hamelin-us/p01.webp",
+    "thumb": "/images/products/play-the-pied-piper-of-hamelin-us/p01-thumb.webp",
+    "alt": "The Pied Piper of Hamelin, page 1: The Pied Piper of"
+   },
+   {
+    "src": "/images/products/play-the-pied-piper-of-hamelin-us/p04.webp",
+    "thumb": "/images/products/play-the-pied-piper-of-hamelin-us/p04-thumb.webp",
+    "alt": "The Pied Piper of Hamelin, page 4: Music, Recorders and Percussion Guide"
+   },
+   {
+    "src": "/images/products/play-the-pied-piper-of-hamelin-us/p07.webp",
+    "thumb": "/images/products/play-the-pied-piper-of-hamelin-us/p07-thumb.webp",
+    "alt": "The Pied Piper of Hamelin, page 7: The Script"
+   },
+   {
+    "src": "/images/products/play-the-pied-piper-of-hamelin-us/p10.webp",
+    "thumb": "/images/products/play-the-pied-piper-of-hamelin-us/p10-thumb.webp",
+    "alt": "The Pied Piper of Hamelin, page 10: Scene 4: The Broken Promise"
+   },
+   {
+    "src": "/images/products/play-the-pied-piper-of-hamelin-us/p14.webp",
+    "thumb": "/images/products/play-the-pied-piper-of-hamelin-us/p14-thumb.webp",
+    "alt": "The Pied Piper of Hamelin, page 14: Rats! Rats! Rats!"
+   },
+   {
+    "src": "/images/products/play-the-pied-piper-of-hamelin-us/p18.webp",
+    "thumb": "/images/products/play-the-pied-piper-of-hamelin-us/p18-thumb.webp",
+    "alt": "The Pied Piper of Hamelin, page 18: Come Out and Follow"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-the-pied-piper-of-hamelin-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "One of the oldest and strangest stories in Europe, retold as a lively musical play about a lesson every child understands: a promise is a promise. A big Rat Chorus scurries to class percussion, the Townsfolk sing a protest song as a round, and the Piper's tune uses just three recorder notes so a beginner group can play it live.",
+   "facts": [
+    [
+     "Running time",
+     "About 25 minutes"
+    ],
+    [
+     "Cast",
+     "20–32 children (23 named parts + choruses)"
+    ],
+    [
+     "Music",
+     "6 songs + an original recorder tune on B, A and G"
+    ]
+   ],
+   "includes": [
+    "An original recorder tune on B, A and G",
+    "Two endings to choose from: the traditional ending or a gentler one",
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "the-pied-piper-of-hamelin-us.pdf (23 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: RL.4.9, RL.5.2, RL.5.9"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: Hamelin Town</li><li>Scene 2: The Town Hall</li><li>Scene 3: The River Weser</li><li>Scene 4: The Broken Promise</li><li>Scene 5: The Second Tune</li><li>Scene 6: The Silent Town</li><li>Scene 7: Two Endings</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Rats! Rats! Rats!</b> (tune: Pop Goes the Weasel)</li><li><b>Hamelin&#x27;s Squeaking</b> (tune: Three Blind Mice (sing as a round))</li><li><b>The Piper&#x27;s Tune</b> (tune: Original melody for recorder: B, A and G only)</li><li><b>Sing a Song of Guilders</b> (tune: Sing a Song of Sixpence)</li><li><b>Come Out and Follow</b> (tune: Girls and Boys, Come Out to Play)</li><li><b>Where Have the Children Gone?</b> (tune: Greensleeves)</li><li><b>A Promise Is a Promise</b> (tune: Bunessan (the traditional Gaelic melody))</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 7 (The Script); page 8 (Scene 2: The Town Hall).",
+  "imageOriginal": "/images/us-products/plays/the-pied-piper-of-hamelin.webp",
+  "seo": {
+   "title": "The Pied Piper of Hamelin: School Play Script (Grades 3–5) | The Teacher Vault USA",
+   "description": "A town full of rats, a Mayor full of excuses and a Piper who always keeps his word. A musical play about keeping promises."
+  },
+  "altUrl": "/school-plays/the-pied-piper-of-hamelin",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-trash-day-rebellion",
@@ -1643,7 +3654,7 @@
   "title": "Trash Day Rebellion! (School Play)",
   "summary": "Elm Street&#x27;s recycling has gone on strike! A noisy, gloriously silly play about caring for our planet.",
   "url": "/us/school-plays/trash-day-rebellion",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/trash-day-rebellion-us",
   "price": "9.99",
   "currency": "USD",
@@ -1653,7 +3664,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 19,
   "gradeBands": [
    "1-2",
    "3-5"
@@ -1665,18 +3676,102 @@
   ],
   "ageMin": 6,
   "ageMax": 9,
-  "image": "/images/us-products/plays/trash-day-rebellion.webp",
+  "image": "/images/products/play-trash-day-rebellion/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/trash-day-rebellion-sample.webp",
-    "alt": "Sample page from Trash Day Rebellion! (School Play)"
+    "src": "/images/products/play-trash-day-rebellion/p01.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/p01-thumb.webp",
+    "alt": "Trash Day Rebellion!, page 1: Trash Day Rebellion!"
+   },
+   {
+    "src": "/images/products/play-trash-day-rebellion/p03.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/p03-thumb.webp",
+    "alt": "Trash Day Rebellion!, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-trash-day-rebellion/p06.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/p06-thumb.webp",
+    "alt": "Trash Day Rebellion!, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-trash-day-rebellion/p09.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/p09-thumb.webp",
+    "alt": "Trash Day Rebellion!, page 9: Scene 3: The Great Elm Street Strike"
+   },
+   {
+    "src": "/images/products/play-trash-day-rebellion/p14.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/p14-thumb.webp",
+    "alt": "Trash Day Rebellion!, page 14: Tune: The Grand Old Duke of York"
+   },
+   {
+    "src": "/images/products/play-trash-day-rebellion/p17.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/p17-thumb.webp",
+    "alt": "Trash Day Rebellion!, page 17: Costumes, Props and Staging"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-trash-day-rebellion-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "On Elm Street nobody sorts anything, until the recycling goes on strike. This bright, noisy, gloriously silly play has short, punchy lines, lots of group speaking and slapstick children adore, with an important message underneath: small daily habits (rinsing, squashing and sorting) add up to a big difference for our planet. It's a perfect fit for Earth Day (April 22) or America Recycles Day (November 15).",
+   "facts": [
+    [
+     "Running time",
+     "About 20 minutes"
+    ],
+    [
+     "Cast",
+     "20–30+ children (24 named parts + groups)"
+    ],
+    [
+     "Songs",
+     "3 songs to traditional tunes + a stomp-clap chant"
+    ]
+   ],
+   "includes": [
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "trash-day-rebellion-us.pdf (19 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: SL.1.6, SL.2.6, SL.3.6"
+   ],
+   "differentiation": [
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: Trash Day on Elm Street</li><li>Scene 2: Midnight at the Curb</li><li>Scene 3: The Great Elm Street Strike</li><li>Scene 4: Which Bin?</li><li>Scene 5: Trash Day (Again)</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>It&#x27;s Trash Day!</b> (tune: Stomp-clap chant (stomp, stomp, CLAP))</li><li><b>We Won&#x27;t Be Trashed!</b> (tune: The Grand Old Duke of York)</li><li><b>The Banana Peel&#x27;s Lament</b> (tune: Oh My Darling, Clementine)</li><li><b>When the Cans Go Marching In</b> (tune: When the Saints Go Marching In)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (OLLIE).",
+  "imageOriginal": "/images/us-products/plays/trash-day-rebellion.webp",
+  "seo": {
+   "title": "Trash Day Rebellion!: School Play Script (Grades 1–3) | The Teacher Vault USA",
+   "description": "Elm Street&#x27;s recycling has gone on strike! A noisy, gloriously silly play about caring for our planet."
+  },
+  "altUrl": "/school-plays/bin-day-rebellion",
+  "newsletterCampaign": "us"
  },
  {
   "id": "play-unit-7-wants-a-birthday",
@@ -1685,7 +3780,7 @@
   "title": "Unit 7 Wants a Birthday (School Play)",
   "summary": "A brand-new classroom robot takes everything literally... until a fifth-grade class teaches it what really makes someone special.",
   "url": "/us/school-plays/unit-7-wants-a-birthday",
-  "page": "existing",
+  "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/unit-7-wants-a-birthday-us",
   "price": "9.99",
   "currency": "USD",
@@ -1695,7 +3790,7 @@
   "subject": "Drama",
   "resourceType": "School play script",
   "format": "PDF + audio",
-  "pages": null,
+  "pages": 21,
   "gradeBands": [
    "3-5"
   ],
@@ -1705,18 +3800,103 @@
   ],
   "ageMin": 9,
   "ageMax": 11,
-  "image": "/images/us-products/plays/unit-7-wants-a-birthday.webp",
+  "image": "/images/products/play-unit-7-wants-a-birthday-us/cover.webp",
   "previews": [
    {
-    "src": "/images/us-products/plays/unit-7-wants-a-birthday-sample.webp",
-    "alt": "Sample page from Unit 7 Wants a Birthday (School Play)"
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/p01.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/p01-thumb.webp",
+    "alt": "Unit 7 Wants a Birthday, page 1: Birthday"
+   },
+   {
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/p03.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/p03-thumb.webp",
+    "alt": "Unit 7 Wants a Birthday, page 3: Themes and Learning Links"
+   },
+   {
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/p06.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/p06-thumb.webp",
+    "alt": "Unit 7 Wants a Birthday, page 6: The Script"
+   },
+   {
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/p09.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/p09-thumb.webp",
+    "alt": "Unit 7 Wants a Birthday, page 9: Scene 4: The Birthday Question"
+   },
+   {
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/p13.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/p13-thumb.webp",
+    "alt": "Unit 7 Wants a Birthday, page 13: Scene 7: Happy Build Day"
+   },
+   {
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/p16.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/p16-thumb.webp",
+    "alt": "Unit 7 Wants a Birthday, page 16: What Makes a Human?"
    }
   ],
-  "sample": null,
+  "sample": "/downloads/samples/play-unit-7-wants-a-birthday-us-free-sample.pdf",
   "lowInk": false,
   "value": false,
   "featured": false,
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "details": {
+   "intro": "A big-hearted comedy about a classroom robot who learns what it means to be kind, and a class who learn something about themselves along the way. It's packed with the idioms and wordplay fourth and fifth graders love, and it makes a wonderful fifth-grade promotion show.",
+   "facts": [
+    [
+     "Running time",
+     "About 25–30 minutes"
+    ],
+    [
+     "Cast",
+     "20–32+ children (26 named parts + the Class)"
+    ],
+    [
+     "Songs",
+     "4 songs to traditional tunes + a robot chant"
+    ]
+   ],
+   "includes": [
+    "Teacher's introduction and synopsis",
+    "Themes, Common Core and SEL links, and discussion questions",
+    "Cast list with automatic line and word counts, plus a casting and doubling guide",
+    "The full script, with stage directions and song cues",
+    "Song lyric sheets (new words to public-domain tunes, so no music licensing to worry about)",
+    "Costume ideas, props, staging and sound effects",
+    "A week-by-week rehearsal planner",
+    "Performance license for your school or organization"
+   ],
+   "files": [
+    "unit-7-wants-a-birthday-us.pdf (21 pages)"
+   ],
+   "curriculum": [
+    "Common Core State Standards printed on the pages: L.4.5b, L.5.5b, RL.4.3, RL.5.3, SL.5.6"
+   ],
+   "differentiation": [
+    "Answers are included, so students can self-check and an adult can support a group.",
+    "The cast list gives line counts, so you can match bigger parts to confident readers and give shorter lines to others.",
+    "Group and chorus parts let every child take part without needing a solo line.",
+    "Teaching tip: give children who find reading hard a part with repeated lines or a group speaking role, and practise the songs as a whole class first."
+   ],
+   "sections": [
+    {
+     "title": "The story, scene by scene",
+     "html": "<ul><li>Scene 1: Delivery Day</li><li>Scene 2: Literally</li><li>Scene 3: Break a Leg</li><li>Scene 4: The Birthday Question</li><li>Scene 5: The Investigation</li><li>Scene 6: The Show</li><li>Scene 7: Happy Build Day</li></ul>"
+    },
+    {
+     "title": "The songs",
+     "html": "<ul><li><b>Booting Up</b> (tune: Robot chant (spoken in a robot voice, with robot moves))</li><li><b>Literally!</b> (tune: Yankee Doodle)</li><li><b>What Makes a Human?</b> (tune: Here We Go Round the Mulberry Bush)</li><li><b>Little Light</b> (tune: Twinkle, Twinkle, Little Star)</li><li><b>For You&#x27;re a Jolly Good Robot</b> (tune: For He&#x27;s a Jolly Good Fellow)</li></ul>"
+    }
+   ],
+   "licence": "Performance license for one school or organization, with unlimited performances and copies for your cast.",
+   "licenceShort": "School performance license"
+  },
+  "sampleNote": "2 pages from the full resource: page 6 (The Script); page 7 (Scene 2: Literally).",
+  "imageOriginal": "/images/us-products/plays/unit-7-wants-a-birthday.webp",
+  "seo": {
+   "title": "Unit 7 Wants a Birthday: School Play Script (Grades 4–5) | The Teacher Vault USA",
+   "description": "A brand-new classroom robot takes everything literally... until a fifth-grade class teaches it what really makes someone special."
+  },
+  "altUrl": "/school-plays/unit-7-wants-a-birthday",
+  "newsletterCampaign": "us"
  },
  {
   "id": "original-plays-bundle-us",

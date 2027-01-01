@@ -76,6 +76,18 @@ def visible(items):
     return [p for p in items if p.get("status") in ("live", "coming-soon")]
 
 
+def in_season(p):
+    """False for expired seasonal products: "seasonalEnd" (YYYY-MM-DD) in the past, or today outside a
+    yearly "seasonWindow" ["MM-DD", "MM-DD"]. They stay in the shop; only the homepage sections skip them."""
+    if p.get("seasonalEnd") and p["seasonalEnd"] < TODAY:
+        return False
+    w = p.get("seasonWindow")
+    if w:
+        md = TODAY[5:]
+        return (w[0] <= md <= w[1]) if w[0] <= w[1] else (md >= w[0] or md <= w[1])
+    return True
+
+
 def money(p):
     return REG[p["_region"]]["sym"] + ("%.2f" % float(p["price"]))
 
@@ -385,10 +397,11 @@ def product_page(p, items, catlist):
     r = REG[p["_region"]]
     d = p.get("details") or {}
     region = p["_region"]
-    title = "%s | %s | %s" % (p["title"], level_text(p).split(" (")[0], r["brand"])
-    desc = p["summary"][:300]
-    extra = product_ld(p) + "\n" + breadcrumb_ld(p)
-    out = head(title, desc, p["url"], p["image"], region, extra=extra, og_type="product")
+    seo = p.get("seo") or {}
+    title = seo.get("title") or "%s | %s | %s" % (p["title"], level_text(p).split(" (")[0], r["brand"])
+    desc = (seo.get("description") or p["summary"])[:300]
+    extra = ('<link rel="preload" as="image" href="%s" fetchpriority="high">\n' % E(p["image"])) + product_ld(p) + "\n" + breadcrumb_ld(p)
+    out = head(title, desc, p["url"], p["image"], region, extra=extra, og_type="product", alt_url=p.get("altUrl"))
     out += shell_open(p["id"])
     previews = p.get("previews") or []
     thumbs = "".join(
@@ -400,8 +413,16 @@ def product_page(p, items, catlist):
     facts.append(("Format", p["format"]))
     if p.get("lowInk"):
         facts.append(("Low-ink version", "Included"))
+    for a, b in d.get("facts") or []:
+        facts.append((a, b))
     facts_html = "".join('<div class="pp-fact"><dt>%s</dt><dd>%s</dd></div>' % (E(a), E(b)) for a, b in facts)
     crumbs_home = "/" if region == "uk" else "/us/"
+    lic_text = d.get("licence") or ("A single-teacher %s: use it with all your own classes, year after year. Please don&rsquo;t share the files or upload them to a public website. Colleagues can buy their own copy." % r["licence"])
+    lic_short = d.get("licenceShort") or ("Single-teacher " + r["licence"])
+    sample_top = ('<a class="pp-sample-link" href="%s" download>Free sample (PDF) — try it before you buy</a>' % E(p["sample"])) if p.get("sample") else ""
+    files_html = ('<h2>What you download</h2><ul class="tick-list">%s</ul>' % li(d["files"])) if d.get("files") else ""
+    sections_html = "".join('<h2>%s</h2><div class="pp-section">%s</div>' % (E(x["title"]), x["html"]) for x in (d.get("sections") or []))
+    look = ('<p class="pp-look">%d real pages from the resource. Select a page to enlarge it.</p>' % len(previews)) if previews and p["resourceType"] != "Teacher app" else ""
     sample = ""
     if p.get("sample"):
         sample = ('<div class="pp-sample"><div><h2>Try a free sample</h2><p>%s Download it, print it and try it with your class before you buy.</p></div>'
@@ -417,8 +438,9 @@ def product_page(p, items, catlist):
       <nav class="crumbs" aria-label="Breadcrumb"><a href="%(home)s">Home</a> / <a href="%(shop)s">Shop</a> / <span aria-current="page">%(title)s</span></nav>
       <div class="pp-grid">
         <div class="pp-gallery">
-          <button type="button" class="pp-main" data-full="%(image)s" data-alt="%(coveralt)s" aria-label="Enlarge the cover image"><img src="%(image)s" alt="%(coveralt)s" width="800" height="800" fetchpriority="high"></button>
+          <button type="button" class="pp-main" data-full="%(image)s" data-alt="%(coveralt)s" aria-label="Enlarge the cover image"><img src="%(image)s" alt="%(coveralt)s" width="%(cw)s" height="%(ch)s" fetchpriority="high" decoding="async"></button>
           <ul class="pp-thumbs" aria-label="Preview pages (select to enlarge)">%(thumbs)s</ul>
+          %(look)s
         </div>
         <div class="pp-info">
           <p class="pp-tags">%(catlinks)s</p>
@@ -427,8 +449,9 @@ def product_page(p, items, catlist):
           <div class="pp-buybox">
             <p class="pp-price">%(price)s <span>one-off payment</span></p>
             %(buy)s
+            %(sample_top)s
             <p class="pp-tax">%(tax)s</p>
-            <ul class="pp-assure"><li>Instant digital download</li><li>No subscription</li><li>Single-teacher %(licence)s</li></ul>
+            <ul class="pp-assure"><li>Instant digital download</li><li>No subscription</li><li>%(lic_short)s</li></ul>
           </div>
           <dl class="pp-facts">%(facts)s</dl>
         </div>
@@ -444,19 +467,21 @@ def product_page(p, items, catlist):
         %(curriculum)s
         %(differentiation)s
         %(uses)s
+        %(sections)s
+        %(files)s
         %(artwork)s
         %(sample)s
       </div>
       <aside class="pp-side">
         <div class="pp-panel"><h2>How the download works</h2><p>Select the buy button to pay securely on Gumroad, our online store. You get a download link straight away on screen and by email. Nothing is posted.</p></div>
-        <div class="pp-panel"><h2>%(LicenceCap)s</h2><p>A single-teacher %(licence)s: use it with all your own classes, year after year. Please don&rsquo;t share the files or upload them to a public website. Colleagues can buy their own copy.</p></div>
+        <div class="pp-panel"><h2>%(LicenceCap)s</h2><p>%(lic_text)s</p></div>
         <div class="pp-panel pp-panel--buy"><p class="pp-price">%(price)s</p>%(buy2)s</div>
       </aside>
     </div>
   </section>
   <section class="section paper-section"><div class="container"><div class="section-head"><h2>Frequently asked questions</h2></div><div class="pp-faqs">%(faq)s</div></div></section>
   %(related)s
-  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged preview"><button type="button" class="lightbox__close" aria-label="Close">&times;</button><img alt=""><p class="lightbox__cap"></p></div>
+  %(lightbox)s
 """ % dict(home=crumbs_home, shop=r["shop"], title=E(p["title"]), image=E(p["image"]), coveralt=E("Cover of " + p["title"]),
            thumbs=thumbs, catlinks=catlinks, summary=E(p["summary"]), price=E(money(p)), buy=buy_button(p),
            buy2=buy_button(p, "Buy now", "btn btn--primary"), tax=E(tax_note(p)), licence=r["licence"], LicenceCap=r["licence"].capitalize(),
@@ -467,9 +492,36 @@ def product_page(p, items, catlist):
            differentiation=('<h2>Differentiation</h2><ul class="tick-list">%s</ul>' % li(d["differentiation"])) if d.get("differentiation") else "",
            uses=('<h2>Ways to use it in class</h2><ul class="tick-list">%s</ul>' % li(d["uses"])) if d.get("uses") else "",
            artwork=('<h2>About the illustrations</h2><p>%s</p>' % E(d["artwork"])) if d.get("artwork") else "",
-           sample=sample, faq=faq_html, related=rel_html)
-    out += shell_close(region, "product_" + p["id"].replace("-", "_"), '<script defer src="/catalogue.js"></script>\n')
+           sample=sample, faq=faq_html, related=rel_html, look=look, sample_top=sample_top, lic_short=E(lic_short), lic_text=lic_text,
+           sections=sections_html, files=files_html, lightbox=LIGHTBOX,
+           cw=900 if p["image"].endswith("/cover.webp") else 800, ch=1200 if p["image"].endswith("/cover.webp") else 800)
+    out += shell_close(region, p.get("newsletterCampaign") or ("product_" + p["id"].replace("-", "_")), '<script defer src="/catalogue.js"></script>\n')
     return out
+
+
+LIGHTBOX = ('<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged preview">'
+            '<div class="lightbox__bar"><p class="lightbox__count" aria-live="polite"></p>'
+            '<button type="button" class="lightbox__close" aria-label="Close enlarged preview">&times;</button></div>'
+            '<div class="lightbox__stage"><button type="button" class="lightbox__nav lightbox__prev" aria-label="Previous page">&#8249;</button>'
+            '<img alt=""><button type="button" class="lightbox__nav lightbox__next" aria-label="Next page">&#8250;</button></div>'
+            '<p class="lightbox__cap"></p></div>')
+
+
+def gallery_block(p):
+    """Screenshot / preview gallery for adopted (existing) pages, e.g. the Pro app pages."""
+    previews = p.get("previews") or []
+    if not previews:
+        return ""
+    app = p["resourceType"] == "Teacher app"
+    thumbs = "".join(
+        '<li><button type="button" class="pp-thumb pp-thumb--wide" data-full="%s" data-alt="%s" aria-label="Enlarge: %s"><img src="%s" alt="%s" width="360" height="225" loading="lazy" decoding="async"></button></li>'
+        % (E(x["src"]), E(x["alt"]), E(x["alt"]), E(x.get("thumb") or x["src"]), E(x["alt"])) for x in previews)
+    d = p.get("details") or {}
+    inc = ('<h2 class="pp-related-title">What you get with %s</h2><ul class="tick-list">%s</ul>' % (E(p["title"]), li(d["includes"]))) if d.get("includes") else ""
+    return ('<div class="pp-shots"><h2 class="pp-related-title">%s</h2><p class="pp-look">%s Select one to enlarge it.</p>'
+            '<ul class="pp-thumbs pp-thumbs--wide" aria-label="Screenshots (select to enlarge)">%s</ul>%s</div>') % (
+        "Screenshots of %s" % E(p["title"]) if app else "Look inside",
+        "Real screenshots of the downloadable app, taken in a web browser." if app else "Real pages from the resource.", thumbs, inc)
 
 
 def generic_faq(p):
@@ -487,9 +539,11 @@ def generic_faq(p):
 def extras_block(p, items):
     r = REG[p["_region"]]
     rel = related(p, items)
-    faq = "".join('<details class="pp-faq"><summary>%s</summary><p>%s</p></details>' % (E(q), E(a)) for q, a in generic_faq(p))
+    faq = "".join('<details class="pp-faq"><summary>%s</summary><p>%s</p></details>' % (E(q), E(a)) for q, a in ((p.get("details") or {}).get("faq") or []) + generic_faq(p))
+    gal = gallery_block(p)
     return ("""<!--catalogue:extras:start--><section class="section catalogue-extras" aria-label="Buying information">
     <div class="container">
+      """ + gal + """
       <div class="pp-infobar">
         <div class="pp-panel"><h2>Price and tax</h2><p><strong>%(price)s</strong>, one-off payment. %(tax)s</p></div>
         <div class="pp-panel"><h2>Instant download</h2><p>Pay securely on Gumroad, our online store, and the download link appears straight away on screen and by email. Nothing is posted.</p></div>
@@ -499,7 +553,7 @@ def extras_block(p, items):
       %(rel)s
       <p class="pp-shoplink"><a class="btn btn--ghost" href="%(shop)s">Browse the full shop</a></p>
     </div>
-  </section><!--catalogue:extras:end-->""") % dict(price=E(money(p)), tax=E(tax_note(p)), licence=r["licence"], LicenceCap=r["licence"].capitalize(),
+  </section>""" + ((LIGHTBOX + '<script defer src="/catalogue.js"></script>') if gal else "") + """<!--catalogue:extras:end-->""") % dict(price=E(money(p)), tax=E(tax_note(p)), licence=r["licence"], LicenceCap=r["licence"].capitalize(),
                                                     faq=faq, shop=r["shop"],
                                                     rel=('<h2 class="pp-related-title">You might also like</h2>' + grid(rel)) if rel else "")
 
@@ -535,7 +589,8 @@ def adopt(p, items, report):
 def home_sections(region, items, catlist):
     r = REG[region]
     live = [p for p in visible(items) if p.get("status") == "live"]
-    nw = newest(live)
+    # expired seasonal products (seasonalEnd in the past) stay in the shop but leave the homepage and New releases
+    nw = newest([p for p in live if in_season(p)])
     shop = r["shop"]
     blocks = {}
     hero = ([p for p in nw if p.get("featured")] + [p for p in nw if not p.get("featured")])[:3]
