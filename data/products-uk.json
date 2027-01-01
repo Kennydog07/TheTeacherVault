@@ -140,7 +140,7 @@
   "url": "/y3-animals-including-humans-toolkit",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y3-animals-including-humans-toolkit",
-  "price": "5.00",
+  "price": "7.49",
   "currency": "GBP",
   "categories": [
    "science"
@@ -265,7 +265,7 @@
   "url": "/y3-light-toolkit",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y3-light-toolkit",
-  "price": "5.82",
+  "price": "7.49",
   "currency": "GBP",
   "categories": [
    "science"
@@ -757,7 +757,7 @@
   "url": "/y6-evolution-inheritance-toolkit",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y6-evolution-inheritance-toolkit",
-  "price": "5.42",
+  "price": "7.49",
   "currency": "GBP",
   "categories": [
    "science"
@@ -1000,7 +1000,7 @@
   "url": "/ks2-punctuation-toolkit",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/ks2-punctuation-toolkit",
-  "price": "5.42",
+  "price": "5.82",
   "currency": "GBP",
   "categories": [
    "english"
@@ -1587,7 +1587,7 @@
   "url": "/y1-weekly-spellings",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y1-weekly-spellings",
-  "price": "2.08",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "english"
@@ -1696,7 +1696,7 @@
   "url": "/y2-weekly-spellings",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y2-weekly-spellings",
-  "price": "1.67",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "english"
@@ -1809,7 +1809,7 @@
   "url": "/y2-reading-practice-papers",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y2-reading-practice-papers",
-  "price": "2.50",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "english",
@@ -1923,7 +1923,7 @@
   "url": "/y2-arithmetic-practice-papers",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/y2-arithmetic-practice-papers",
-  "price": "2.08",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "maths",
@@ -2035,7 +2035,7 @@
   "url": "/screen-free-times-tables-pack",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/ugopym",
-  "price": "2.99",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "maths"
@@ -2149,7 +2149,7 @@
   "url": "/ks3-maths-gap-finder",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/rmbpi",
-  "price": "2.99",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "maths",
@@ -2527,7 +2527,7 @@
   "url": "/thanksgiving-kids-table-pack",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/kids-table-thanksgiving",
-  "price": "5.99",
+  "price": "4.99",
   "currency": "GBP",
   "categories": [
    "seasonal"
@@ -2778,7 +2778,7 @@
   "url": "/feedback-fixer",
   "page": "existing",
   "buyUrl": "https://teachervault.gumroad.com/l/pbbamu",
-  "price": "2.99",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "productivity"
@@ -2815,7 +2815,7 @@
   "url": "/rubric-generator",
   "page": "existing",
   "buyUrl": "https://teachervault.gumroad.com/l/ykorjw",
-  "price": "2.99",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "productivity"
@@ -2852,7 +2852,7 @@
   "url": "/teacher-apps/task-twist-lite",
   "page": "existing",
   "buyUrl": "https://teachervault.gumroad.com/l/pvrqxu",
-  "price": "2.99",
+  "price": "3.32",
   "currency": "GBP",
   "categories": [
    "productivity",
@@ -4476,5 +4476,282 @@
    "play-unit-7-wants-a-birthday"
   ],
   "added": "2026-10-27"
+ },
+ {
+  "id": "primary-english-literacy-collection",
+  "status": "live",
+  "title": "Primary English and Literacy Collection: Grammar, Punctuation, Phonics, Spellings and Reading",
+  "summary": "Six English resources from Year 1 to Upper KS2: grammar and punctuation toolkits, the Year 1 Phonics Screening Check toolkit, Year 1 and Year 2 spellings, and Year 2 reading practice papers.",
+  "url": "/primary-english-literacy-collection",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/primary-english-literacy-collection",
+  "price": "19.99",
+  "currency": "GBP",
+  "categories": [
+   "bundles",
+   "english"
+  ],
+  "subject": "English",
+  "resourceType": "Bundle",
+  "format": "PDF",
+  "pages": null,
+  "keyStages": [
+   "KS1",
+   "KS2"
+  ],
+  "years": [
+   "Year 1",
+   "Year 2",
+   "Year 3",
+   "Year 4",
+   "Year 5",
+   "Year 6"
+  ],
+  "ageMin": 5,
+  "ageMax": 11,
+  "image": "/images/products/primary-english-literacy-collection/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/primary-english-literacy-collection/bundle-wide.webp",
+    "thumb": "/images/products/primary-english-literacy-collection/bundle-wide-thumb.webp",
+    "alt": "Primary English and Literacy Collection: the 6 products in the bundle"
+   },
+   {
+    "src": "/images/products/upper-ks2-grammar-toolkit/cover.webp",
+    "thumb": "/images/products/upper-ks2-grammar-toolkit/cover.webp",
+    "alt": "Cover of Upper KS2 Grammar Toolkit"
+   },
+   {
+    "src": "/images/products/ks2-punctuation-toolkit/cover.webp",
+    "thumb": "/images/products/ks2-punctuation-toolkit/cover.webp",
+    "alt": "Cover of KS2 Punctuation Toolkit"
+   },
+   {
+    "src": "/images/products/y1-phonics-screening-check-toolkit/cover.webp",
+    "thumb": "/images/products/y1-phonics-screening-check-toolkit/cover.webp",
+    "alt": "Cover of Year 1 Phonics Screening Check Toolkit"
+   },
+   {
+    "src": "/images/products/y1-weekly-spellings/cover.webp",
+    "thumb": "/images/products/y1-weekly-spellings/cover.webp",
+    "alt": "Cover of Year 1 Weekly Spellings & Tests"
+   },
+   {
+    "src": "/images/products/y2-weekly-spellings/cover.webp",
+    "thumb": "/images/products/y2-weekly-spellings/cover.webp",
+    "alt": "Cover of Year 2 Weekly Spellings & Tests"
+   },
+   {
+    "src": "/images/products/y2-reading-practice-papers/cover.webp",
+    "thumb": "/images/products/y2-reading-practice-papers/cover.webp",
+    "alt": "Cover of Year 2 Reading Practice Papers"
+   }
+  ],
+  "sample": null,
+  "lowInk": true,
+  "value": true,
+  "featured": false,
+  "bundle": [
+   "upper-ks2-grammar-toolkit",
+   "ks2-punctuation-toolkit",
+   "y1-phonics-screening-check-toolkit",
+   "y1-weekly-spellings",
+   "y2-weekly-spellings",
+   "y2-reading-practice-papers"
+  ],
+  "added": "2027-01-01",
+  "details": {
+   "intro": "Six primary English resources covering phonics, spellings, reading, grammar and punctuation, from Year 1 to Upper KS2.",
+   "includes": [
+    "Upper KS2 Grammar Toolkit (98-page toolkit + 18 display slides): Grammar and vocabulary units for Years 5–6 with teacher pages, Support, Core and Stretch sheets, explained answers, before-and-after checks and 18 display slides.",
+    "KS2 Punctuation Toolkit (53 pages): Punctuation teaching pages with Support, Core and Stretch practice, health checks, a class tracker and answers.",
+    "Year 1 Phonics Screening Check Toolkit (44-page pupil book + 30-page teacher book): Four mock checks, 8 practice sheets, score sheets, explained answers and a gap finder.",
+    "Year 1 Weekly Spellings & Tests (66-page pupil book + 31-page teacher book): 36 weeks of spelling practice, weekly tests, dictation scripts and termly check-ups.",
+    "Year 2 Weekly Spellings & Tests (55-page pupil book + 28-page teacher book): 30 weeks of spelling practice, weekly tests, dictation scripts and KS1-style practice spelling tests.",
+    "Year 2 Reading Practice Papers (37-page pupil book + 15-page teacher book): Two full sets of KS1-style Paper 1 and Paper 2, mark schemes, gap grids and Fix-it pages."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 6 products, plus a Start-Here file.",
+    "Each printable comes as full-colour PDFs and matching low-ink PDFs with the same page numbers."
+   ]
+  },
+  "seo": {
+   "title": "Primary English and Literacy Collection | 6 Resources in One Download | The Teacher Vault",
+   "description": "Six English resources from Year 1 to Upper KS2: grammar and punctuation toolkits, the Year 1 Phonics Screening Check toolkit, Year 1 and Year 2 spellings, and Year 2 reading practice papers."
+  },
+  "newsletterCampaign": "bundle_primary_english_literacy_collection"
+ },
+ {
+  "id": "ks1-phonics-reading-collection",
+  "status": "live",
+  "title": "KS1 Phonics and Reading Collection: Phonics Check, Spellings and Reading Papers",
+  "summary": "Four KS1 resources: the Year 1 Phonics Screening Check toolkit, Year 1 and Year 2 weekly spellings and tests, and Year 2 reading practice papers.",
+  "url": "/ks1-phonics-reading-collection",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/ks1-phonics-reading-collection",
+  "price": "9.99",
+  "currency": "GBP",
+  "categories": [
+   "bundles",
+   "english"
+  ],
+  "subject": "English",
+  "resourceType": "Bundle",
+  "format": "PDF",
+  "pages": null,
+  "keyStages": [
+   "KS1"
+  ],
+  "years": [
+   "Year 1",
+   "Year 2"
+  ],
+  "ageMin": 5,
+  "ageMax": 7,
+  "image": "/images/products/ks1-phonics-reading-collection/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/ks1-phonics-reading-collection/bundle-wide.webp",
+    "thumb": "/images/products/ks1-phonics-reading-collection/bundle-wide-thumb.webp",
+    "alt": "KS1 Phonics and Reading Collection: the 4 products in the bundle"
+   },
+   {
+    "src": "/images/products/y1-phonics-screening-check-toolkit/cover.webp",
+    "thumb": "/images/products/y1-phonics-screening-check-toolkit/cover.webp",
+    "alt": "Cover of Year 1 Phonics Screening Check Toolkit"
+   },
+   {
+    "src": "/images/products/y1-weekly-spellings/cover.webp",
+    "thumb": "/images/products/y1-weekly-spellings/cover.webp",
+    "alt": "Cover of Year 1 Weekly Spellings & Tests"
+   },
+   {
+    "src": "/images/products/y2-weekly-spellings/cover.webp",
+    "thumb": "/images/products/y2-weekly-spellings/cover.webp",
+    "alt": "Cover of Year 2 Weekly Spellings & Tests"
+   },
+   {
+    "src": "/images/products/y2-reading-practice-papers/cover.webp",
+    "thumb": "/images/products/y2-reading-practice-papers/cover.webp",
+    "alt": "Cover of Year 2 Reading Practice Papers"
+   }
+  ],
+  "sample": null,
+  "lowInk": true,
+  "value": true,
+  "featured": false,
+  "bundle": [
+   "y1-phonics-screening-check-toolkit",
+   "y1-weekly-spellings",
+   "y2-weekly-spellings",
+   "y2-reading-practice-papers"
+  ],
+  "added": "2027-01-01",
+  "details": {
+   "intro": "Four KS1 resources for phonics, spelling and reading, from the Year 1 Phonics Screening Check to Year 2 reading practice papers.",
+   "includes": [
+    "Year 1 Phonics Screening Check Toolkit (44-page pupil book + 30-page teacher book): Four mock checks, 8 practice sheets, score sheets, explained answers and a gap finder.",
+    "Year 1 Weekly Spellings & Tests (66-page pupil book + 31-page teacher book): 36 weeks of spelling practice, weekly tests, dictation scripts and termly check-ups.",
+    "Year 2 Weekly Spellings & Tests (55-page pupil book + 28-page teacher book): 30 weeks of spelling practice, weekly tests, dictation scripts and KS1-style practice spelling tests.",
+    "Year 2 Reading Practice Papers (37-page pupil book + 15-page teacher book): Two full sets of KS1-style Paper 1 and Paper 2, mark schemes, gap grids and Fix-it pages."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 4 products, plus a Start-Here file.",
+    "Each printable comes as full-colour PDFs and matching low-ink PDFs with the same page numbers."
+   ]
+  },
+  "seo": {
+   "title": "KS1 Phonics and Reading Collection | 4 Resources in One Download | The Teacher Vault",
+   "description": "Four KS1 resources: the Year 1 Phonics Screening Check toolkit, Year 1 and Year 2 weekly spellings and tests, and Year 2 reading practice papers."
+  },
+  "newsletterCampaign": "bundle_ks1_phonics_reading_collection"
+ },
+ {
+  "id": "teacher-productivity-pro-bundle",
+  "status": "live",
+  "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+  "summary": "Five offline teacher apps in one download: Report Writer Pro, Mark My Class Pro, Feedback Fixer Pro, Rubric Generator Pro and Task Twist Pro.",
+  "url": "/teacher-productivity-pro-bundle",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/teacher-productivity-pro-bundle",
+  "price": "14.16",
+  "currency": "GBP",
+  "categories": [
+   "bundles",
+   "productivity"
+  ],
+  "subject": "Teacher productivity",
+  "resourceType": "Bundle",
+  "format": "Offline HTML apps",
+  "pages": null,
+  "keyStages": [
+   "Teachers"
+  ],
+  "years": [],
+  "ageMin": null,
+  "ageMax": null,
+  "image": "/images/products/teacher-productivity-pro-bundle/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/teacher-productivity-pro-bundle/bundle-wide.webp",
+    "thumb": "/images/products/teacher-productivity-pro-bundle/bundle-wide-thumb.webp",
+    "alt": "Teacher Productivity Pro Bundle: the 5 products in the bundle"
+   },
+   {
+    "src": "/images/report-writer-lite.jpg",
+    "thumb": "/images/report-writer-lite.jpg",
+    "alt": "Cover of Report Writer Pro"
+   },
+   {
+    "src": "/images/mark-my-class-lite.jpg",
+    "thumb": "/images/mark-my-class-lite.jpg",
+    "alt": "Cover of Mark My Class Pro"
+   },
+   {
+    "src": "/images/feedback-fixer-lite.jpg",
+    "thumb": "/images/feedback-fixer-lite.jpg",
+    "alt": "Cover of Feedback Fixer Pro"
+   },
+   {
+    "src": "/images/rubric-generator.jpg",
+    "thumb": "/images/rubric-generator.jpg",
+    "alt": "Cover of Rubric Generator Pro"
+   },
+   {
+    "src": "/images/task-twist-lite.jpg",
+    "thumb": "/images/task-twist-lite.jpg",
+    "alt": "Cover of Task Twist Pro"
+   }
+  ],
+  "sample": null,
+  "lowInk": false,
+  "value": true,
+  "featured": false,
+  "bundle": [
+   "report-writer-pro",
+   "mark-my-class-pro",
+   "feedback-fixer-pro",
+   "rubric-generator-pro",
+   "task-twist-pro"
+  ],
+  "added": "2027-01-01",
+  "details": {
+   "intro": "Five offline teacher apps that help with reports, marking, feedback, rubrics and differentiation.",
+   "includes": [
+    "Report Writer Pro (Offline HTML app + README): Turns rough notes into clear, consistent pupil report comments.",
+    "Mark My Class Pro (Offline HTML app + README): Turns assessment marks into class insight, showing misconceptions and reteach priorities.",
+    "Feedback Fixer Pro (Offline HTML app + README): Generates structured pupil feedback, for individuals or whole classes, in formats such as WWW/EBI and Two Stars and a Wish.",
+    "Rubric Generator Pro (Offline HTML app + README): Builds editable marking rubrics with up to 8 criteria, custom grade labels and weightings.",
+    "Task Twist Pro (Offline HTML app + README): Turns one classroom task into six levels of support and challenge, with SEND and EAL support."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 5 products, plus a Start-Here file."
+   ]
+  },
+  "seo": {
+   "title": "Teacher Productivity Pro Bundle | 5 Resources in One Download | The Teacher Vault",
+   "description": "Five offline teacher apps in one download: Report Writer Pro, Mark My Class Pro, Feedback Fixer Pro, Rubric Generator Pro and Task Twist Pro."
+  },
+  "newsletterCampaign": "bundle_teacher_productivity_pro_bundle"
  }
 ]

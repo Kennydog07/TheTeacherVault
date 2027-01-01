@@ -95,3 +95,34 @@ products. Only the first 24 cards are baked into the HTML.
   (US products whose id also exists in the UK catalogue use ID-us-free-sample.pdf and images/products/ID-us/).
 - Seasonal products: add "seasonalEnd" (dated editions) or "seasonWindow" (every year) so they drop off the homepage
   when the season is over.
+
+
+## Bundles (added January 2027)
+
+A bundle is a normal catalogue entry with `"categories": ["bundles", ...]`, `"resourceType": "Bundle"`, `"page": "template"` and a `"bundle"` list of the product ids it contains (same region only).
+
+- The build works out "bought separately", the saving and the percentage from the **current catalogue prices** of the listed products, so the numbers always match the individual product pages. The build stops if a bundle lists an unknown id or would cost more than its products bought separately.
+- Every product listed in a live bundle automatically gets a "Save with the bundle" box (template pages in the buy column; app pages in the buying-information block).
+- Bundle covers live in `images/products/<id>/bundle.webp` (600×600) and `bundle-wide.webp` (1280×720).
+- Don't add a bundle until its Gumroad product is live.
+
+## Topic landing pages
+
+`data/landing-pages.json` defines the "Resources by topic" pages (`/resources/...` for the UK, `/us/resources/...` for the US) and the seasonal collections pages. Each page lists:
+
+- real catalogue product ids in groups;
+- free PDF or app links;
+- a "more" link.
+
+The build (`tools/build_catalogue.py`) writes these pages, the two hub pages (`/resources`, `/us/resources`), their CollectionPage/ItemList/Breadcrumb JSON-LD and their sitemap entries. Product pages link back to any topic page that lists them.
+
+## Analytics (what is actually used)
+
+- **Netlify Analytics**: server-side page-view counts. There is no script or cookie.
+- **Our own click counter**: `analytics.js` sends an anonymous `sendBeacon` to `/api/event` (`netlify/functions/event.mjs`) when someone selects a Gumroad buy link (`buy`), a sample PDF (`sample`) or another free PDF (`free`).
+  - It stores only the event type, product id or file path, page path, region and time, in Netlify Blobs (store `tv-events`).
+  - It stores no IP address, user agent, cookies or identifiers.
+  - It is skipped when the browser sends Do Not Track or Global Privacy Control.
+  - A buy click is not a sale.
+- **Summary**: `GET /api/event-summary?days=30` with `Authorization: Bearer <TV_STATS_TOKEN>`. The token is a secret Netlify environment variable. The endpoint returns 404 without the token.
+- Cloudflare Web Analytics is **not** used. If you ever add another analytics tool, update `privacy.html` first.

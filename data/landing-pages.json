@@ -1,0 +1,482 @@
+{
+ "uk": [
+  {
+   "id": "ks1-phonics",
+   "url": "/resources/ks1-phonics",
+   "label": "KS1 phonics and reading",
+   "title": "KS1 Phonics, Spelling and Reading Resources | Year 1 & Year 2 | The Teacher Vault",
+   "h1": "KS1 phonics, spelling and reading resources",
+   "desc": "Printable KS1 phonics, spelling and reading resources for Year 1 and Year 2: Phonics Screening Check practice, weekly spellings and KS1-style reading papers, plus free worksheets.",
+   "intro": [
+    "Everything we make for phonics, spelling and early reading in Year 1 and Year 2 in one place. Start with the free worksheets, try a free sample of any paid pack, or save with the KS1 Phonics and Reading Collection.",
+    "Each paid resource is a printable PDF with a matching low-ink version."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundles",
+     "ids": [
+      "ks1-phonics-reading-collection",
+      "primary-english-literacy-collection"
+     ]
+    },
+    {
+     "title": "Paid resources",
+     "ids": [
+      "y1-phonics-screening-check-toolkit",
+      "y1-weekly-spellings",
+      "y2-weekly-spellings",
+      "y2-reading-practice-papers"
+     ]
+    }
+   ],
+   "free": [
+    [
+     "Phonics: Digraphs and Trigraphs",
+     "/downloads/printables/KS1-Phonics-Digraphs.pdf"
+    ],
+    [
+     "Year 1 Phonics Check Practice",
+     "/downloads/printables/KS1-Phonics-Check-Practice.pdf"
+    ],
+    [
+     "Common Exception Words (Year 1 & Year 2)",
+     "/downloads/printables/03-KS1-Common-Exception-Words.pdf"
+    ],
+    [
+     "Sentence Builder",
+     "/downloads/printables/KS1-Sentence-Builder.pdf"
+    ],
+    [
+     "Reading Comprehension: The Hedgehog in the Leaves",
+     "/downloads/printables/KS1-Reading-Comprehension.pdf"
+    ]
+   ],
+   "freeMore": [
+    "All free KS1 printables",
+    "/printables/ks1"
+   ],
+   "image": "/images/products/ks1-phonics-reading-collection/bundle.webp"
+  },
+  {
+   "id": "ks2-science",
+   "url": "/resources/ks2-science",
+   "label": "KS2 science",
+   "title": "KS2 Science Resources | Year 3 to Year 6 Unit Toolkits & Diagrams | The Teacher Vault",
+   "h1": "KS2 science resources",
+   "desc": "KS2 science unit toolkits for Years 3 to 6 and illustrated rocks, Earth and space diagrams. Free sample of every pack.",
+   "intro": [
+    "Printable KS2 science toolkits for individual units, from Year 3 Animals, Including Humans to Year 6 Evolution and Inheritance, plus our illustrated rocks, Earth and space diagrams.",
+    "Every pack below has a free sample PDF, so you can check the level and layout before you buy."
+   ],
+   "productGroups": [
+    {
+     "title": "Unit toolkits",
+     "ids": [
+      "y3-animals-including-humans-toolkit",
+      "y3-light-toolkit",
+      "y4-states-of-matter-toolkit",
+      "y5-earth-and-space-toolkit",
+      "y6-classifying-living-things-toolkit",
+      "y6-evolution-inheritance-toolkit"
+     ]
+    },
+    {
+     "title": "Illustrated diagrams",
+     "ids": [
+      "ks2-science-diagrams-rocks-earth-space"
+     ]
+    }
+   ],
+   "free": [],
+   "freeMore": [
+    "All free KS2 printables",
+    "/printables/ks2"
+   ],
+   "image": "/images/products/y3-light-toolkit/cover.webp"
+  },
+  {
+   "id": "ks2-grammar-punctuation",
+   "url": "/resources/ks2-grammar-punctuation",
+   "label": "KS2 grammar and punctuation",
+   "title": "KS2 Grammar and Punctuation Resources | SPaG Toolkits & Free Worksheets | The Teacher Vault",
+   "h1": "KS2 grammar and punctuation resources",
+   "desc": "KS2 grammar and punctuation toolkits for Years 3 to 6, plus free SPaG worksheets on grammar terms, spelling and sentence improvement.",
+   "intro": [
+    "Resources for teaching and revising grammar, punctuation and spelling in KS2. The toolkits include teaching pages, practice and answers; the free worksheets are ready to print today."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundle",
+     "ids": [
+      "primary-english-literacy-collection"
+     ]
+    },
+    {
+     "title": "Paid resources",
+     "ids": [
+      "upper-ks2-grammar-toolkit",
+      "ks2-punctuation-toolkit"
+     ]
+    }
+   ],
+   "free": [
+    [
+     "SPaG: Year 6 Grammar Terms",
+     "/downloads/printables/06-KS2-SPaG-Year-6-Grammar-Terms.pdf"
+    ],
+    [
+     "Spelling: Statutory Words, Prefixes and Suffixes",
+     "/downloads/printables/KS2-Spelling-Statutory-Words.pdf"
+    ],
+    [
+     "Sentence Improver: Make Every Word Count",
+     "/downloads/printables/KS2-Sentence-Improver.pdf"
+    ],
+    [
+     "SATs English: Reading and Grammar Mixed Practice",
+     "/downloads/printables/KS2-SATs-English-Mixed.pdf"
+    ]
+   ],
+   "freeMore": [
+    "All free KS2 printables",
+    "/printables/ks2"
+   ],
+   "image": "/images/products/upper-ks2-grammar-toolkit/cover.webp"
+  },
+  {
+   "id": "primary-school-plays",
+   "url": "/resources/primary-school-plays",
+   "label": "primary school plays",
+   "altUrl": "/us/resources/school-plays",
+   "title": "Primary School Plays | Scripts for Reception to Year 6 | The Teacher Vault",
+   "h1": "Primary school plays",
+   "desc": "Original and retold primary school play scripts for Reception to Year 6, with songs to traditional tunes. Free sample of every script.",
+   "intro": [
+    "Play scripts for school performances, assemblies and end-of-year shows, from Reception to Year 6. Every play has a free sample so you can read the opening before you buy, and the bundle of all five original plays saves money if you are planning ahead."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundle",
+     "ids": [
+      "original-plays-bundle"
+     ]
+    },
+    {
+     "title": "Play scripts",
+     "ids": [
+      "play-the-odd-sock",
+      "play-run-run-gingerbread-man",
+      "play-the-moon-who-was-scared-of-the-dark",
+      "play-the-busy-inn",
+      "play-jack-and-the-beanstalk",
+      "play-bin-day-rebellion",
+      "play-lost-property",
+      "play-the-pied-piper-of-hamelin",
+      "play-unit-7-wants-a-birthday",
+      "play-a-christmas-carol"
+     ]
+    }
+   ],
+   "free": [],
+   "freeMore": [
+    "School plays overview",
+    "/school-plays"
+   ],
+   "image": "/images/school-plays/the-odd-sock.webp"
+  },
+  {
+   "id": "teacher-productivity",
+   "url": "/resources/teacher-productivity",
+   "label": "teacher productivity tools",
+   "title": "Teacher Productivity Tools | Free and Pro Offline Apps | The Teacher Vault",
+   "h1": "Teacher productivity tools",
+   "desc": "Free and Pro teacher apps for reports, marking, feedback, rubrics, lesson planning and differentiation. The apps work in your browser and keep your data on your device.",
+   "intro": [
+    "Tools to take some of the repetitive work out of reports, marking and planning. Every app below has a free version you can use straight away; the Pro versions add the extra features listed on each page.",
+    "Your work is saved in your own browser on your own device."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundle",
+     "ids": [
+      "teacher-productivity-pro-bundle"
+     ]
+    },
+    {
+     "title": "Pro apps",
+     "ids": [
+      "report-writer-pro",
+      "mark-my-class-pro",
+      "feedback-fixer-pro",
+      "rubric-generator-pro",
+      "task-twist-pro",
+      "lesson-planner-pro"
+     ]
+    }
+   ],
+   "free": [
+    [
+     "Report Writer (free version)",
+     "/report-writer"
+    ],
+    [
+     "Mark My Class (free version)",
+     "/mark-my-class"
+    ],
+    [
+     "Feedback Fixer (free version)",
+     "/feedback-fixer"
+    ],
+    [
+     "Rubric Generator (free version)",
+     "/rubric-generator"
+    ],
+    [
+     "Task Twist (free version)",
+     "/teacher-apps/task-twist-lite"
+    ],
+    [
+     "Lesson Planner (free version)",
+     "/lesson-planner"
+    ]
+   ],
+   "freeType": "app",
+   "freeMore": [
+    "All free teacher apps",
+    "/apps?tier=free"
+   ],
+   "image": "/images/products/teacher-productivity-pro-bundle/bundle.webp"
+  },
+  {
+   "id": "seasonal",
+   "url": "/resources/seasonal",
+   "label": "seasonal collections",
+   "altUrl": "/us/resources/seasonal",
+   "seasonal": true,
+   "title": "Seasonal Classroom Resources | Winter, Christmas and Autumn Packs | The Teacher Vault",
+   "h1": "Seasonal collections",
+   "desc": "Seasonal classroom resources grouped by time of year: winter indoor activities, Christmas plays and packs, and autumn activities. Every pack is available all year.",
+   "intro": [
+    "Our seasonal resources grouped by time of year. Everything stays available all year, so you can plan ahead; the packs most useful right now are listed first."
+   ],
+   "productGroups": [
+    {
+     "title": "Winter",
+     "note": "Cold and wet days, January to March.",
+     "ids": [
+      "cold-day-indoor-activity-pack"
+     ]
+    },
+    {
+     "title": "Christmas",
+     "note": "Plays, reading, maths and planning for the autumn term.",
+     "ids": [
+      "play-the-busy-inn",
+      "play-a-christmas-carol",
+      "ks1-christmas-reading-comprehension",
+      "ks2-christmas-spag-mini-tests",
+      "ks2-christmas-maths-mysteries",
+      "christmas-countdown-planner-2026"
+     ]
+    },
+    {
+     "title": "Autumn",
+     "note": "Activities for the autumn term.",
+     "ids": [
+      "thanksgiving-kids-table-pack"
+     ]
+    }
+   ],
+   "free": [],
+   "freeMore": [
+    "All free printables",
+    "/free-resources"
+   ],
+   "image": "/images/products/cold-day-indoor-activity-pack/cover.webp"
+  }
+ ],
+ "us": [
+  {
+   "id": "grade-3-5-science",
+   "url": "/us/resources/grade-3-5-science",
+   "label": "grades 3–5 science",
+   "title": "Grade 3–5 Science Resources | Illustrated NGSS Diagrams | The Teacher Vault USA",
+   "h1": "Grade 3–5 science resources",
+   "desc": "Illustrated science diagram sets for grades 3–5: Earth and space, life science and physical science, with a free sample of each set.",
+   "intro": [
+    "Illustrated science diagram sets for grades 3–5, covering Earth and space science, life science and physical science. Buy a single set or save with the collection of all three.",
+    "Each set has a free sample PDF so you can check the pages before you buy."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundle",
+     "ids": [
+      "grades-3-5-illustrated-science-collection"
+     ]
+    },
+    {
+     "title": "Diagram sets",
+     "ids": [
+      "grades-3-5-earth-space-science-diagrams",
+      "grades-3-5-life-science-diagrams",
+      "grades-3-5-physical-science-diagrams"
+     ]
+    }
+   ],
+   "free": [],
+   "freeMore": [
+    "All free grades 3–5 printables",
+    "/us/printables/grades-3-5"
+   ],
+   "image": "/images/products/grades-3-5-illustrated-science-collection/bundle.webp"
+  },
+  {
+   "id": "elementary-math",
+   "url": "/us/resources/elementary-math",
+   "label": "elementary math",
+   "title": "Elementary Math Worksheets | Money, Fractions & Multiplication | The Teacher Vault USA",
+   "h1": "Elementary math resources",
+   "desc": "Printable elementary math worksheets for grades 2–5: money word problems, fractions, multiplication facts and winter review, plus free math printables.",
+   "intro": [
+    "Printable math practice for grades 2–5, from counting coins and bills to fractions and multiplication facts. Start with the free printables, or save with the Elementary Math Practice Collection."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundle",
+     "ids": [
+      "elementary-math-practice-collection"
+     ]
+    },
+    {
+     "title": "Paid resources",
+     "ids": [
+      "grade-2-money-word-problems",
+      "grade-3-fractions-worksheets",
+      "screen-free-multiplication-facts-pack",
+      "grade-3-winter-math-review"
+     ]
+    }
+   ],
+   "free": [
+    [
+     "Addition and Subtraction (grades 1–2)",
+     "/downloads/us-printables/G1-2-Addition-Subtraction.pdf"
+    ],
+    [
+     "Time and Money (grades 1–2)",
+     "/downloads/us-printables/G1-2-Time-and-Money.pdf"
+    ],
+    [
+     "Arithmetic: Four Operations (grades 3–5)",
+     "/downloads/us-printables/G3-5-Arithmetic.pdf"
+    ],
+    [
+     "Multiplication Facts to 12 × 12 (grades 3–5)",
+     "/downloads/us-printables/G3-5-Multiplication-Facts.pdf"
+    ],
+    [
+     "Fractions (grades 3–5)",
+     "/downloads/us-printables/G3-5-Fractions.pdf"
+    ]
+   ],
+   "freeMore": [
+    "All free grades 3–5 printables",
+    "/us/printables/grades-3-5"
+   ],
+   "image": "/images/products/elementary-math-practice-collection/bundle.webp"
+  },
+  {
+   "id": "school-plays",
+   "url": "/us/resources/school-plays",
+   "label": "school plays",
+   "altUrl": "/resources/primary-school-plays",
+   "title": "Elementary School Plays | Scripts for Pre-K to Grade 6 | The Teacher Vault USA",
+   "h1": "Elementary school plays",
+   "desc": "Original and retold school play scripts for Pre-K to grade 6, with songs to public-domain tunes and a performance license. Free sample of every script.",
+   "intro": [
+    "Play scripts for school performances, assemblies and end-of-year shows. Every play has a free sample so you can read the opening before you buy, and the bundle of all five original plays saves money if you are planning ahead."
+   ],
+   "productGroups": [
+    {
+     "title": "Bundle",
+     "ids": [
+      "original-plays-bundle-us"
+     ]
+    },
+    {
+     "title": "Play scripts",
+     "ids": [
+      "play-the-odd-sock",
+      "play-run-run-gingerbread-man",
+      "play-jack-and-the-beanstalk",
+      "play-the-moon-who-was-scared-of-the-dark",
+      "play-the-busy-inn",
+      "play-trash-day-rebellion",
+      "play-lost-and-found",
+      "play-the-pied-piper-of-hamelin",
+      "play-unit-7-wants-a-birthday",
+      "play-a-christmas-carol"
+     ]
+    }
+   ],
+   "free": [],
+   "freeMore": [
+    "School plays overview",
+    "/us/school-plays"
+   ],
+   "image": "/images/products/original-plays-bundle-us/bundle.webp"
+  },
+  {
+   "id": "seasonal",
+   "url": "/us/resources/seasonal",
+   "label": "seasonal collections",
+   "altUrl": "/resources/seasonal",
+   "seasonal": true,
+   "title": "Seasonal Classroom Resources | Winter, 100th Day & February Holidays | The Teacher Vault USA",
+   "h1": "Seasonal collections",
+   "desc": "Seasonal classroom resources by time of year: winter, MLK Day, the 100th day of school, Groundhog Day, Black History Month, Presidents' Day, Thanksgiving and Christmas.",
+   "intro": [
+    "Our seasonal resources grouped by time of year. Everything stays available all year, so you can plan ahead; the packs most useful right now are listed first."
+   ],
+   "productGroups": [
+    {
+     "title": "Winter",
+     "note": "January and February.",
+     "ids": [
+      "grade-2-winter-break-packet",
+      "grade-2-winter-fluency-passages",
+      "grade-3-winter-math-review",
+      "snow-day-indoor-activity-pack",
+      "mlk-reading-passages-grades-2-3",
+      "100th-day-of-school-grade-2"
+     ]
+    },
+    {
+     "title": "February",
+     "note": "Groundhog Day, Black History Month and Presidents' Day.",
+     "ids": [
+      "groundhog-day-reading-grade-2",
+      "black-history-month-reading-grades-2-3",
+      "presidents-day-reading-grade-2"
+     ]
+    },
+    {
+     "title": "Thanksgiving and Christmas",
+     "note": "Fall activities, plays and planning.",
+     "ids": [
+      "thanksgiving-kids-table-pack",
+      "play-the-busy-inn",
+      "play-a-christmas-carol",
+      "christmas-countdown-planner-2026"
+     ]
+    }
+   ],
+   "free": [],
+   "freeMore": [
+    "All free resources",
+    "/us/free-resources"
+   ],
+   "image": "/images/products/snow-day-indoor-activity-pack/cover.webp"
+  }
+ ]
+}

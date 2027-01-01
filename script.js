@@ -490,6 +490,7 @@ function renderFooter() {
             '<li><a href="/us/apps">All Resources</a></li>' +
             '<li><a href="/us/pricing">Store</a></li>' +
             '<li><a href="/us/school-plays">School Plays</a></li>' +
+            '<li><a href="/us/resources">Resources by Topic</a></li>' +
             '<li><a href="/us/free-resources">Free Resources</a></li>' +
             '<li><a href="/us/news">Education News</a></li>' +
           '</ul>' :
@@ -503,6 +504,7 @@ function renderFooter() {
             '<li><a href="/quick-notes">Quick Notes</a></li>' +
             '<li><a href="/guides">Guides</a></li>' +
             '<li><a href="/school-plays">School Plays</a></li>' +
+            '<li><a href="/resources">Resources by Topic</a></li>' +
             '<li><a href="/printables">Printables</a></li>' +
             '<li><a href="/apps?tier=free">Free Apps</a></li>' +
             '<li><a href="/apps?tier=pro">Pro Apps</a></li>' +
@@ -738,13 +740,13 @@ const PRO_TOOLS = [
     adds: "A scheme-of-work style overview across several lessons, templates saved and organised by topic, and more detailed timing and activity controls for planning a full term." },
   { title: "Mark My Class Pro", details: "/mark-my-class", freeLabel: "Mark My Class (free)", price: "£4.99", url: "https://teachervault.gumroad.com/l/zsinxk",
     adds: "Deeper analysis of pupils' assessment marks, so you can spot class-wide misconceptions and set reteach priorities." },
-  { title: "Feedback Fixer Pro", details: "/feedback-fixer", freeLabel: "Feedback Fixer (free)", price: "£2.99", url: "https://teachervault.gumroad.com/l/pbbamu",
+  { title: "Feedback Fixer Pro", details: "/feedback-fixer", freeLabel: "Feedback Fixer (free)", price: "£3.32", url: "https://teachervault.gumroad.com/l/pbbamu",
     adds: "A Class Manager with saved pupil profiles, batch feedback for a whole class, 8 more subjects, SEND, EAL and high attainer support, more feedback formats and printable class sheets." },
-  { title: "Rubric Generator Pro", details: "/rubric-generator", freeLabel: "Rubric Generator (free)", price: "£2.99", url: "https://teachervault.gumroad.com/l/ykorjw",
+  { title: "Rubric Generator Pro", details: "/rubric-generator", freeLabel: "Rubric Generator (free)", price: "£3.32", url: "https://teachervault.gumroad.com/l/ykorjw",
     adds: "Up to 8 fully editable criteria, custom grade labels, weightings for each criterion, CSV export and saved rubrics you can reload next time." },
-  { title: "Task Twist Pro", details: "/app.html?id=task-twist-pro", freeLabel: "Task Twist (free)", price: "£2.99", url: "https://teachervault.gumroad.com/l/pvrqxu",
+  { title: "Task Twist Pro", details: "/app.html?id=task-twist-pro", freeLabel: "Task Twist (free)", price: "£3.32", url: "https://teachervault.gumroad.com/l/pvrqxu",
     adds: "Six differentiation levels, SEND, EAL and greater depth profiles, individual pupil versions, a class differentiation planner, editable success criteria and questioning prompts, printable task cards, a classroom display mode and saved tasks." },
-  { title: "KS3 Maths Gap Finder", details: "/ks3-maths-gap-finder", detailsLabel: "See what's inside", addsLabel: "What's inside:", price: "£2.99", url: "https://teachervault.gumroad.com/l/rmbpi",
+  { title: "KS3 Maths Gap Finder", details: "/ks3-maths-gap-finder", detailsLabel: "See what's inside", addsLabel: "What's inside:", price: "£3.32", url: "https://teachervault.gumroad.com/l/rmbpi",
     adds: "Four printable 10–15 minute start-of-topic checks for Years 7–9 (Number, Algebra, Geometry & Measures, Statistics & Probability), answer keys showing the misconception behind common wrong answers, a class tracker and pupil self-assessment strips." }
 ];
 

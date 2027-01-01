@@ -2777,3 +2777,49 @@ body > .lightbox, .lightbox { position: fixed; inset: 0; z-index: 100050; displa
   .site-footer a { display: inline-block; padding: 8px 0; }
   .tv-cookie-settings { min-height: 40px; padding: 8px 10px; }
 }
+
+/* ---- Phase 2b: bundles, landing pages, free/paid labels ---- */
+.pp-bundle-save { margin: 18px 0; padding: 16px 18px; border-radius: 14px; background: var(--cream); color: var(--ink); border: 2px solid var(--gold); }
+.pp-bundle-save h2 { font-size: 1.15rem; margin: 0 0 6px; color: var(--ink); }
+.pp-bundle-save p, .pp-bundle-save ul { margin: 0 0 6px; }
+section .pp-bundle-save p, section .pp-bundle-save li, .paper-section .pp-bundle-save p { color: var(--ink); }
+.lp-free p, .paper-section .lp-free p { color: var(--ink-soft); }
+.pp-bundle-save ul { padding-left: 1.1em; }
+.pp-bundle-save li { margin: 4px 0; line-height: 1.45; }
+.pp-bundle-save a, .pp-bundle-table a, .lp-free a, .lp-more a { color: var(--board-green); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.catalogue-extras .pp-bundle-save { max-width: 760px; }
+.pp-bundle-line { margin: -4px 0 12px; font-weight: 700; color: var(--free-text); }
+.pp-table-wrap { overflow-x: auto; margin: 8px 0 24px; border-radius: 12px; }
+.pp-bundle-table { width: 100%; border-collapse: collapse; background: var(--paper); color: var(--ink); font-size: 0.98rem; }
+.pp-bundle-table th, .pp-bundle-table td { padding: 10px 14px; border-bottom: 1px solid var(--cream-dark); text-align: left; vertical-align: top; }
+.pp-bundle-table td { text-align: right; white-space: nowrap; font-weight: 700; }
+.pp-bundle-table thead th { background: var(--cream-dark); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.pp-bundle-table thead th:last-child { text-align: right; }
+.pp-bundle-table tfoot th { font-weight: 700; }
+.pp-bundle-saving th, .pp-bundle-saving td { color: var(--free-text); background: var(--free-bg); font-size: 1.05rem; }
+.pp-bundle-note { display: block; font-weight: 400; font-size: 0.9rem; color: var(--ink-soft); margin-top: 3px; }
+.pp-thumbs--bundle .pp-thumb img { object-fit: contain; background: var(--paper); }
+.pp-topics { margin: 18px 0 0; font-weight: 600; }
+.pp-topics a { text-decoration: underline; text-underline-offset: 3px; }
+.fp-label { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; line-height: 1.5; vertical-align: middle; }
+.fp-label--free { background: var(--free-bg); color: var(--free-text); }
+.fp-label--paid { background: var(--pro-bg); color: var(--pro-text); }
+.shop-card__body .fp-label { margin-bottom: 6px; margin-right: 6px; }
+.lp-hero h1 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin: 8px 0 12px; }
+.lp-hero .lede { max-width: 70ch; }
+.lp-key { margin-top: 14px; font-size: 0.95rem; }
+.lp-group { margin: 0 0 36px; }
+.lp-group h2, .lp-free h2, .lp-more h2 { margin: 0 0 8px; }
+.lp-note { margin: 0 0 14px; color: var(--ink-soft); }
+.lp-free { margin: 0 0 36px; padding: 20px; border-radius: 16px; background: var(--paper); color: var(--ink); border: 1px solid var(--cream-dark); }
+.lp-free-list { list-style: none; padding: 0; margin: 10px 0 14px; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.lp-free-list li { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; min-height: 44px; padding: 6px 0; }
+.lp-fmt { color: var(--ink-soft); font-size: 0.85rem; }
+.lp-more ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 18px; }
+.lp-more li a { display: inline-block; padding: 10px 0; }
+.lp-hub { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.lp-hub-card a { display: flex; gap: 14px; align-items: center; padding: 14px; border-radius: 14px; background: var(--paper); color: var(--ink); text-decoration: none; border: 1px solid var(--cream-dark); height: 100%; }
+.lp-hub-card a:hover, .lp-hub-card a:focus-visible { border-color: var(--gold); box-shadow: var(--shadow-card); }
+.lp-hub-card img { width: 96px; height: 96px; object-fit: cover; border-radius: 10px; flex: none; }
+.lp-hub-card strong { display: block; font-size: 1.1rem; margin-bottom: 4px; }
+.lp-hub-card span span { display: block; font-size: 0.92rem; color: var(--ink-soft); }
