@@ -1,0 +1,1438 @@
+{
+ "generated": "2027-01-01",
+ "results": [
+  {
+   "region": "uk",
+   "id": "ks2-science-diagrams-rocks-earth-space",
+   "title": "KS2 Science Illustrated Diagrams: Rocks, Earth & Space",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (105 references)",
+    "spelling (files)",
+    "levels (challenge, hot)",
+    "readability (Flesch-Kincaid 9.0, target about grade 5)",
+    "labels (labelling sheets with keys)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y3-animals-including-humans-toolkit",
+   "title": "Year 3 Animals, Including Humans Toolkit",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 7.8 (whole PDF incl. teacher notes) is well above the target (about grade 2); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (80 references)",
+    "spelling (files)",
+    "levels (core, stretch, support)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y3-light-toolkit",
+   "title": "Year 3 Light Toolkit",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 6.9 (whole PDF incl. teacher notes) is well above the target (about grade 2); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (85 references)",
+    "spelling (files)",
+    "levels (core, extension, hot, stretch, support)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y4-states-of-matter-toolkit",
+   "title": "Year 4 States of Matter Toolkit",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 8.1 (whole PDF incl. teacher notes) is well above the target (about grade 3); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (79 references)",
+    "spelling (files)",
+    "levels (core, hot, stretch, support)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y5-earth-and-space-toolkit",
+   "title": "Year 5 Earth & Space Toolkit",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (79 references)",
+    "spelling (files)",
+    "levels (core, hot, stretch, support)",
+    "readability (Flesch-Kincaid 7.3, target about grade 4)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y6-classifying-living-things-toolkit",
+   "title": "Year 6 Classifying Living Things Toolkit",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (79 references)",
+    "spelling (files)",
+    "levels (core, hot, stretch, support)",
+    "readability (Flesch-Kincaid 8.6, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y6-evolution-inheritance-toolkit",
+   "title": "Year 6 Evolution & Inheritance Toolkit",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 9.2 (whole PDF incl. teacher notes) is well above the target (about grade 5); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (80 references)",
+    "spelling (files)",
+    "levels (challenge, core, hot, stretch, support)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "upper-ks2-grammar-toolkit",
+   "title": "Upper KS2 Grammar Toolkit",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (137 references)",
+    "spelling (files)",
+    "levels (challenge, core, hot, stretch, support)",
+    "readability (Flesch-Kincaid 6.5, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "ks2-punctuation-toolkit",
+   "title": "KS2 Punctuation Toolkit",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (96 references)",
+    "spelling (files)",
+    "levels (core, stretch, support)",
+    "readability (Flesch-Kincaid 6.4, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "ks2-christmas-spag-mini-tests",
+   "title": "KS2 Christmas SPaG Mini-Tests",
+   "result": "needs human review",
+   "flags": [
+    "spelling (files): US spellings in a UK resource: apologize×1"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (183 references)",
+    "levels (challenge, hot, mild, support)",
+    "readability (Flesch-Kincaid 4.1, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "ks2-christmas-maths-mysteries",
+   "title": "KS2 Christmas Maths Mysteries",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (175 references)",
+    "spelling (files)",
+    "levels (challenge, extension, hot)",
+    "readability (Flesch-Kincaid 7.2, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "ks1-christmas-reading-comprehension",
+   "title": "KS1 Christmas & Winter Reading Comprehension",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (141 references)",
+    "spelling (files)",
+    "levels (hot, support)",
+    "readability (Flesch-Kincaid 5.4, target about grade 1)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y1-phonics-screening-check-toolkit",
+   "title": "Year 1 Phonics Screening Check Toolkit",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (23 references)",
+    "spelling (files)",
+    "levels (hot, support)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": [
+    "readability: not measurable (the text is mostly lists, tables or labels)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "y1-weekly-spellings",
+   "title": "Year 1 Weekly Spellings & Tests",
+   "result": "needs human review",
+   "flags": [
+    "levels: no differentiation levels found (e.g. Support / Core / Stretch)",
+    "readability: Flesch-Kincaid grade 6.7 (pupil book) is well above the target (about grade 0); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (212 references)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y2-weekly-spellings",
+   "title": "Year 2 Weekly Spellings & Tests",
+   "result": "needs human review",
+   "flags": [
+    "levels: no differentiation levels found (e.g. Support / Core / Stretch)",
+    "readability: Flesch-Kincaid grade 7.1 (pupil book) is well above the target (about grade 1); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (214 references)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y2-reading-practice-papers",
+   "title": "Year 2 Reading Practice Papers",
+   "result": "needs human review",
+   "flags": [
+    "levels: no differentiation levels found (e.g. Support / Core / Stretch)"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (62 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.1, target about grade 1)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "y2-arithmetic-practice-papers",
+   "title": "Year 2 Arithmetic Practice Papers",
+   "result": "needs human review",
+   "flags": [
+    "levels: no differentiation levels found (e.g. Support / Core / Stretch)"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (67 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 6.0, target about grade 1)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "screen-free-times-tables-pack",
+   "title": "Screen-Free Times Tables Pack",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (12 references)",
+    "spelling (files)",
+    "levels (challenge, core, stretch)",
+    "readability (Flesch-Kincaid 5.6, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "ks3-maths-gap-finder",
+   "title": "KS3 Maths Gap Finder",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (20 references)",
+    "spelling (files)",
+    "levels (extension, support)",
+    "readability (Flesch-Kincaid 7.6, target about grade 8)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "christmas-countdown-planner-2026",
+   "title": "6-Week Christmas Countdown Planner 2026",
+   "result": "needs human review",
+   "flags": [
+    "answers: no answer key or mark scheme found in the PDF text",
+    "curriculum: no curriculum references found in the PDF text",
+    "levels: no differentiation levels found (e.g. Support / Core / Stretch)"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": [
+    "readability: not measurable (the text is mostly lists, tables or labels)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "cold-day-indoor-activity-pack",
+   "title": "Cold Day Indoor Activity Pack",
+   "result": "needs human review",
+   "flags": [
+    "curriculum: no curriculum references found in the PDF text",
+    "readability: Flesch-Kincaid grade 10.6 (whole PDF incl. teacher notes) is well above the target (about grade 5); check pupil-facing text",
+    "print: text within 5 mm of the page edge on Cold-Day-Indoor-Activity-Pack.pdf p.2,3,4,5,6,7"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "spelling (files)",
+    "levels (hot, stretch)",
+    "print (paper size A4)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "thanksgiving-kids-table-pack",
+   "title": "Thanksgiving Kids’ Table Activity Pack",
+   "result": "needs human review",
+   "flags": [
+    "curriculum: no curriculum references found in the PDF text",
+    "readability: Flesch-Kincaid grade 12.9 (whole PDF incl. teacher notes) is well above the target (about grade 5); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "spelling (files)",
+    "levels (challenge, hot)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "report-writer-pro",
+   "title": "Report Writer Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "lesson-planner-pro",
+   "title": "Lesson Planner Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "mark-my-class-pro",
+   "title": "Mark My Class Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "feedback-fixer-pro",
+   "title": "Feedback Fixer Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "rubric-generator-pro",
+   "title": "Rubric Generator Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "task-twist-pro",
+   "title": "Task Twist Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "play-a-christmas-carol",
+   "title": "A Christmas Carol (School Play)",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (7 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 6.3, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-bin-day-rebellion",
+   "title": "Bin Day Rebellion! (School Play)",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (9 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.9, target about grade 2)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-jack-and-the-beanstalk",
+   "title": "Jack and the Beanstalk (School Play)",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (14 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.6, target about grade 2)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-lost-property",
+   "title": "Lost Property (School Play)",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (30 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 6.6, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-run-run-gingerbread-man",
+   "title": "Run, Run, Gingerbread Man (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 6.8 (whole PDF incl. teacher notes) is well above the target (about grade 0); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (6 references)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-the-busy-inn",
+   "title": "The Busy Inn (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 7.1 (whole PDF incl. teacher notes) is well above the target (about grade 1); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (13 references)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-the-moon-who-was-scared-of-the-dark",
+   "title": "The Moon Who Was Scared of the Dark (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 6.7 (whole PDF incl. teacher notes) is well above the target (about grade 1); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (10 references)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-the-odd-sock",
+   "title": "The Odd Sock (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 6.1 (whole PDF incl. teacher notes) is well above the target (about grade 0); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (7 references)",
+    "spelling (files)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-the-pied-piper-of-hamelin",
+   "title": "The Pied Piper of Hamelin (School Play)",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (8 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 6.6, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "play-unit-7-wants-a-birthday",
+   "title": "Unit 7 Wants a Birthday (School Play)",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (6 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 6.1, target about grade 5)",
+    "print (paper size A4)",
+    "print (margins at least 5 mm on sampled pages)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "uk",
+   "id": "original-plays-bundle",
+   "title": "All 5 Original School Plays Bundle",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "primary-english-literacy-collection",
+   "title": "Primary English and Literacy Collection: Grammar, Punctuation, Phonics, Spellings and Reading",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "ks1-phonics-reading-collection",
+   "title": "KS1 Phonics and Reading Collection: Phonics Check, Spellings and Reading Papers",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "uk",
+   "id": "teacher-productivity-pro-bundle",
+   "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "grades-3-5-earth-space-science-diagrams",
+   "title": "Grades 3–5 Earth & Space Science Illustrated Diagrams",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 9.8 (whole PDF incl. teacher notes) is well above the target (about grade 5); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (76 references)",
+    "spelling (files)",
+    "levels (challenge, hot, support)",
+    "labels (labelling sheets with keys)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grades-3-5-life-science-diagrams",
+   "title": "Grades 3–5 Life Science Illustrated Diagrams",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 9.3 (whole PDF incl. teacher notes) is well above the target (about grade 5); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (79 references)",
+    "spelling (files)",
+    "levels (challenge, hot, support)",
+    "labels (labelling sheets with keys)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grades-3-5-physical-science-diagrams",
+   "title": "Grades 3–5 Physical Science Illustrated Diagrams",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 9.5 (whole PDF incl. teacher notes) is well above the target (about grade 5); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (99 references)",
+    "spelling (files)",
+    "levels (challenge, hot, support)",
+    "labels (labelling sheets with keys)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grades-4-5-grammar-toolkit",
+   "title": "Grades 4–5 Grammar Toolkit",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grades-3-5-punctuation-toolkit",
+   "title": "Grades 3–5 Punctuation Toolkit",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grade-3-fractions-worksheets",
+   "title": "3rd Grade Fractions Worksheets",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (149 references)",
+    "spelling (files)",
+    "levels (challenge, core, stretch, support)",
+    "readability (Flesch-Kincaid 6.8, target about grade 3)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grade-2-money-word-problems",
+   "title": "2nd Grade Money Worksheets",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (189 references)",
+    "spelling (files)",
+    "levels (challenge, core, stretch, support)",
+    "readability (Flesch-Kincaid 5.5, target about grade 2)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grade-3-winter-math-review",
+   "title": "3rd Grade Winter Math Review & Mid-Year Check",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (25 references)",
+    "spelling (files)",
+    "levels (challenge, core, support)",
+    "readability (Flesch-Kincaid 6.5, target about grade 3)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grade-2-winter-break-packet",
+   "title": "2nd Grade Winter Break Packet",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (157 references)",
+    "spelling (files)",
+    "levels (core, hot)",
+    "readability (Flesch-Kincaid 5.5, target about grade 2)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grade-2-winter-fluency-passages",
+   "title": "2nd Grade Winter Fluency & Comprehension Passages",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (8 references)",
+    "spelling (files)",
+    "levels (core, hot, support)",
+    "readability (Flesch-Kincaid 4.4, target about grade 2)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "mlk-reading-passages-grades-2-3",
+   "title": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 7.3 (whole PDF incl. teacher notes) is well above the target (about grade 3); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (6 references)",
+    "spelling (files)",
+    "levels (core, support)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "black-history-month-reading-grades-2-3",
+   "title": "Black History Month Reading Comprehension for 2nd and 3rd Grade",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 8.8 (whole PDF incl. teacher notes) is well above the target (about grade 3); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (7 references)",
+    "spelling (files)",
+    "levels (challenge, core, support)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "presidents-day-reading-grade-2",
+   "title": "Presidents’ Day Reading Comprehension for 2nd Grade",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 7.7 (whole PDF incl. teacher notes) is well above the target (about grade 2); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (13 references)",
+    "spelling (files)",
+    "levels (challenge, core, stretch, support)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "groundhog-day-reading-grade-2",
+   "title": "Groundhog Day Reading Comprehension for 2nd Grade",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 6.7 (whole PDF incl. teacher notes) is well above the target (about grade 2); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (10 references)",
+    "spelling (files)",
+    "levels (core, stretch, support)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "100th-day-of-school-grade-2",
+   "title": "100th Day of School Math & Literacy Pack for 2nd Grade",
+   "result": "needs human review",
+   "flags": [
+    "readability: Flesch-Kincaid grade 6.5 (whole PDF incl. teacher notes) is well above the target (about grade 2); check pupil-facing text"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "answers (answer key / mark scheme present)",
+    "curriculum (34 references)",
+    "spelling (files)",
+    "levels (challenge, core, support)",
+    "print (paper size Letter)",
+    "print (margins at least 5 mm on sampled pages)",
+    "print (low-ink files match the colour files)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "screen-free-multiplication-facts-pack",
+   "title": "Screen-Free Multiplication Facts Pack",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "grades-6-8-math-gap-finder",
+   "title": "Grades 6–8 Math Gap Finder",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "snow-day-indoor-activity-pack",
+   "title": "Snow Day Indoor Activity Pack",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "thanksgiving-kids-table-pack",
+   "title": "Thanksgiving Kids’ Table Activity Pack",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "christmas-countdown-planner-2026",
+   "title": "Christmas Countdown Planner 2026",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "report-writer-pro",
+   "title": "Report Writer Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "lesson-planner-pro",
+   "title": "Lesson Planner Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "mark-my-class-pro",
+   "title": "Mark My Class Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "feedback-fixer-pro",
+   "title": "Feedback Fixer Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "rubric-generator-pro",
+   "title": "Rubric Generator Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "task-twist-pro",
+   "title": "Task Twist Pro",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "app: only page-copy checks apply (no printable PDF)"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "play-a-christmas-carol",
+   "title": "A Christmas Carol (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-jack-and-the-beanstalk",
+   "title": "Jack and the Beanstalk (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-lost-and-found",
+   "title": "Lost and Found (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "print: text within 5 mm of the page edge on lost-and-found-us.pdf p.1,2,3,4,5,6"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (2 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.3, target about grade 5)",
+    "print (paper size Letter)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-run-run-gingerbread-man",
+   "title": "Run, Run, Gingerbread Man (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-the-busy-inn",
+   "title": "The Busy Inn (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-the-moon-who-was-scared-of-the-dark",
+   "title": "The Moon Who Was Scared of the Dark (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "print: text within 5 mm of the page edge on the-moon-who-was-scared-of-the-dark-us.pdf p.1,2,3,4,5,6"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (4 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.4, target about grade 2)",
+    "print (paper size Letter)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-the-odd-sock",
+   "title": "The Odd Sock (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "print: text within 5 mm of the page edge on the-odd-sock-us.pdf p.1,2,3,4,5,6"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (2 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.7, target about grade 1)",
+    "print (paper size Letter)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-the-pied-piper-of-hamelin",
+   "title": "The Pied Piper of Hamelin (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "files: product files not available on this machine, so file checks could not run"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-trash-day-rebellion",
+   "title": "Trash Day Rebellion! (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "print: text within 5 mm of the page edge on trash-day-rebellion-us.pdf p.1,2,3,4,5,6"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (3 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.1, target about grade 3)",
+    "print (paper size Letter)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "play-unit-7-wants-a-birthday",
+   "title": "Unit 7 Wants a Birthday (School Play)",
+   "result": "needs human review",
+   "flags": [
+    "print: text within 5 mm of the page edge on unit-7-wants-a-birthday-us.pdf p.1,2,3,4,5,6"
+   ],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)",
+    "curriculum (2 references)",
+    "spelling (files)",
+    "readability (Flesch-Kincaid 5.6, target about grade 5)",
+    "print (paper size Letter)"
+   ],
+   "notes": []
+  },
+  {
+   "region": "us",
+   "id": "original-plays-bundle-us",
+   "title": "All 5 Original School Plays Bundle",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "grades-3-5-illustrated-science-collection",
+   "title": "Grades 3–5 Illustrated Science Collection: Earth & Space, Life and Physical Science",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "elementary-math-practice-collection",
+   "title": "Elementary Math Practice Collection: 2nd Grade Money, 3rd Grade Fractions and Multiplication Facts",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  },
+  {
+   "region": "us",
+   "id": "teacher-productivity-pro-bundle-us",
+   "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+   "result": "automated checks passed",
+   "flags": [],
+   "passed": [
+    "spelling (product page)",
+    "artwork (alt text, no hand-made claims)"
+   ],
+   "notes": [
+    "bundle: checked through its individual products"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,635 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "The Teacher Vault USA — new resources",
+ "home_page_url": "https://theteachervault.com/us",
+ "feed_url": "https://theteachervault.com/us/feed.json",
+ "language": "en-US",
+ "items": [
+  {
+   "id": "https://theteachervault.com/us/teacher-productivity-pro-bundle",
+   "url": "https://theteachervault.com/us/teacher-productivity-pro-bundle",
+   "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+   "summary": "Five offline teacher apps (US edition) in one download: Report Writer Pro, Mark My Class Pro, Feedback Fixer Pro, Rubric Generator Pro and Task Twist Pro.",
+   "image": "https://theteachervault.com/images/products/teacher-productivity-pro-bundle-us/bundle.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "bundles",
+    "productivity"
+   ],
+   "_price": {
+    "amount": "16.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-3-5-physical-science-diagrams",
+   "url": "https://theteachervault.com/us/grades-3-5-physical-science-diagrams",
+   "title": "Grades 3–5 Physical Science Illustrated Diagrams",
+   "summary": "Nine watercolor-style physical science diagrams for grades 3–5 (NGSS): forces, magnets, energy, waves, light, matter and gravity, with labeling sheets, keys, posters and a low-ink PDF.",
+   "image": "https://theteachervault.com/images/us-products/grades-3-5-physical-science-diagrams.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "illustrated",
+    "science"
+   ],
+   "_price": {
+    "amount": "14.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-3-5-illustrated-science-collection",
+   "url": "https://theteachervault.com/us/grades-3-5-illustrated-science-collection",
+   "title": "Grades 3–5 Illustrated Science Collection: Earth & Space, Life and Physical Science",
+   "summary": "All three Grades 3–5 illustrated science diagram sets (Earth & Space, Life and Physical Science), with labeling sheets, answer keys, posters and NGSS connections.",
+   "image": "https://theteachervault.com/images/products/grades-3-5-illustrated-science-collection/bundle.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "bundles",
+    "illustrated",
+    "science"
+   ],
+   "_price": {
+    "amount": "31.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/elementary-math-practice-collection",
+   "url": "https://theteachervault.com/us/elementary-math-practice-collection",
+   "title": "Elementary Math Practice Collection: 2nd Grade Money, 3rd Grade Fractions and Multiplication Facts",
+   "summary": "Three elementary math printables: 2nd Grade Money Worksheets, 3rd Grade Fractions Worksheets and the Screen-Free Multiplication Facts Pack.",
+   "image": "https://theteachervault.com/images/products/elementary-math-practice-collection/bundle.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "bundles",
+    "maths"
+   ],
+   "_price": {
+    "amount": "7.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-3-5-life-science-diagrams",
+   "url": "https://theteachervault.com/us/grades-3-5-life-science-diagrams",
+   "title": "Grades 3–5 Life Science Illustrated Diagrams",
+   "summary": "Nine watercolor-style life science diagrams for grades 3–5 (NGSS): life cycles, traits, adaptations, structures, senses and food webs, with labeling sheets, keys, posters and a low-ink PDF.",
+   "image": "https://theteachervault.com/images/us-products/grades-3-5-life-science-diagrams.webp",
+   "date_published": "2026-12-30T09:00:00+00:00",
+   "tags": [
+    "illustrated",
+    "science"
+   ],
+   "_price": {
+    "amount": "14.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-3-5-earth-space-science-diagrams",
+   "url": "https://theteachervault.com/us/grades-3-5-earth-space-science-diagrams",
+   "title": "Grades 3–5 Earth & Space Science Illustrated Diagrams",
+   "summary": "Nine watercolor-style Earth and space science diagrams for grades 3–5 (NGSS): weather, hazards, rock layers, erosion, landforms, Earth’s spheres, water, stars and shadows, with labeling sheets, keys, posters and a low-ink PDF.",
+   "image": "https://theteachervault.com/images/us-products/grades-3-5-earth-space-science-diagrams.webp",
+   "date_published": "2026-12-28T09:00:00+00:00",
+   "tags": [
+    "illustrated",
+    "science"
+   ],
+   "_price": {
+    "amount": "14.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grade-2-money-word-problems",
+   "url": "https://theteachervault.com/us/grade-2-money-word-problems",
+   "title": "2nd Grade Money Worksheets",
+   "summary": "20 printable 2nd grade money worksheets (CCSS 2.MD.C.8) with Core and Stretch levels, coin and bill guides, explained answer keys and a low-ink PDF.",
+   "image": "https://theteachervault.com/images/products/grade-2-money-word-problems/cover.webp",
+   "date_published": "2026-12-25T09:00:00+00:00",
+   "tags": [
+    "maths"
+   ],
+   "_price": {
+    "amount": "2.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/black-history-month-reading-grades-2-3",
+   "url": "https://theteachervault.com/us/black-history-month-reading-grades-2-3",
+   "title": "Black History Month Reading Comprehension for 2nd and 3rd Grade",
+   "summary": "Ten fact-checked Black History Month biography passages for 2nd and 3rd grade at two reading levels, with paragraph-referenced text-evidence questions, timeline cards, informative writing, answer keys and a low-ink PDF.",
+   "image": "https://theteachervault.com/images/products/black-history-month-reading-grades-2-3/cover.webp",
+   "date_published": "2026-12-23T09:00:00+00:00",
+   "tags": [
+    "english",
+    "history",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grade-3-fractions-worksheets",
+   "url": "https://theteachervault.com/us/grade-3-fractions-worksheets",
+   "title": "3rd Grade Fractions Worksheets",
+   "summary": "20 printable 3rd grade fractions worksheets (CCSS 3.NF.A.1–3) with Core and Stretch tiers, a Fraction Wall anchor chart, explained answer keys and a low-ink PDF.",
+   "image": "https://theteachervault.com/images/products/grade-3-fractions-worksheets/cover.webp",
+   "date_published": "2026-12-21T09:00:00+00:00",
+   "tags": [
+    "maths"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/presidents-day-reading-grade-2",
+   "url": "https://theteachervault.com/us/presidents-day-reading-grade-2",
+   "title": "Presidents’ Day Reading Comprehension for 2nd Grade",
+   "summary": "A no-prep 2nd grade Presidents’ Day reading pack: four original fiction and nonfiction texts at two levels, Common Core-tagged questions, paired texts, a timeline, money math, opinion writing and explained answer keys.",
+   "image": "https://theteachervault.com/images/products/presidents-day-reading-grade-2/cover.webp",
+   "date_published": "2026-12-18T09:00:00+00:00",
+   "tags": [
+    "english",
+    "history",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/groundhog-day-reading-grade-2",
+   "url": "https://theteachervault.com/us/groundhog-day-reading-grade-2",
+   "title": "Groundhog Day Reading Comprehension for 2nd Grade",
+   "summary": "A no-prep 2nd grade Groundhog Day reading pack: four original fiction and nonfiction texts at two levels, Common Core-tagged questions, paired texts, graphs of Phil’s real predictions, opinion writing and explained answer keys.",
+   "image": "https://theteachervault.com/images/products/groundhog-day-reading-grade-2/cover.webp",
+   "date_published": "2026-12-15T09:00:00+00:00",
+   "tags": [
+    "english",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/100th-day-of-school-grade-2",
+   "url": "https://theteachervault.com/us/100th-day-of-school-grade-2",
+   "title": "100th Day of School Math & Literacy Pack for 2nd Grade",
+   "summary": "A no-prep 2nd grade 100th Day of School pack: 12 two-level math pages, an original story and nonfiction text, irregular plurals, two writing pages and answer keys for everything, tagged to Common Core.",
+   "image": "https://theteachervault.com/images/products/100th-day-of-school-grade-2/cover.webp",
+   "date_published": "2026-12-14T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "english",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "4.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/mlk-reading-passages-grades-2-3",
+   "url": "https://theteachervault.com/us/mlk-reading-passages-grades-2-3",
+   "title": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages",
+   "summary": "Six fact-checked nonfiction passages about Martin Luther King Jr., each at a 2nd grade and a 3rd grade level with the same questions, plus timeline cards, opinion writing and a paragraph-referenced answer key.",
+   "image": "https://theteachervault.com/images/products/mlk-reading-passages-grades-2-3/cover.webp",
+   "date_published": "2026-12-11T09:00:00+00:00",
+   "tags": [
+    "english",
+    "history",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grade-2-winter-break-packet",
+   "url": "https://theteachervault.com/us/grade-2-winter-break-packet",
+   "title": "2nd Grade Winter Break Packet",
+   "summary": "Ten one-sheet days of 2nd grade math and reading review for winter break, plus a January Welcome-Back Check that shows which days to reuse. Common Core aligned, no holiday themes.",
+   "image": "https://theteachervault.com/images/products/grade-2-winter-break-packet/cover.webp",
+   "date_published": "2026-12-07T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "english",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "3.50",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grade-2-winter-fluency-passages",
+   "url": "https://theteachervault.com/us/grade-2-winter-fluency-passages",
+   "title": "2nd Grade Winter Fluency & Comprehension Passages",
+   "summary": "Twelve winter passages, each at two levels with the same four questions, running word counts and cold and hot read boxes. Secular winter themes, Common Core aligned.",
+   "image": "https://theteachervault.com/images/products/grade-2-winter-fluency-passages/cover.webp",
+   "date_published": "2026-12-04T09:00:00+00:00",
+   "tags": [
+    "english",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "3.50",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/task-twist-pro",
+   "url": "https://theteachervault.com/us/task-twist-pro",
+   "title": "Task Twist Pro",
+   "summary": "Turn any task into six levels of challenge in seconds, with support for every learner in your class.",
+   "image": "https://theteachervault.com/images/us-products/task-twist-pro.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "productivity",
+    "classroom"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/unit-7-wants-a-birthday",
+   "url": "https://theteachervault.com/us/school-plays/unit-7-wants-a-birthday",
+   "title": "Unit 7 Wants a Birthday (School Play)",
+   "summary": "A brand-new classroom robot takes everything literally... until a fifth-grade class teaches it what really makes someone special.",
+   "image": "https://theteachervault.com/images/products/play-unit-7-wants-a-birthday-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/trash-day-rebellion",
+   "url": "https://theteachervault.com/us/school-plays/trash-day-rebellion",
+   "title": "Trash Day Rebellion! (School Play)",
+   "summary": "Elm Street's recycling has gone on strike! A noisy, gloriously silly play about caring for our planet.",
+   "image": "https://theteachervault.com/images/products/play-trash-day-rebellion/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/the-pied-piper-of-hamelin",
+   "url": "https://theteachervault.com/us/school-plays/the-pied-piper-of-hamelin",
+   "title": "The Pied Piper of Hamelin (School Play)",
+   "summary": "A town full of rats, a Mayor full of excuses and a Piper who always keeps his word. A musical play about keeping promises.",
+   "image": "https://theteachervault.com/images/products/play-the-pied-piper-of-hamelin-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/the-odd-sock",
+   "url": "https://theteachervault.com/us/school-plays/the-odd-sock",
+   "title": "The Odd Sock (School Play)",
+   "summary": "A funny, warm-hearted play about being different. You don't have to match to be friends!",
+   "image": "https://theteachervault.com/images/products/play-the-odd-sock-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/the-moon-who-was-scared-of-the-dark",
+   "url": "https://theteachervault.com/us/school-plays/the-moon-who-was-scared-of-the-dark",
+   "title": "The Moon Who Was Scared of the Dark (School Play)",
+   "summary": "A gentle winter play about facing fears with friends, and a perfect non-religious choice for a winter concert.",
+   "image": "https://theteachervault.com/images/products/play-the-moon-who-was-scared-of-the-dark-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/the-busy-inn",
+   "url": "https://theteachervault.com/us/school-plays/the-busy-inn",
+   "title": "The Busy Inn (School Play)",
+   "summary": "The Christmas story, told by the innkeeper's family on the busiest night of the year. For Christian schools, churches and Sunday schools.",
+   "image": "https://theteachervault.com/images/products/play-the-busy-inn-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/run-run-gingerbread-man",
+   "url": "https://theteachervault.com/us/school-plays/run-run-gingerbread-man",
+   "title": "Run, Run, Gingerbread Man (School Play)",
+   "summary": "The traditional tale, retold with a big chase chant for everyone, and an optional gentler ending.",
+   "image": "https://theteachervault.com/images/products/play-run-run-gingerbread-man-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/lost-and-found",
+   "url": "https://theteachervault.com/us/school-plays/lost-and-found",
+   "title": "Lost and Found (School Play)",
+   "summary": "When the lights go out, the lost and found box comes alive, and everything in it is trying to get home.",
+   "image": "https://theteachervault.com/images/products/play-lost-and-found/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/jack-and-the-beanstalk",
+   "url": "https://theteachervault.com/us/school-plays/jack-and-the-beanstalk",
+   "title": "Jack and the Beanstalk (School Play)",
+   "summary": "Boo the villain, cheer the cow and shout \"He's behind you!\" A holiday comedy where the audience joins in.",
+   "image": "https://theteachervault.com/images/products/play-jack-and-the-beanstalk-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays/a-christmas-carol",
+   "url": "https://theteachervault.com/us/school-plays/a-christmas-carol",
+   "title": "A Christmas Carol (School Play)",
+   "summary": "Chains, spirits, carols, a graveyard at midnight and the most famous change of heart in literature, with more than 30 real Dickens quotations.",
+   "image": "https://theteachervault.com/images/products/play-a-christmas-carol-us/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/school-plays-bundle",
+   "url": "https://theteachervault.com/us/school-plays-bundle",
+   "title": "All 5 Original School Plays Bundle",
+   "summary": "All five original Teacher Vault school plays in one download: The Odd Sock, The Moon Who Was Scared of the Dark, Trash Day Rebellion!, Lost and Found and Unit 7 Wants a Birthday.",
+   "image": "https://theteachervault.com/images/products/original-plays-bundle-us/bundle.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "plays",
+    "bundles"
+   ],
+   "_price": {
+    "amount": "34.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grade-3-winter-math-review",
+   "url": "https://theteachervault.com/us/grade-3-winter-math-review",
+   "title": "3rd Grade Winter Math Review & Mid-Year Check",
+   "summary": "Check in December, review the skills each student needs, check again in January. Two mid-year checks, 8 skill pages and answer keys. Common Core aligned, no holiday theme.",
+   "image": "https://theteachervault.com/images/products/grade-3-winter-math-review/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "seasonal",
+    "revision"
+   ],
+   "_price": {
+    "amount": "2.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/thanksgiving-kids-table-pack",
+   "url": "https://theteachervault.com/us/thanksgiving-kids-table-pack",
+   "title": "Thanksgiving Kids’ Table Activity Pack",
+   "summary": "Keep the kids' table happy, busy and grateful this Thanksgiving, with no screens needed.",
+   "image": "https://theteachervault.com/images/products/thanksgiving-kids-table-pack-us/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/snow-day-indoor-activity-pack",
+   "url": "https://theteachervault.com/us/snow-day-indoor-activity-pack",
+   "title": "Snow Day Indoor Activity Pack",
+   "summary": "Snow day? Stuck inside? Turn it into a brilliant day with 12 pages of screen-free activities kids actually want to do.",
+   "image": "https://theteachervault.com/images/products/snow-day-indoor-activity-pack/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "seasonal",
+    "classroom"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/screen-free-multiplication-facts-pack",
+   "url": "https://theteachervault.com/us/screen-free-multiplication-facts-pack",
+   "title": "Screen-Free Multiplication Facts Pack",
+   "summary": "Six weeks of low-pressure multiplication facts practice for Grades 3–5, with no screens needed.",
+   "image": "https://theteachervault.com/images/products/screen-free-multiplication-facts-pack/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "maths"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/rubric-generator",
+   "url": "https://theteachervault.com/us/rubric-generator",
+   "title": "Rubric Generator Pro",
+   "summary": "Free grading rubric generator — enter an assignment brief and get a ready-to-use rubric with grading-band descriptors. Pro adds editable criteria and CSV export.",
+   "image": "https://theteachervault.com/images/us-products/rubric-generator-pro.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "productivity"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/report-writer",
+   "url": "https://theteachervault.com/us/report-writer",
+   "title": "Report Writer Pro",
+   "summary": "Free teacher report writer — turn rough notes into clear, consistent student reports in minutes. Optional Pro upgrade adds batch writing for a full class.",
+   "image": "https://theteachervault.com/images/us-products/report-writer-pro.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "productivity"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/mark-my-class",
+   "url": "https://theteachervault.com/us/mark-my-class",
+   "title": "Mark My Class Pro",
+   "summary": "Free tool to total student assessment marks and see class averages instantly. Pro adds misconception detection and reteach priorities.",
+   "image": "https://theteachervault.com/images/us-products/mark-my-class-pro.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "productivity",
+    "classroom"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/lesson-planner",
+   "url": "https://theteachervault.com/us/lesson-planner",
+   "title": "Lesson Planner Pro",
+   "summary": "A free lesson planner for teachers — structure objectives, activities and timings in minutes. Optional Pro upgrade adds scheme-of-work planning.",
+   "image": "https://theteachervault.com/images/us-products/lesson-planner-pro.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "productivity"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-6-8-math-gap-finder",
+   "url": "https://theteachervault.com/us/grades-6-8-math-gap-finder",
+   "title": "Grades 6–8 Math Gap Finder",
+   "summary": "Find the gaps before you teach the unit.",
+   "image": "https://theteachervault.com/images/products/grades-6-8-math-gap-finder/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "revision"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-4-5-grammar-toolkit",
+   "url": "https://theteachervault.com/us/grades-4-5-grammar-toolkit",
+   "title": "Grades 4–5 Grammar Toolkit",
+   "summary": "Teach every Grade 4 and 5 grammar standard. Fourteen units, three levels of practice and answers that explain why.",
+   "image": "https://theteachervault.com/images/products/grades-4-5-grammar-toolkit/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "english"
+   ],
+   "_price": {
+    "amount": "11.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/grades-3-5-punctuation-toolkit",
+   "url": "https://theteachervault.com/us/grades-3-5-punctuation-toolkit",
+   "title": "Grades 3–5 Punctuation Toolkit",
+   "summary": "Teach it, practice it, check it. Seven units of differentiated punctuation practice, with answers that explain why.",
+   "image": "https://theteachervault.com/images/products/grades-3-5-punctuation-toolkit/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "english"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/feedback-fixer",
+   "url": "https://theteachervault.com/us/feedback-fixer",
+   "title": "Feedback Fixer Pro",
+   "summary": "Free grading feedback tool for elementary teachers — a positive comment, improvement point and next step in one click. Pro adds whole-class batch grading.",
+   "image": "https://theteachervault.com/images/us-products/feedback-fixer-pro.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "productivity"
+   ],
+   "_price": {
+    "amount": "3.99",
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/us/christmas-countdown-planner-2026",
+   "url": "https://theteachervault.com/us/christmas-countdown-planner-2026",
+   "title": "Christmas Countdown Planner 2026",
+   "summary": "Thanksgiving to Christmas Eve in five calm weeks, with every date that matters in one place.",
+   "image": "https://theteachervault.com/images/products/christmas-countdown-planner-2026-us/cover.webp",
+   "date_published": "2026-11-30T09:00:00+00:00",
+   "tags": [
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "6.99",
+    "currency": "USD"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2171 @@
+{
+ "note": "Made by tools/publication.py. uid values are permanent: never edit or reuse them.",
+ "updated": "2027-01-01",
+ "records": {
+  "uk:feedback-fixer-pro": {
+   "uid": "TV-UK-0001",
+   "region": "uk",
+   "id": "feedback-fixer-pro",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769725",
+     "url": "https://www.tes.com/teaching-resource/-13769725",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/feedback-fixer",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/pbbamu",
+     "status": "live"
+    }
+   },
+   "title": "Feedback Fixer Pro",
+   "added": "2026-08-24",
+   "status": "live"
+  },
+  "uk:lesson-planner-pro": {
+   "uid": "TV-UK-0002",
+   "region": "uk",
+   "id": "lesson-planner-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-listed"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/lesson-planner",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/dxfme",
+     "status": "live"
+    }
+   },
+   "title": "Lesson Planner Pro",
+   "added": "2026-08-24",
+   "status": "live"
+  },
+  "uk:mark-my-class-pro": {
+   "uid": "TV-UK-0003",
+   "region": "uk",
+   "id": "mark-my-class-pro",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769722",
+     "url": "https://www.tes.com/teaching-resource/-13769722",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/mark-my-class",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/zsinxk",
+     "status": "live"
+    }
+   },
+   "title": "Mark My Class Pro",
+   "added": "2026-08-24",
+   "status": "live"
+  },
+  "uk:report-writer-pro": {
+   "uid": "TV-UK-0004",
+   "region": "uk",
+   "id": "report-writer-pro",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769719",
+     "url": "https://www.tes.com/teaching-resource/-13769719",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/report-writer",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ujpoaet",
+     "status": "live"
+    }
+   },
+   "title": "Report Writer Pro",
+   "added": "2026-08-24",
+   "status": "live"
+  },
+  "uk:rubric-generator-pro": {
+   "uid": "TV-UK-0005",
+   "region": "uk",
+   "id": "rubric-generator-pro",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769729",
+     "url": "https://www.tes.com/teaching-resource/-13769729",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/rubric-generator",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ykorjw",
+     "status": "live"
+    }
+   },
+   "title": "Rubric Generator Pro",
+   "added": "2026-08-24",
+   "status": "live"
+  },
+  "uk:task-twist-pro": {
+   "uid": "TV-UK-0006",
+   "region": "uk",
+   "id": "task-twist-pro",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769733",
+     "url": "https://www.tes.com/teaching-resource/-13769733",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/teacher-apps/task-twist-lite",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/pvrqxu",
+     "status": "live"
+    }
+   },
+   "title": "Task Twist Pro",
+   "added": "2026-09-01",
+   "status": "live"
+  },
+  "uk:original-plays-bundle": {
+   "uid": "TV-UK-0007",
+   "region": "uk",
+   "id": "original-plays-bundle",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769661",
+     "url": "https://www.tes.com/teaching-resource/-13769661",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays#bundle",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/pldhddf",
+     "status": "live"
+    }
+   },
+   "title": "All 5 Original School Plays Bundle",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-bin-day-rebellion": {
+   "uid": "TV-UK-0008",
+   "region": "uk",
+   "id": "play-bin-day-rebellion",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769688",
+     "url": "https://www.tes.com/teaching-resource/-13769688",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/bin-day-rebellion",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/rwcrml",
+     "status": "live"
+    }
+   },
+   "title": "Bin Day Rebellion! (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-jack-and-the-beanstalk": {
+   "uid": "TV-UK-0009",
+   "region": "uk",
+   "id": "play-jack-and-the-beanstalk",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769672",
+     "url": "https://www.tes.com/teaching-resource/-13769672",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/jack-and-the-beanstalk",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/tkajc",
+     "status": "live"
+    }
+   },
+   "title": "Jack and the Beanstalk (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-lost-property": {
+   "uid": "TV-UK-0010",
+   "region": "uk",
+   "id": "play-lost-property",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769692",
+     "url": "https://www.tes.com/teaching-resource/-13769692",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/lost-property",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/qfqui",
+     "status": "live"
+    }
+   },
+   "title": "Lost Property (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-run-run-gingerbread-man": {
+   "uid": "TV-UK-0011",
+   "region": "uk",
+   "id": "play-run-run-gingerbread-man",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769695",
+     "url": "https://www.tes.com/teaching-resource/-13769695",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/run-run-gingerbread-man",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/jfhvdp",
+     "status": "live"
+    }
+   },
+   "title": "Run, Run, Gingerbread Man (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-the-busy-inn": {
+   "uid": "TV-UK-0012",
+   "region": "uk",
+   "id": "play-the-busy-inn",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769696",
+     "url": "https://www.tes.com/teaching-resource/-13769696",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/the-busy-inn",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/jrtmgk",
+     "status": "live"
+    }
+   },
+   "title": "The Busy Inn (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-the-moon-who-was-scared-of-the-dark": {
+   "uid": "TV-UK-0013",
+   "region": "uk",
+   "id": "play-the-moon-who-was-scared-of-the-dark",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769698",
+     "url": "https://www.tes.com/teaching-resource/-13769698",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/the-moon-who-was-scared-of-the-dark",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/vzqpth",
+     "status": "live"
+    }
+   },
+   "title": "The Moon Who Was Scared of the Dark (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-the-odd-sock": {
+   "uid": "TV-UK-0014",
+   "region": "uk",
+   "id": "play-the-odd-sock",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769700",
+     "url": "https://www.tes.com/teaching-resource/-13769700",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/the-odd-sock",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/mqfwhk",
+     "status": "live"
+    }
+   },
+   "title": "The Odd Sock (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-the-pied-piper-of-hamelin": {
+   "uid": "TV-UK-0015",
+   "region": "uk",
+   "id": "play-the-pied-piper-of-hamelin",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769683",
+     "url": "https://www.tes.com/teaching-resource/-13769683",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/the-pied-piper-of-hamelin",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/wgdfr",
+     "status": "live"
+    }
+   },
+   "title": "The Pied Piper of Hamelin (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-unit-7-wants-a-birthday": {
+   "uid": "TV-UK-0016",
+   "region": "uk",
+   "id": "play-unit-7-wants-a-birthday",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769702",
+     "url": "https://www.tes.com/teaching-resource/-13769702",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/unit-7-wants-a-birthday",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/txcaya",
+     "status": "live"
+    }
+   },
+   "title": "Unit 7 Wants a Birthday (School Play)",
+   "added": "2026-10-27",
+   "status": "live"
+  },
+  "uk:play-a-christmas-carol": {
+   "uid": "TV-UK-0017",
+   "region": "uk",
+   "id": "play-a-christmas-carol",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769666",
+     "url": "https://www.tes.com/teaching-resource/-13769666",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/school-plays/a-christmas-carol",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ctmsx",
+     "status": "live"
+    }
+   },
+   "title": "A Christmas Carol (School Play)",
+   "added": "2026-10-28",
+   "status": "live"
+  },
+  "uk:ks3-maths-gap-finder": {
+   "uid": "TV-UK-0018",
+   "region": "uk",
+   "id": "ks3-maths-gap-finder",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769646",
+     "url": "https://www.tes.com/teaching-resource/-13769646",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks3-maths-gap-finder",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/rmbpi",
+     "status": "live"
+    }
+   },
+   "title": "KS3 Maths Gap Finder",
+   "added": "2026-11-02",
+   "status": "live"
+  },
+  "uk:screen-free-times-tables-pack": {
+   "uid": "TV-UK-0019",
+   "region": "uk",
+   "id": "screen-free-times-tables-pack",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769642",
+     "url": "https://www.tes.com/teaching-resource/-13769642",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/screen-free-times-tables-pack",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ugopym",
+     "status": "live"
+    }
+   },
+   "title": "Screen-Free Times Tables Pack",
+   "added": "2026-11-08",
+   "status": "live"
+  },
+  "uk:christmas-countdown-planner-2026": {
+   "uid": "TV-UK-0020",
+   "region": "uk",
+   "id": "christmas-countdown-planner-2026",
+   "platforms": {
+    "tes": {
+     "status": "not-listed"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/christmas-countdown-planner-2026",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/christmas-countdown-planner",
+     "status": "live"
+    }
+   },
+   "title": "6-Week Christmas Countdown Planner 2026",
+   "added": "2026-11-11",
+   "status": "live"
+  },
+  "uk:cold-day-indoor-activity-pack": {
+   "uid": "TV-UK-0021",
+   "region": "uk",
+   "id": "cold-day-indoor-activity-pack",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769705",
+     "url": "https://www.tes.com/teaching-resource/-13769705",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/cold-day-indoor-activity-pack",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/cold-day-activity-pack",
+     "status": "live"
+    }
+   },
+   "title": "Cold Day Indoor Activity Pack",
+   "added": "2026-11-11",
+   "status": "live"
+  },
+  "uk:ks2-punctuation-toolkit": {
+   "uid": "TV-UK-0022",
+   "region": "uk",
+   "id": "ks2-punctuation-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769625",
+     "url": "https://www.tes.com/teaching-resource/-13769625",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks2-punctuation-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ks2-punctuation-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "KS2 Punctuation Toolkit",
+   "added": "2026-11-11",
+   "status": "live"
+  },
+  "uk:thanksgiving-kids-table-pack": {
+   "uid": "TV-UK-0023",
+   "region": "uk",
+   "id": "thanksgiving-kids-table-pack",
+   "platforms": {
+    "tes": {
+     "status": "submitted",
+     "id": "13769713",
+     "url": "https://www.tes.com/teaching-resource/-13769713",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/thanksgiving-kids-table-pack",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/kids-table-thanksgiving",
+     "status": "live"
+    }
+   },
+   "title": "Thanksgiving Kids’ Table Activity Pack",
+   "added": "2026-11-11",
+   "status": "live"
+  },
+  "uk:upper-ks2-grammar-toolkit": {
+   "uid": "TV-UK-0024",
+   "region": "uk",
+   "id": "upper-ks2-grammar-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769558",
+     "url": "https://www.tes.com/teaching-resource/-13769558",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/upper-ks2-grammar-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/upper-ks2-grammar-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Upper KS2 Grammar Toolkit",
+   "added": "2026-11-12",
+   "status": "live"
+  },
+  "uk:ks2-christmas-maths-mysteries": {
+   "uid": "TV-UK-0025",
+   "region": "uk",
+   "id": "ks2-christmas-maths-mysteries",
+   "platforms": {
+    "tes": {
+     "id": "13769653",
+     "url": "https://www.tes.com/teaching-resource/-13769653",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks2-christmas-maths-mysteries",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ks2-christmas-maths-mysteries",
+     "status": "live"
+    }
+   },
+   "title": "KS2 Christmas Maths Mysteries",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y1-phonics-screening-check-toolkit": {
+   "uid": "TV-UK-0026",
+   "region": "uk",
+   "id": "y1-phonics-screening-check-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769629",
+     "url": "https://www.tes.com/teaching-resource/-13769629",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y1-phonics-screening-check-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y1-phonics-screening-check-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 1 Phonics Screening Check Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y3-animals-including-humans-toolkit": {
+   "uid": "TV-UK-0027",
+   "region": "uk",
+   "id": "y3-animals-including-humans-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769614",
+     "url": "https://www.tes.com/teaching-resource/-13769614",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y3-animals-including-humans-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y3-animals-including-humans-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 3 Animals, Including Humans Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y3-light-toolkit": {
+   "uid": "TV-UK-0028",
+   "region": "uk",
+   "id": "y3-light-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769620",
+     "url": "https://www.tes.com/teaching-resource/-13769620",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y3-light-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y3-light-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 3 Light Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y4-states-of-matter-toolkit": {
+   "uid": "TV-UK-0029",
+   "region": "uk",
+   "id": "y4-states-of-matter-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769560",
+     "url": "https://www.tes.com/teaching-resource/-13769560",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y4-states-of-matter-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://theteachervault.gumroad.com/l/y4-states-of-matter-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 4 States of Matter Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y5-earth-and-space-toolkit": {
+   "uid": "TV-UK-0030",
+   "region": "uk",
+   "id": "y5-earth-and-space-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769563",
+     "url": "https://www.tes.com/teaching-resource/-13769563",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y5-earth-and-space-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://theteachervault.gumroad.com/l/y5-earth-and-space-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 5 Earth & Space Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y6-classifying-living-things-toolkit": {
+   "uid": "TV-UK-0031",
+   "region": "uk",
+   "id": "y6-classifying-living-things-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769565",
+     "url": "https://www.tes.com/teaching-resource/-13769565",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y6-classifying-living-things-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://theteachervault.gumroad.com/l/y6-classifying-living-things-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 6 Classifying Living Things Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:y6-evolution-inheritance-toolkit": {
+   "uid": "TV-UK-0032",
+   "region": "uk",
+   "id": "y6-evolution-inheritance-toolkit",
+   "platforms": {
+    "tes": {
+     "id": "13769623",
+     "url": "https://www.tes.com/teaching-resource/-13769623",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y6-evolution-inheritance-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y6-evolution-inheritance-toolkit",
+     "status": "live"
+    }
+   },
+   "title": "Year 6 Evolution & Inheritance Toolkit",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "uk:ks1-christmas-reading-comprehension": {
+   "uid": "TV-UK-0033",
+   "region": "uk",
+   "id": "ks1-christmas-reading-comprehension",
+   "platforms": {
+    "tes": {
+     "id": "13769656",
+     "url": "https://www.tes.com/teaching-resource/-13769656",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks1-christmas-reading-comprehension",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ks1-christmas-reading-comprehension",
+     "status": "live"
+    }
+   },
+   "title": "KS1 Christmas & Winter Reading Comprehension",
+   "added": "2026-12-04",
+   "status": "live"
+  },
+  "uk:ks2-christmas-spag-mini-tests": {
+   "uid": "TV-UK-0034",
+   "region": "uk",
+   "id": "ks2-christmas-spag-mini-tests",
+   "platforms": {
+    "tes": {
+     "id": "13769650",
+     "url": "https://www.tes.com/teaching-resource/-13769650",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks2-christmas-spag-mini-tests",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ks2-christmas-spag-mini-tests",
+     "status": "live"
+    }
+   },
+   "title": "KS2 Christmas SPaG Mini-Tests",
+   "added": "2026-12-07",
+   "status": "live"
+  },
+  "uk:y2-arithmetic-practice-papers": {
+   "uid": "TV-UK-0035",
+   "region": "uk",
+   "id": "y2-arithmetic-practice-papers",
+   "platforms": {
+    "tes": {
+     "id": "13769633",
+     "url": "https://www.tes.com/teaching-resource/-13769633",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y2-arithmetic-practice-papers",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y2-arithmetic-practice-papers",
+     "status": "live"
+    }
+   },
+   "title": "Year 2 Arithmetic Practice Papers",
+   "added": "2026-12-11",
+   "status": "live"
+  },
+  "uk:y2-reading-practice-papers": {
+   "uid": "TV-UK-0036",
+   "region": "uk",
+   "id": "y2-reading-practice-papers",
+   "platforms": {
+    "tes": {
+     "id": "13769631",
+     "url": "https://www.tes.com/teaching-resource/-13769631",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "pin-image-prepared",
+     "date": "2026-12-28",
+     "note": "pin image in teachervault-daily/pinterest/2026-12-28"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y2-reading-practice-papers",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y2-reading-practice-papers",
+     "status": "live"
+    }
+   },
+   "title": "Year 2 Reading Practice Papers",
+   "added": "2026-12-14",
+   "status": "live"
+  },
+  "uk:y2-weekly-spellings": {
+   "uid": "TV-UK-0037",
+   "region": "uk",
+   "id": "y2-weekly-spellings",
+   "platforms": {
+    "tes": {
+     "id": "13769639",
+     "url": "https://www.tes.com/teaching-resource/-13769639",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y2-weekly-spellings",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y2-weekly-spellings",
+     "status": "live"
+    }
+   },
+   "title": "Year 2 Weekly Spellings & Tests",
+   "added": "2026-12-15",
+   "status": "live"
+  },
+  "uk:y1-weekly-spellings": {
+   "uid": "TV-UK-0038",
+   "region": "uk",
+   "id": "y1-weekly-spellings",
+   "platforms": {
+    "tes": {
+     "id": "13769636",
+     "url": "https://www.tes.com/teaching-resource/-13769636",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/y1-weekly-spellings",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/y1-weekly-spellings",
+     "status": "live"
+    }
+   },
+   "title": "Year 1 Weekly Spellings & Tests",
+   "added": "2026-12-21",
+   "status": "live"
+  },
+  "uk:ks2-science-diagrams-rocks-earth-space": {
+   "uid": "TV-UK-0039",
+   "region": "uk",
+   "id": "ks2-science-diagrams-rocks-earth-space",
+   "platforms": {
+    "tes": {
+     "id": "13769551",
+     "url": "https://www.tes.com/teaching-resource/-13769551",
+     "status": "awaiting-approval",
+     "date": "2027-01-01"
+    },
+    "pinterest": {
+     "status": "pin-image-prepared",
+     "date": "2026-12-28",
+     "note": "pin image in teachervault-daily/pinterest/2026-12-28"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks2-science-diagrams-rocks-earth-space",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ks2-science-diagrams-rocks-earth-space",
+     "status": "live"
+    }
+   },
+   "title": "KS2 Science Illustrated Diagrams: Rocks, Earth & Space",
+   "added": "2026-12-28",
+   "status": "live"
+  },
+  "uk:ks1-phonics-reading-collection": {
+   "uid": "TV-UK-0040",
+   "region": "uk",
+   "id": "ks1-phonics-reading-collection",
+   "platforms": {
+    "tes": {
+     "status": "not-listed"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/ks1-phonics-reading-collection",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/ks1-phonics-reading-collection",
+     "status": "live"
+    }
+   },
+   "title": "KS1 Phonics and Reading Collection: Phonics Check, Spellings and Reading Papers",
+   "added": "2027-01-01",
+   "status": "live"
+  },
+  "uk:primary-english-literacy-collection": {
+   "uid": "TV-UK-0041",
+   "region": "uk",
+   "id": "primary-english-literacy-collection",
+   "platforms": {
+    "tes": {
+     "status": "not-listed"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/primary-english-literacy-collection",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/primary-english-literacy-collection",
+     "status": "live"
+    }
+   },
+   "title": "Primary English and Literacy Collection: Grammar, Punctuation, Phonics, Spellings and Reading",
+   "added": "2027-01-01",
+   "status": "live"
+  },
+  "uk:teacher-productivity-pro-bundle": {
+   "uid": "TV-UK-0042",
+   "region": "uk",
+   "id": "teacher-productivity-pro-bundle",
+   "platforms": {
+    "tes": {
+     "status": "not-listed"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-uk.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/teacher-productivity-pro-bundle",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/teacher-productivity-pro-bundle",
+     "status": "live"
+    }
+   },
+   "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+   "added": "2027-01-01",
+   "status": "live"
+  },
+  "us:christmas-countdown-planner-2026": {
+   "uid": "TV-US-0001",
+   "region": "us",
+   "id": "christmas-countdown-planner-2026",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/christmas-countdown-planner-2026",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-christmas-countdown-2026",
+     "status": "live"
+    }
+   },
+   "title": "Christmas Countdown Planner 2026",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:feedback-fixer-pro": {
+   "uid": "TV-US-0002",
+   "region": "us",
+   "id": "feedback-fixer-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/feedback-fixer",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-feedback-fixer-pro",
+     "status": "live"
+    }
+   },
+   "title": "Feedback Fixer Pro",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:grades-3-5-punctuation-toolkit": {
+   "uid": "TV-US-0003",
+   "region": "us",
+   "id": "grades-3-5-punctuation-toolkit",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-3-5-punctuation-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-grades-3-5-punctuation",
+     "status": "live"
+    }
+   },
+   "title": "Grades 3–5 Punctuation Toolkit",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:grades-4-5-grammar-toolkit": {
+   "uid": "TV-US-0004",
+   "region": "us",
+   "id": "grades-4-5-grammar-toolkit",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-4-5-grammar-toolkit",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-grades-4-5-grammar",
+     "status": "live"
+    }
+   },
+   "title": "Grades 4–5 Grammar Toolkit",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:grades-6-8-math-gap-finder": {
+   "uid": "TV-US-0005",
+   "region": "us",
+   "id": "grades-6-8-math-gap-finder",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-6-8-math-gap-finder",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-grades-6-8-math-gap",
+     "status": "live"
+    }
+   },
+   "title": "Grades 6–8 Math Gap Finder",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:lesson-planner-pro": {
+   "uid": "TV-US-0006",
+   "region": "us",
+   "id": "lesson-planner-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/lesson-planner",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-lesson-planner-pro",
+     "status": "live"
+    }
+   },
+   "title": "Lesson Planner Pro",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:mark-my-class-pro": {
+   "uid": "TV-US-0007",
+   "region": "us",
+   "id": "mark-my-class-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/mark-my-class",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-mark-my-class-pro",
+     "status": "live"
+    }
+   },
+   "title": "Mark My Class Pro",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:report-writer-pro": {
+   "uid": "TV-US-0008",
+   "region": "us",
+   "id": "report-writer-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/report-writer",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-report-writer-pro",
+     "status": "live"
+    }
+   },
+   "title": "Report Writer Pro",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:rubric-generator-pro": {
+   "uid": "TV-US-0009",
+   "region": "us",
+   "id": "rubric-generator-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/rubric-generator",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-rubric-generator-pro",
+     "status": "live"
+    }
+   },
+   "title": "Rubric Generator Pro",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:screen-free-multiplication-facts-pack": {
+   "uid": "TV-US-0010",
+   "region": "us",
+   "id": "screen-free-multiplication-facts-pack",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/screen-free-multiplication-facts-pack",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-multiplication-facts",
+     "status": "live"
+    }
+   },
+   "title": "Screen-Free Multiplication Facts Pack",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:snow-day-indoor-activity-pack": {
+   "uid": "TV-US-0011",
+   "region": "us",
+   "id": "snow-day-indoor-activity-pack",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/snow-day-indoor-activity-pack",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-snow-day-pack",
+     "status": "live"
+    }
+   },
+   "title": "Snow Day Indoor Activity Pack",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:thanksgiving-kids-table-pack": {
+   "uid": "TV-US-0012",
+   "region": "us",
+   "id": "thanksgiving-kids-table-pack",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/thanksgiving-kids-table-pack",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-thanksgiving-kids-table",
+     "status": "live"
+    }
+   },
+   "title": "Thanksgiving Kids’ Table Activity Pack",
+   "added": "2026-11-30",
+   "status": "live"
+  },
+  "us:grade-3-winter-math-review": {
+   "uid": "TV-US-0013",
+   "region": "us",
+   "id": "grade-3-winter-math-review",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grade-3-winter-math-review",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grade-3-winter-math-review",
+     "status": "live"
+    }
+   },
+   "title": "3rd Grade Winter Math Review & Mid-Year Check",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:original-plays-bundle-us": {
+   "uid": "TV-US-0014",
+   "region": "us",
+   "id": "original-plays-bundle-us",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays-bundle",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-school-plays-bundle",
+     "status": "live"
+    }
+   },
+   "title": "All 5 Original School Plays Bundle",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-a-christmas-carol": {
+   "uid": "TV-US-0015",
+   "region": "us",
+   "id": "play-a-christmas-carol",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/a-christmas-carol",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/a-christmas-carol-us",
+     "status": "live"
+    }
+   },
+   "title": "A Christmas Carol (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-jack-and-the-beanstalk": {
+   "uid": "TV-US-0016",
+   "region": "us",
+   "id": "play-jack-and-the-beanstalk",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/jack-and-the-beanstalk",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/jack-and-the-beanstalk-us",
+     "status": "live"
+    }
+   },
+   "title": "Jack and the Beanstalk (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-lost-and-found": {
+   "uid": "TV-US-0017",
+   "region": "us",
+   "id": "play-lost-and-found",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/lost-and-found",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/lost-and-found-us",
+     "status": "live"
+    }
+   },
+   "title": "Lost and Found (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-run-run-gingerbread-man": {
+   "uid": "TV-US-0018",
+   "region": "us",
+   "id": "play-run-run-gingerbread-man",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/run-run-gingerbread-man",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/run-run-gingerbread-man-us",
+     "status": "live"
+    }
+   },
+   "title": "Run, Run, Gingerbread Man (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-the-busy-inn": {
+   "uid": "TV-US-0019",
+   "region": "us",
+   "id": "play-the-busy-inn",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/the-busy-inn",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/the-busy-inn-us",
+     "status": "live"
+    }
+   },
+   "title": "The Busy Inn (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-the-moon-who-was-scared-of-the-dark": {
+   "uid": "TV-US-0020",
+   "region": "us",
+   "id": "play-the-moon-who-was-scared-of-the-dark",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/the-moon-who-was-scared-of-the-dark",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/the-moon-who-was-scared-of-the-dark-us",
+     "status": "live"
+    }
+   },
+   "title": "The Moon Who Was Scared of the Dark (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-the-odd-sock": {
+   "uid": "TV-US-0021",
+   "region": "us",
+   "id": "play-the-odd-sock",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/the-odd-sock",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/the-odd-sock-us",
+     "status": "live"
+    }
+   },
+   "title": "The Odd Sock (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-the-pied-piper-of-hamelin": {
+   "uid": "TV-US-0022",
+   "region": "us",
+   "id": "play-the-pied-piper-of-hamelin",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/the-pied-piper-of-hamelin",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/the-pied-piper-of-hamelin-us",
+     "status": "live"
+    }
+   },
+   "title": "The Pied Piper of Hamelin (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-trash-day-rebellion": {
+   "uid": "TV-US-0023",
+   "region": "us",
+   "id": "play-trash-day-rebellion",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/trash-day-rebellion",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/trash-day-rebellion-us",
+     "status": "live"
+    }
+   },
+   "title": "Trash Day Rebellion! (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:play-unit-7-wants-a-birthday": {
+   "uid": "TV-US-0024",
+   "region": "us",
+   "id": "play-unit-7-wants-a-birthday",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/school-plays/unit-7-wants-a-birthday",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/unit-7-wants-a-birthday-us",
+     "status": "live"
+    }
+   },
+   "title": "Unit 7 Wants a Birthday (School Play)",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:task-twist-pro": {
+   "uid": "TV-US-0025",
+   "region": "us",
+   "id": "task-twist-pro",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/task-twist-pro",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/us-task-twist-pro",
+     "status": "live"
+    }
+   },
+   "title": "Task Twist Pro",
+   "added": "2026-12-01",
+   "status": "live"
+  },
+  "us:grade-2-winter-fluency-passages": {
+   "uid": "TV-US-0026",
+   "region": "us",
+   "id": "grade-2-winter-fluency-passages",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grade-2-winter-fluency-passages",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grade-2-winter-fluency-passages",
+     "status": "live"
+    }
+   },
+   "title": "2nd Grade Winter Fluency & Comprehension Passages",
+   "added": "2026-12-04",
+   "status": "live"
+  },
+  "us:grade-2-winter-break-packet": {
+   "uid": "TV-US-0027",
+   "region": "us",
+   "id": "grade-2-winter-break-packet",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grade-2-winter-break-packet",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grade-2-winter-break-packet",
+     "status": "live"
+    }
+   },
+   "title": "2nd Grade Winter Break Packet",
+   "added": "2026-12-07",
+   "status": "live"
+  },
+  "us:mlk-reading-passages-grades-2-3": {
+   "uid": "TV-US-0028",
+   "region": "us",
+   "id": "mlk-reading-passages-grades-2-3",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/mlk-reading-passages-grades-2-3",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/mlk-reading-passages-grades-2-3",
+     "status": "live"
+    }
+   },
+   "title": "2nd and 3rd Grade Martin Luther King Jr. Reading Passages",
+   "added": "2026-12-11",
+   "status": "live"
+  },
+  "us:100th-day-of-school-grade-2": {
+   "uid": "TV-US-0029",
+   "region": "us",
+   "id": "100th-day-of-school-grade-2",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/100th-day-of-school-grade-2",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/100th-day-of-school-grade-2",
+     "status": "live"
+    }
+   },
+   "title": "100th Day of School Math & Literacy Pack for 2nd Grade",
+   "added": "2026-12-14",
+   "status": "live"
+  },
+  "us:groundhog-day-reading-grade-2": {
+   "uid": "TV-US-0030",
+   "region": "us",
+   "id": "groundhog-day-reading-grade-2",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/groundhog-day-reading-grade-2",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/groundhog-day-reading-grade-2",
+     "status": "live"
+    }
+   },
+   "title": "Groundhog Day Reading Comprehension for 2nd Grade",
+   "added": "2026-12-15",
+   "status": "live"
+  },
+  "us:presidents-day-reading-grade-2": {
+   "uid": "TV-US-0031",
+   "region": "us",
+   "id": "presidents-day-reading-grade-2",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/presidents-day-reading-grade-2",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/presidents-day-reading-grade-2",
+     "status": "live"
+    }
+   },
+   "title": "Presidents’ Day Reading Comprehension for 2nd Grade",
+   "added": "2026-12-18",
+   "status": "live"
+  },
+  "us:grade-3-fractions-worksheets": {
+   "uid": "TV-US-0032",
+   "region": "us",
+   "id": "grade-3-fractions-worksheets",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grade-3-fractions-worksheets",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grade-3-fractions-worksheets",
+     "status": "live"
+    }
+   },
+   "title": "3rd Grade Fractions Worksheets",
+   "added": "2026-12-21",
+   "status": "live"
+  },
+  "us:black-history-month-reading-grades-2-3": {
+   "uid": "TV-US-0033",
+   "region": "us",
+   "id": "black-history-month-reading-grades-2-3",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/black-history-month-reading-grades-2-3",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/black-history-month-reading-grades-2-3",
+     "status": "live"
+    }
+   },
+   "title": "Black History Month Reading Comprehension for 2nd and 3rd Grade",
+   "added": "2026-12-23",
+   "status": "live"
+  },
+  "us:grade-2-money-word-problems": {
+   "uid": "TV-US-0034",
+   "region": "us",
+   "id": "grade-2-money-word-problems",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "pin-image-prepared",
+     "date": "2026-12-28",
+     "note": "pin image in teachervault-daily/pinterest/2026-12-28"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grade-2-money-word-problems",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grade-2-money-word-problems",
+     "status": "live"
+    }
+   },
+   "title": "2nd Grade Money Worksheets",
+   "added": "2026-12-25",
+   "status": "live"
+  },
+  "us:grades-3-5-earth-space-science-diagrams": {
+   "uid": "TV-US-0035",
+   "region": "us",
+   "id": "grades-3-5-earth-space-science-diagrams",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "pin-image-prepared",
+     "date": "2026-12-28",
+     "note": "pin image in teachervault-daily/pinterest/2026-12-28"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-3-5-earth-space-science-diagrams",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grades-3-5-earth-space-science-diagrams",
+     "status": "live"
+    }
+   },
+   "title": "Grades 3–5 Earth & Space Science Illustrated Diagrams",
+   "added": "2026-12-28",
+   "status": "live"
+  },
+  "us:grades-3-5-life-science-diagrams": {
+   "uid": "TV-US-0036",
+   "region": "us",
+   "id": "grades-3-5-life-science-diagrams",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-3-5-life-science-diagrams",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grades-3-5-life-science-diagrams",
+     "status": "live"
+    }
+   },
+   "title": "Grades 3–5 Life Science Illustrated Diagrams",
+   "added": "2026-12-30",
+   "status": "live"
+  },
+  "us:elementary-math-practice-collection": {
+   "uid": "TV-US-0037",
+   "region": "us",
+   "id": "elementary-math-practice-collection",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/elementary-math-practice-collection",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/elementary-math-practice-collection",
+     "status": "live"
+    }
+   },
+   "title": "Elementary Math Practice Collection: 2nd Grade Money, 3rd Grade Fractions and Multiplication Facts",
+   "added": "2027-01-01",
+   "status": "live"
+  },
+  "us:grades-3-5-illustrated-science-collection": {
+   "uid": "TV-US-0038",
+   "region": "us",
+   "id": "grades-3-5-illustrated-science-collection",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-3-5-illustrated-science-collection",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grades-3-5-illustrated-science-collection",
+     "status": "live"
+    }
+   },
+   "title": "Grades 3–5 Illustrated Science Collection: Earth & Space, Life and Physical Science",
+   "added": "2027-01-01",
+   "status": "live"
+  },
+  "us:grades-3-5-physical-science-diagrams": {
+   "uid": "TV-US-0039",
+   "region": "us",
+   "id": "grades-3-5-physical-science-diagrams",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/grades-3-5-physical-science-diagrams",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/grades-3-5-physical-science-diagrams",
+     "status": "live"
+    }
+   },
+   "title": "Grades 3–5 Physical Science Illustrated Diagrams",
+   "added": "2027-01-01",
+   "status": "live"
+  },
+  "us:teacher-productivity-pro-bundle-us": {
+   "uid": "TV-US-0040",
+   "region": "us",
+   "id": "teacher-productivity-pro-bundle-us",
+   "platforms": {
+    "tes": {
+     "status": "not-applicable (TES listings are UK)"
+    },
+    "pinterest": {
+     "status": "brief-ready",
+     "note": "pin brief in data/pinterest/pin-briefs-us.md; not posted"
+    },
+    "site": {
+     "url": "https://theteachervault.com/us/teacher-productivity-pro-bundle",
+     "status": "live"
+    },
+    "gumroad": {
+     "url": "https://teachervault.gumroad.com/l/teacher-productivity-pro-bundle-us",
+     "status": "live"
+    }
+   },
+   "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+   "added": "2027-01-01",
+   "status": "live"
+  }
+ }
+}

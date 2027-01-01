@@ -111,7 +111,7 @@
     "End-of-unit vocabulary checks",
     "Cover lessons and homework"
    ],
-   "artwork": "Watercolour-style illustrations created with AI image tools, then edited, labelled and reviewed by The Teacher Vault. The artwork contains no words: every label is real text, checked for scientific accuracy.",
+   "artwork": "Watercolour-style illustrations created with AI image tools, then edited and labelled by The Teacher Vault. The artwork contains no words: every label is real text, checked for scientific accuracy.",
    "faq": [
     [
      "Is this a physical product?",
@@ -127,7 +127,7 @@
     ],
     [
      "How was the artwork made?",
-     "The watercolour-style pictures were created with AI image tools, then edited, labelled and reviewed by us. All the words are real text, so they stay sharp when printed or enlarged to A3."
+     "The watercolour-style pictures were created with AI image tools, then edited and labelled by us. All the words are real text, so they stay sharp when printed or enlarged to A3."
     ]
    ]
   }
@@ -2902,7 +2902,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 45,
   "keyStages": [
    "KS2"
@@ -3059,7 +3059,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 37,
   "keyStages": [
    "KS1",
@@ -3212,7 +3212,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 40,
   "keyStages": [
    "KS1",
@@ -3367,7 +3367,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 41,
   "keyStages": [
    "KS2"
@@ -3521,7 +3521,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 32,
   "keyStages": [
    "EYFS",
@@ -3674,7 +3674,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 41,
   "keyStages": [
    "EYFS",
@@ -3832,7 +3832,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 35,
   "keyStages": [
    "EYFS",
@@ -3984,7 +3984,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 33,
   "keyStages": [
    "EYFS",
@@ -4135,7 +4135,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 42,
   "keyStages": [
    "KS2"
@@ -4291,7 +4291,7 @@
   ],
   "subject": "Drama",
   "resourceType": "School play script",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": 40,
   "keyStages": [
    "KS2"
@@ -4444,7 +4444,7 @@
   ],
   "subject": "Drama",
   "resourceType": "Bundle",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": null,
   "keyStages": [
    "EYFS",
@@ -4463,7 +4463,33 @@
   "ageMin": 4,
   "ageMax": 11,
   "image": "/images/school-plays/the-odd-sock.webp",
-  "previews": [],
+  "previews": [
+   {
+    "src": "/images/school-plays/the-odd-sock.webp",
+    "thumb": "/images/school-plays/the-odd-sock.webp",
+    "alt": "Cover of The Odd Sock (School Play)"
+   },
+   {
+    "src": "/images/school-plays/the-moon-who-was-scared-of-the-dark.webp",
+    "thumb": "/images/school-plays/the-moon-who-was-scared-of-the-dark.webp",
+    "alt": "Cover of The Moon Who Was Scared of the Dark (School Play)"
+   },
+   {
+    "src": "/images/school-plays/bin-day-rebellion.webp",
+    "thumb": "/images/school-plays/bin-day-rebellion.webp",
+    "alt": "Cover of Bin Day Rebellion! (School Play)"
+   },
+   {
+    "src": "/images/school-plays/lost-property.webp",
+    "thumb": "/images/school-plays/lost-property.webp",
+    "alt": "Cover of Lost Property (School Play)"
+   },
+   {
+    "src": "/images/school-plays/unit-7-wants-a-birthday.webp",
+    "thumb": "/images/school-plays/unit-7-wants-a-birthday.webp",
+    "alt": "Cover of Unit 7 Wants a Birthday (School Play)"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": true,
