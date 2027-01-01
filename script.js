@@ -136,19 +136,36 @@ function chalkLogo(size) {
    -------------------------------------------------------------------------- */
 
 const NAV_LINKS = [
+  { href: "/shop", label: "Shop", cls: "nav-shop" },
   {
-    label: "Teachers",
+    label: "Free Resources",
+    chalk: "orange",
+    children: [
+      { href: "/free-resources", label: "All Free Resources", chalk: "white" },
+      { href: "/printables", label: "Free Printables", chalk: "sunshine" },
+      { href: "/printables/early-years", label: "Early Years (Ages 3–5)", chalk: "sunshine" },
+      { href: "/printables/ks1", label: "KS1 (Years 1–2)", chalk: "blue" },
+      { href: "/printables/ks2", label: "KS2 (Years 3–6)", chalk: "green" },
+      { href: "/printables/ks3", label: "KS3 (Years 7–9)", chalk: "lilac" },
+      { href: "/printables/gcse", label: "GCSE (Years 10–11)", chalk: "coral" },
+      { href: "/apps?tier=free", label: "Free Apps", chalk: "mint" },
+      { href: "/guides", label: "Guides", chalk: "peach" }
+    ]
+  },
+  {
+    label: "Teacher Tools",
     chalk: "yellow",
     children: [
-      { href: "/teacher-tools", label: "Teacher Tools", chalk: "yellow" },
-      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" },
-      { href: "/guides", label: "Guides", chalk: "peach" },
+      { href: "/teacher-tools", label: "All Teacher Tools", chalk: "yellow" },
       { href: "/apps?tier=pro", label: "Pro Apps", chalk: "gold" },
+      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" },
+      { href: "/school-plays", label: "School Plays", chalk: "coral" },
+      { href: "/news", label: "Education News", chalk: "peach" },
       { href: "/pricing", label: "Pricing", chalk: "sunshine" }
     ]
   },
   {
-    label: "Students",
+    label: "Student Learning",
     chalk: "blue",
     hub: { href: "/student-apps", label: "All Student Apps" },
     groups: [
@@ -204,31 +221,6 @@ const NAV_LINKS = [
         ]
       }
     ]
-  },
-  {
-    label: "Printables",
-    chalk: "orange",
-    children: [
-      { href: "/printables", label: "All Printables", chalk: "white" },
-      { href: "/printables/early-years", label: "Early Years (Ages 3–5)", chalk: "sunshine" },
-      { href: "/printables/ks1", label: "KS1 (Years 1–2)", chalk: "blue" },
-      { href: "/printables/ks2", label: "KS2 (Years 3–6)", chalk: "green" },
-      { href: "/printables/ks3", label: "KS3 (Years 7–9)", chalk: "lilac" },
-      { href: "/printables/gcse", label: "GCSE (Years 10–11)", chalk: "coral" },
-      { href: "/printables/ai-coding", label: "AI & Coding", chalk: "pink" },
-      { href: "/curriculum-updates-uk", label: "New Curriculum Updates (UK)", chalk: "mint" },
-      { href: "/school-plays", label: "School Plays", chalk: "coral" }
-    ]
-  },
-  {
-    label: "About",
-    chalk: "lilac",
-    children: [
-      { href: "/", label: "Home", chalk: "white" },
-      { href: "/about", label: "About Us", chalk: "lilac" },
-      { href: "/faq", label: "FAQ", chalk: "rose" },
-      { href: "/contact", label: "Contact", chalk: "mint" }
-    ]
   }
 ];
 
@@ -237,8 +229,23 @@ const NAV_LINKS = [
    chose USA. Grade pages link to sections of the US homepage until each grade
    has its own page. */
 const NAV_LINKS_US = [
+  { href: "/us/shop", label: "Shop", cls: "nav-shop" },
   {
-    label: "Teachers",
+    label: "Free Resources",
+    chalk: "orange",
+    children: [
+      { href: "/us/free-resources", label: "All Free Resources", chalk: "white" },
+      { href: "/us/printables/", label: "Free Printables", chalk: "sunshine" },
+      { href: "/us/printables/kindergarten", label: "Kindergarten", chalk: "sunshine" },
+      { href: "/us/printables/grades-1-2", label: "Grades 1–2", chalk: "blue" },
+      { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
+      { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
+      { href: "/us/printables/high-school", label: "High School", chalk: "coral" },
+      { href: "/us/guides/", label: "Guides", chalk: "peach" }
+    ]
+  },
+  {
+    label: "Teacher Tools",
     chalk: "yellow",
     children: [
       { href: "/us/teacher-tools/", label: "All Teacher Tools", chalk: "yellow" },
@@ -246,12 +253,13 @@ const NAV_LINKS_US = [
       { href: "/us/lesson-planner", label: "Lesson Planner", chalk: "peach" },
       { href: "/us/feedback-fixer", label: "Feedback Fixer", chalk: "sunshine" },
       { href: "/us/teacher-tools/random-student-picker", label: "Random Name Picker", chalk: "mint" },
-      { href: "/us/guides/", label: "Guides", chalk: "peach" },
+      { href: "/us/school-plays", label: "School Plays", chalk: "coral" },
+      { href: "/us/news", label: "Education News", chalk: "peach" },
       { href: "/us/pricing", label: "Store & Pricing", chalk: "sunshine" }
     ]
   },
   {
-    label: "Grades",
+    label: "Student Learning",
     chalk: "blue",
     hub: { href: "/us/student-apps", label: "All Student Apps" },
     groups: [
@@ -300,31 +308,6 @@ const NAV_LINKS_US = [
           { href: "/us/code-quest/create-and-save", label: "Create and Save" }
         ]
       }
-    ]
-  },
-  {
-    label: "Printables",
-    chalk: "orange",
-    children: [
-      { href: "/us/printables/", label: "All Printables", chalk: "white" },
-      { href: "/us/printables/kindergarten", label: "Kindergarten", chalk: "sunshine" },
-      { href: "/us/printables/grades-1-2", label: "Grades 1–2", chalk: "blue" },
-      { href: "/us/printables/grades-3-5", label: "Grades 3–5", chalk: "green" },
-      { href: "/us/printables/grades-6-8", label: "Grades 6–8", chalk: "lilac" },
-      { href: "/us/printables/high-school", label: "High School", chalk: "coral" },
-      { href: "/us/pricing", label: "Printable Packs", chalk: "pink" },
-      { href: "/us/school-plays", label: "School Plays", chalk: "coral" }
-    ]
-  },
-  {
-    label: "About",
-    chalk: "lilac",
-    children: [
-      { href: "/us/", label: "Home", chalk: "white" },
-      { href: "/about", label: "About Us", chalk: "lilac" },
-      { href: "/us/faq", label: "FAQ", chalk: "rose" },
-      { href: "/us/free-resources", label: "Free Resources", chalk: "sunshine" },
-      { href: "/contact", label: "Contact", chalk: "mint" }
     ]
   }
 ];
@@ -426,7 +409,7 @@ function renderHeader() {
           '</div>'
         );
       }
-      return '<a' + classAttr(chalkClass(l)) + ' href="' + l.href + '"' + (isActive(l.href) ? ' aria-current="page"' : '') + '>' + l.label + '</a>';
+      return '<a' + classAttr([chalkClass(l), l.cls].filter(Boolean).join(" ")) + ' href="' + l.href + '"' + (isActive(l.href) ? ' aria-current="page"' : '') + '>' + l.label + '</a>';
     }).join("");
   };
 
@@ -460,7 +443,7 @@ function renderHeader() {
           '</div>'
         );
       }
-      return '<a' + classAttr(chalkClass(l)) + ' href="' + l.href + '"' + (isActive(l.href) ? ' aria-current="page"' : '') + '>' + l.label + '</a>';
+      return '<a' + classAttr([chalkClass(l), l.cls].filter(Boolean).join(" ")) + ' href="' + l.href + '"' + (isActive(l.href) ? ' aria-current="page"' : '') + '>' + l.label + '</a>';
     }).join("");
   };
 
@@ -472,13 +455,13 @@ function renderHeader() {
       '</nav>' +
       '<div class="header-cta">' +
         (window.TVRegion ? window.TVRegion.switchHtml() : '') +
-        (isUsEdition() ? '<a href="/us/apps" class="btn btn--ghost btn--sm">Browse All</a>' : '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>') +
+        '<a href="' + (isUsEdition() ? '/us/shop' : '/shop') + '" class="btn btn--primary btn--sm header-shop">Shop</a>' +
         '<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">' + ICONS.menu + '</button>' +
       '</div>' +
     '</div>' +
     '<div class="mobile-nav" id="mobileNav">' +
       mobileLinkHtml() +
-      (isUsEdition() ? '<a href="/us/apps" class="btn btn--primary btn--sm">Browse All</a>' : '<a href="/apps" class="btn btn--primary btn--sm">Browse All Apps</a>') +
+      (isUsEdition() ? '<a href="/us/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>' : '<a href="/apps" class="btn btn--ghost btn--sm">Browse All Apps</a>') +
     '</div>'
   );
 }
@@ -497,6 +480,7 @@ function renderFooter() {
           '<h4>Explore</h4>' +
           (isUsEdition() ?
           '<ul>' +
+            '<li><a href="/us/shop">Shop</a></li>' +
             '<li><a href="/us/teacher-tools/">Teacher Tools</a></li>' +
             '<li><a href="/us/student-apps">Student Apps</a></li>' +
             '<li><a href="/us/ai-explorers/">AI &amp; Coding</a></li>' +
@@ -507,8 +491,11 @@ function renderFooter() {
             '<li><a href="/us/pricing">Store</a></li>' +
             '<li><a href="/us/school-plays">School Plays</a></li>' +
             '<li><a href="/us/free-resources">Free Resources</a></li>' +
+            '<li><a href="/us/news">Education News</a></li>' +
           '</ul>' :
           '<ul>' +
+            '<li><a href="/shop">Shop</a></li>' +
+            '<li><a href="/free-resources">Free Resources</a></li>' +
             '<li><a href="/teacher-tools">Teacher Tools</a></li>' +
             '<li><a href="/student-apps">Student Apps</a></li>' +
             '<li><a href="/ai-explorers">AI &amp; Coding</a></li>' +
@@ -520,6 +507,7 @@ function renderFooter() {
             '<li><a href="/apps?tier=free">Free Apps</a></li>' +
             '<li><a href="/apps?tier=pro">Pro Apps</a></li>' +
             '<li><a href="/pricing">Pricing</a></li>' +
+            '<li><a href="/news">Education News</a></li>' +
           '</ul>') +
         '</div>' +
         '<div class="footer-col">' +

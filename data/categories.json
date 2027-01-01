@@ -1,0 +1,67 @@
+[
+ {
+  "id": "illustrated",
+  "uk": "Illustrated Teaching Sets",
+  "us": "Illustrated Teaching Sets"
+ },
+ {
+  "id": "maths",
+  "uk": "Mathematics",
+  "us": "Math"
+ },
+ {
+  "id": "english",
+  "uk": "English and Literacy",
+  "us": "ELA and Literacy"
+ },
+ {
+  "id": "science",
+  "uk": "Science",
+  "us": "Science"
+ },
+ {
+  "id": "history",
+  "uk": "History",
+  "us": "Social Studies and History"
+ },
+ {
+  "id": "geography",
+  "uk": "Geography",
+  "us": "Geography"
+ },
+ {
+  "id": "ai-coding",
+  "uk": "AI and Coding",
+  "us": "AI and Coding"
+ },
+ {
+  "id": "classroom",
+  "uk": "Classroom Management",
+  "us": "Classroom Management"
+ },
+ {
+  "id": "productivity",
+  "uk": "Teacher Productivity Tools",
+  "us": "Teacher Productivity Tools"
+ },
+ {
+  "id": "revision",
+  "uk": "Revision Resources",
+  "us": "Test Prep and Review"
+ },
+ {
+  "id": "plays",
+  "uk": "School Plays",
+  "us": "School Plays"
+ },
+ {
+  "id": "seasonal",
+  "uk": "Seasonal Resources",
+  "us": "Seasonal Resources"
+ },
+ {
+  "id": "bundles",
+  "uk": "Bundles",
+  "us": "Bundles"
+ }
+]

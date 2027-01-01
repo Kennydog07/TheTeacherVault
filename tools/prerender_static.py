@@ -63,7 +63,10 @@ async def main():
                     pages.append(rel)
     changed = 0
     async with async_playwright() as pw:
-        browser = await pw.chromium.launch()
+        try:
+            browser = await pw.chromium.launch()
+        except Exception:  # no bundled Chromium: fall back to a system Chrome
+            browser = await pw.chromium.launch(executable_path=os.environ.get("CHROME_PATH", "/usr/bin/google-chrome"))
         ctx = await browser.new_context(reduced_motion="reduce", viewport={"width": 1280, "height": 900})
         for rel in sorted(pages):
             path = os.path.join(ROOT, rel)

@@ -5,10 +5,10 @@
    is applied before the page paints.
 
    How a visitor ends up in an edition:
-   - First visit to the homepage with no saved choice: a "Where are you based?"
-     chooser covers the page. The edition matching their country (from the
-     tv_country cookie set by netlify/edge-functions/region.js) is highlighted,
-     but they always click it themselves.
+   - First visit with no saved choice: no pop-up. The page shows straight away.
+     If their country (from the tv_country cookie set by
+     netlify/edge-functions/region.js) suggests the other edition, a slim banner
+     offers a switch; dismissing it remembers the choice.
    - Their choice is saved in the tv_region cookie ("uk" or "us") for a year.
      Returning visitors with tv_region=us are sent from / to /us/ by the edge
      function (and by this script as a fallback).
@@ -397,8 +397,11 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     if (isBot) return;
-    if (path === "/" && !saved) showChooser();
-    else showBanner();
+    /* 2027 redesign: no full-screen chooser any more. Visitors always see the
+       page straight away; if their country suggests the other edition, the
+       slim banner offers a switch, and the header selector is always there.
+       showChooser() is kept below in case it is ever wanted again. */
+    showBanner();
   });
 
   window.TVRegion = {
