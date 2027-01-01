@@ -1,7 +1,8 @@
 # Breaking News: daily refresh instructions
 
-The home pages (UK `/` and US `/us/`) show a "Breaking news" panel with two
-stories each. The stories live in two small JSON files, and `/breaking-news.js`
+The Education News pages (UK `/news` and US `/us/news`, linked from the
+Teacher Tools menu and the footer) show a "Breaking news" panel with two
+stories each. (Since January 2027 it is no longer on the home pages.) The stories live in two small JSON files, and `/breaking-news.js`
 loads them and types the headlines out in the chalk font. A normal daily
 refresh changes **only these two files**:
 
@@ -73,7 +74,7 @@ Do not merge. Report the PR URL and the four headlines with their source
 links so John can approve.
 
 Optional (weekly is plenty): run `python3 news/sync_fallback.py` to refresh the
-static copy of the stories inside `index.html` and `us/index.html`. That copy
+static copy of the stories inside `news.html` and `us/news.html`. That copy
 is only what visitors see with JavaScript off or if the data fails to load, so
 a stale one is harmless, but keeping it near-current is tidier. If you run it,
 commit those two HTML files in the same PR.

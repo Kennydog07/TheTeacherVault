@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rewrite the baked-in Breaking News fallback in index.html and us/index.html
+"""Rewrite the baked-in Breaking News fallback in news.html and us/news.html
 from data/news-uk.json and data/news-us.json.
 
 The live section is filled in by /breaking-news.js from the JSON files, so a
@@ -10,7 +10,7 @@ from the repo root after editing the JSON:  python3 news/sync_fallback.py
 import json, re, html, datetime, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGES = {"uk": ROOT / "index.html", "us": ROOT / "us" / "index.html"}
+PAGES = {"uk": ROOT / "news.html", "us": ROOT / "us" / "news.html"}
 MONTHS = ["January","February","March","April","May","June","July","August",
           "September","October","November","December"]
 

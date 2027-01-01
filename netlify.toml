@@ -1,5 +1,8 @@
 [build]
   publish = "."
+  # Non-blocking catalogue report (see PUBLISHING.md). The site is static and committed,
+  # so the build never fails because of this check.
+  command = "python3 scripts/validate-catalogue.py || true"
 
 [[headers]]
   for = "/*"
