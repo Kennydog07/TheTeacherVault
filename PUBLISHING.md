@@ -83,3 +83,15 @@ disappear from the shop and homepage, but their page stays online so old links k
 The shop loads a compact index (data/shop-uk.json / data/shop-us.json), filters in the browser,
 shows 24 products at a time with "Show more", and lazy-loads images, so it copes with thousands of
 products. Only the first 24 cards are baked into the HTML.
+
+## Covers, previews and samples (Phase 2 standard)
+
+- Cover: images/products/ID/cover.webp, 900 x 1200, branded (green band with the logo, the title, a fan of 2 or 3
+  real interior pages on cream, and chips for the year group/grade and the real page count and format).
+  Never show pages or features the product does not have. Keep the old cover file when you replace one.
+- 5 to 8 genuine interior pages rendered from the real customer PDF (cover + pages spread through the pack),
+  alt text naming the page number and what is on it.
+- Free sample: 2 consecutive real pages from the customer PDF in downloads/samples/ID-free-sample.pdf
+  (US products whose id also exists in the UK catalogue use ID-us-free-sample.pdf and images/products/ID-us/).
+- Seasonal products: add "seasonalEnd" (dated editions) or "seasonWindow" (every year) so they drop off the homepage
+  when the season is over.

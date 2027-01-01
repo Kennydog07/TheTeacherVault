@@ -47,3 +47,21 @@ See PUBLISHING.md for the step-by-step.
         "differentiation": ["..."], "uses": ["..."], "artwork": "...", "faq": [["Question?", "Answer."]]
       }
     }
+
+## Optional fields added in Phase 2 (January 2027)
+
+    "seo": {"title": "...", "description": "..."}   page <title>/meta description if different from the defaults (keep old SEO titles)
+    "altUrl": "/us/...",            the matching page in the other region (hreflang alternate)
+    "newsletterCampaign": "...",    utm_campaign for the page's newsletter button (keeps old analytics campaign names)
+    "imageOriginal": "...",         the previous cover, kept on disk when a new branded cover replaced it
+    "seasonalEnd": "2026-12-24",    after this date the product leaves the homepage and New releases (still in the shop)
+    "seasonWindow": ["09-01", "12-25"],   yearly window (MM-DD) when the product may appear on the homepage
+    "details": {
+      "facts": [["Running time", "About 20 minutes"]],    extra fact boxes beside the buy box
+      "files": ["Y3-Light-Toolkit.pdf (44 pages)"],         "What you download" list (real files and page counts)
+      "sections": [{"title": "The six sessions", "html": "<ol>...</ol>"}],   extra copy (p, ul, ol, li, h3, strong, em, blockquote)
+      "licence": "...", "licenceShort": "..."              licence text if not the single-teacher licence (e.g. US school plays)
+    }
+
+Teacher apps keep "page": "existing" (their URL is the free app itself). Give them "previews" (real screenshots of
+the Pro app) and the build adds a screenshot gallery with the enlarge viewer to the page's catalogue block.

@@ -4,39 +4,64 @@
 (function () {
   "use strict";
 
-  /* ---------------- lightbox (product pages) ---------------- */
+  /* ---------------- lightbox (product pages) ----------------
+     The viewer is moved to <body> so no stacking context (e.g. <main>) can put it under the sticky header. */
   var lb = document.getElementById("lightbox");
   if (lb) {
-    var img = lb.querySelector("img"), cap = lb.querySelector(".lightbox__cap"), closeBtn = lb.querySelector(".lightbox__close"), last = null;
+    if (lb.parentNode !== document.body) document.body.appendChild(lb);
+    var img = lb.querySelector("img"), cap = lb.querySelector(".lightbox__cap"), closeBtn = lb.querySelector(".lightbox__close"),
+        prevBtn = lb.querySelector(".lightbox__prev"), nextBtn = lb.querySelector(".lightbox__next"), count = lb.querySelector(".lightbox__count"), last = null;
+    var items = function () { return Array.prototype.slice.call(document.querySelectorAll("[data-full]")).filter(function (b) { return !lb.contains(b); }); };
     var open = function (btn) {
       last = btn;
       img.src = btn.getAttribute("data-full");
       img.alt = btn.getAttribute("data-alt") || "";
       cap.textContent = btn.getAttribute("data-alt") || "";
-      lb.hidden = false;
-      document.documentElement.classList.add("lightbox-open");
-      closeBtn.focus();
+      var all = items(), i = all.indexOf(btn);
+      if (count) count.textContent = all.length > 1 ? (i + 1) + " of " + all.length : "";
+      if (prevBtn) prevBtn.hidden = all.length < 2;
+      if (nextBtn) nextBtn.hidden = all.length < 2;
+      if (lb.hidden) { lb.hidden = false; document.documentElement.classList.add("lightbox-open"); closeBtn.focus(); }
     };
     var close = function () {
       lb.hidden = true;
       document.documentElement.classList.remove("lightbox-open");
       if (last) last.focus();
     };
+    var step = function (dir) {
+      var all = items(), i = all.indexOf(last);
+      if (i < 0 || all.length < 2) return;
+      open(all[(i + dir + all.length) % all.length]);
+    };
     document.addEventListener("click", function (e) {
+      if (!lb.hidden) {
+        if (e.target.closest(".lightbox__prev")) { step(-1); return; }
+        if (e.target.closest(".lightbox__next")) { step(1); return; }
+        if (e.target === lb || e.target.closest(".lightbox__close") || e.target.classList.contains("lightbox__stage")) { close(); return; }
+        return;
+      }
       var b = e.target.closest("[data-full]");
-      if (b) { e.preventDefault(); open(b); return; }
-      if (!lb.hidden && (e.target === lb || e.target === closeBtn)) close();
+      if (b) { e.preventDefault(); open(b); }
     });
     document.addEventListener("keydown", function (e) {
       if (lb.hidden) return;
       if (e.key === "Escape") close();
-      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-        var all = Array.prototype.slice.call(document.querySelectorAll("[data-full]"));
-        var i = all.indexOf(last);
-        if (i < 0) return;
-        var n = all[(i + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length];
-        open(n);
+      else if (e.key === "ArrowRight") step(1);
+      else if (e.key === "ArrowLeft") step(-1);
+      else if (e.key === "Tab") {
+        var f = Array.prototype.slice.call(lb.querySelectorAll("button:not([hidden])"));
+        if (!f.length) return;
+        var first = f[0], lastF = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); lastF.focus(); }
+        else if (!e.shiftKey && document.activeElement === lastF) { e.preventDefault(); first.focus(); }
       }
+    });
+    var sx = null;
+    lb.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", function (e) {
+      if (sx === null) return;
+      var dx = e.changedTouches[0].clientX - sx; sx = null;
+      if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
     });
   }
 
