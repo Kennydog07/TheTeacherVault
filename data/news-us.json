@@ -1,20 +1,20 @@
 {
   "edition": "us",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
     {
-      "headline": "Educators see little sign that student behavior will improve",
-      "summary": "In an EdWeek survey, 75% of district leaders, principals and teachers named student behavior as a top challenge for the 2026-27 year.",
+      "headline": "California opts into federal school choice tax credit program",
+      "summary": "Gov. Gavin Newsom opted in the largest K-12 state on Dec. 31, bringing the total to 37 states plus D.C. as the program launches Jan. 1.",
       "source": "Education Week",
-      "url": "https://www.edweek.org/leadership/the-outlook-for-student-behavior-isnt-improving-educators-are-worried/2026/12",
-      "published": "2026-12-30"
+      "url": "https://www.edweek.org/policy-politics/the-nations-largest-state-will-participate-in-trumps-school-choice-program/2027/01",
+      "published": "2027-01-01"
     },
     {
-      "headline": "Should recess count as instructional time? States weigh the question",
-      "summary": "As states add recess minutes, rules vary: about 22 let it count as instruction, and Oklahoma doubled its K-5 minimum to 40 minutes.",
+      "headline": "School shootings rose in 2026 but stayed below most recent years",
+      "summary": "Education Week counted 29 school shootings with injuries or deaths in 2026, up from 18 in 2025; 18 people died, nine of them students.",
       "source": "Education Week",
-      "url": "https://www.edweek.org/leadership/should-recess-count-as-instructional-time-heres-what-the-experts-say/2026/12",
-      "published": "2026-12-30"
+      "url": "https://www.edweek.org/leadership/school-shootings-in-2026-more-than-last-year-fewer-than-previous-years/2026/12",
+      "published": "2026-12-31"
     }
   ]
 }
