@@ -151,6 +151,8 @@ def card(p, lazy=True, catlist=None, heading="h3"):
     meta = [level_text(p)]
     if p.get("pages"):
         meta.append("%d pages" % p["pages"])
+    if p.get("bundle"):
+        meta.append("%d resources" % len(p["bundle"]))
     meta.append(p["format"])
     badge = ""
     if "illustrated" in p["categories"]:
@@ -190,6 +192,187 @@ def related(p, items, n=4):
     rest = sorted((q for q in pool if q not in bundles), key=lambda q: (-score(q), q["added"]), reverse=False)
     rest = [q for q in rest if score(q) > 0]
     return (bundles + rest)[:n]
+
+
+# ---------------------------------------------------------------- bundles
+def fmt_money(region, v):
+    return REG[region]["sym"] + ("%.2f" % v)
+
+
+def bundle_maths(p, items):
+    """Members, total bought separately, saving and percentage, all worked out from the
+    current catalogue prices so the numbers can never drift from the individual product pages."""
+    byid = {q["id"]: q for q in items}
+    missing = [i for i in p["bundle"] if i not in byid]
+    if missing:
+        sys.exit("bundle %r lists unknown products: %s" % (p["id"], ", ".join(missing)))
+    members = [byid[i] for i in p["bundle"]]
+    total = round(sum(float(m["price"]) for m in members), 2)
+    saving = round(total - float(p["price"]), 2)
+    if saving <= 0:
+        sys.exit("bundle %r costs more than its products bought separately" % p["id"])
+    return members, total, saving, int(round(100 * saving / total))
+
+
+def bundles_for(p, items):
+    return [q for q in items if q.get("status") == "live" and q.get("buyUrl") and p["id"] in (q.get("bundle") or [])]
+
+
+def bundle_callout(p, items):
+    bs = bundles_for(p, items)
+    if not bs:
+        return ""
+    region = p["_region"]
+    vat = " (prices before VAT)" if region == "uk" else ""
+    rows = []
+    for b in bs:
+        members, total, saving, pct = bundle_maths(b, items)
+        rows.append('<li><a href="%s">%s</a>: %d resources for %s instead of %s bought separately%s. You save %s (%d%%).</li>'
+                    % (E(b["url"]), E(b["title"].split(":")[0]), len(members), E(money(b)), E(fmt_money(region, total)), vat, E(fmt_money(region, saving)), pct))
+    return ('<div class="pp-bundle-save"><h2>Save with the bundle</h2><p>This resource is also part of %s:</p><ul>%s</ul></div>'
+            % ("a bundle" if len(bs) == 1 else "these bundles", "".join(rows)))
+
+
+def bundle_table(p, items):
+    region = p["_region"]
+    members, total, saving, pct = bundle_maths(p, items)
+    d = p.get("details") or {}
+    inc = d.get("includes") or []
+    rows = "".join('<tr><th scope="row"><a href="%s">%s</a>%s</th><td>%s</td></tr>'
+                   % (E(m["url"]), E(m["title"]), ('<span class="pp-bundle-note">%s</span>' % E(inc[i].split(": ", 1)[-1]) if i < len(inc) else ""),
+                      E(money(m))) for i, m in enumerate(members))
+    vat = " (before VAT)" if region == "uk" else ""
+    return ('<h2>What you get</h2><p>%d resources in one download. Each one is also sold on its own; the prices below are the current individual prices%s.</p>'
+            '<div class="pp-table-wrap"><table class="pp-bundle-table"><caption class="sr-only">Products in %s and their individual prices</caption>'
+            '<thead><tr><th scope="col">Resource</th><th scope="col">Bought separately</th></tr></thead><tbody>%s</tbody>'
+            '<tfoot><tr><th scope="row">Total bought separately</th><td>%s</td></tr>'
+            '<tr><th scope="row">Bundle price</th><td>%s</td></tr>'
+            '<tr class="pp-bundle-saving"><th scope="row">You save</th><td>%s (%d%%)</td></tr></tfoot></table></div>') % (
+        len(members), vat, E(p["title"]), rows, E(fmt_money(region, total)), E(money(p)), E(fmt_money(region, saving)), pct)
+
+
+def bundle_buyline(p, items):
+    region = p["_region"]
+    members, total, saving, pct = bundle_maths(p, items)
+    return '<p class="pp-bundle-line">%d resources. Bought separately: %s. You save %s (%d%%).</p>' % (
+        len(members), E(fmt_money(region, total)), E(fmt_money(region, saving)), pct)
+
+
+LANDING = {"uk": [], "us": []}
+
+# ---------------------------------------------------------------- topic / curriculum landing pages
+def load_landing():
+    f = ROOT / "data/landing-pages.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"uk": [], "us": []}
+
+
+def topic_links(p, landing):
+    return [(pg["url"], pg["label"]) for pg in landing.get(p["_region"], [])
+            if any(p["id"] in g["ids"] for g in pg["productGroups"])]
+
+
+def paid_card(p):
+    c = card(p)
+    return c.replace('<div class="shop-card__body">', '<div class="shop-card__body"><span class="fp-label fp-label--paid">Paid</span>', 1)
+
+
+def landing_page(region, pg, items, landing):
+    r = REG[region]
+    byid = {q["id"]: q for q in items}
+    home = "/" if region == "uk" else "/us/"
+    hub = "/resources" if region == "uk" else "/us/resources"
+    groups_html, listed = "", []
+    for g in pg["productGroups"]:
+        ps = [byid[i] for i in g["ids"] if i in byid and byid[i].get("status") == "live"]
+        if pg.get("seasonal"):
+            ps = sorted(ps, key=lambda q: not in_season(q))
+        if not ps:
+            continue
+        listed += ps
+        note = ('<p class="lp-note">%s</p>' % E(g["note"])) if g.get("note") else ""
+        gid = re.sub(r"[^a-z0-9]+", "-", g["title"].lower()).strip("-")
+        groups_html += ('<section class="lp-group" aria-labelledby="g-%s"><h2 id="g-%s">%s</h2>%s<div class="shop-grid">%s</div></section>'
+                        % (gid, gid, E(g["title"]), note, "".join(paid_card(p) for p in ps)))
+    if pg.get("seasonal"):
+        now = [p for p in listed if in_season(p)]
+    free_items = [('<li><span class="fp-label fp-label--free">Free</span> <a href="%s"%s>%s</a>%s</li>'
+                   % (E(u), "" if pg.get("freeType") == "app" else " download", E(t), "" if pg.get("freeType") == "app" else " <span class=\"lp-fmt\">(PDF)</span>")) for t, u in pg.get("free") or []]
+    samples = [p for p in listed if p.get("sample")]
+    seen = set()
+    for p in samples:
+        if p["id"] in seen:
+            continue
+        seen.add(p["id"])
+        free_items.append('<li><span class="fp-label fp-label--free">Free sample</span> <a href="%s" download>%s</a> <span class="lp-fmt">(PDF)</span></li>' % (E(p["sample"]), E(p["title"])))
+    free_html = ""
+    if free_items:
+        more = pg.get("freeMore")
+        free_html = ('<section class="lp-free" aria-labelledby="lp-free-h"><h2 id="lp-free-h">Free to download</h2>'
+                     '<p>%s</p><ul class="lp-free-list">%s</ul>%s</section>') % (
+            "No sign-up needed. Free samples are real pages from the paid resources." if region == "uk" else "No sign-up needed. Free samples are real pages from the paid resources.",
+            "".join(free_items), ('<p><a class="btn btn--ghost btn--sm" href="%s">%s</a></p>' % (E(more[1]), E(more[0]))) if more else "")
+    others = [x for x in landing[region] if x["id"] != pg["id"]]
+    other_html = '<nav class="lp-more" aria-label="More collections"><h2>More collections</h2><ul>%s</ul></nav>' % "".join(
+        '<li><a href="%s">%s</a></li>' % (E(x["url"]), E(x["h1"])) for x in others)
+    intro = "".join('<p class="lede">%s</p>' % E(t) for t in pg["intro"])
+    ld_list = {"@context": "https://schema.org", "@type": "CollectionPage", "name": pg["h1"], "description": pg["desc"],
+               "url": SITE + pg["url"], "inLanguage": r["lang"], "isPartOf": {"@type": "WebSite", "name": r["brand"], "url": SITE + home},
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(listed), "itemListElement": [
+                   {"@type": "ListItem", "position": i + 1, "url": SITE + p["url"].split("#")[0] + ("#bundle" if "#bundle" in p["url"] else ""), "name": p["title"]}
+                   for i, p in enumerate(listed)]}}
+    ld_bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + home},
+        {"@type": "ListItem", "position": 2, "name": "Resources by topic", "item": SITE + hub},
+        {"@type": "ListItem", "position": 3, "name": pg["h1"], "item": SITE + pg["url"]}]}
+    extra = "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False).replace("</", "<\\/") for x in (ld_list, ld_bc))
+    out = head(pg["title"], pg["desc"], pg["url"], pg["image"], region, extra=extra, alt_url=pg.get("altUrl"))
+    out += shell_open("landing-" + pg["id"])
+    out += """  <section class="section lp-hero">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="%(home)s">Home</a> / <a href="%(hub)s">Resources by topic</a> / <span aria-current="page">%(h1)s</span></nav>
+      <h1>%(h1)s</h1>
+      %(intro)s
+      <p class="lp-key"><span class="fp-label fp-label--free">Free</span> free to download &nbsp; <span class="fp-label fp-label--paid">Paid</span> one-off payment on Gumroad, no subscription</p>
+    </div>
+  </section>
+  <section class="section paper-section">
+    <div class="container">
+      %(free)s
+      %(groups)s
+      %(other)s
+    </div>
+  </section>
+""" % dict(home=home, hub=hub, h1=E(pg["h1"]), intro=intro, free=free_html, groups=groups_html, other=other_html)
+    out += shell_close(region, "landing_" + pg["id"].replace("-", "_"))
+    return out, listed
+
+
+def landing_hub(region, landing):
+    r = REG[region]
+    url = "/resources" if region == "uk" else "/us/resources"
+    home = "/" if region == "uk" else "/us/"
+    title = "Resources by Topic | %s" % r["brand"]
+    if region == "uk":
+        desc = "Browse The Teacher Vault by topic: KS1 phonics, KS2 science, KS2 grammar and punctuation, primary school plays, teacher productivity tools and seasonal collections."
+        lede = "Find resources by topic. Each collection lists the free downloads first, then the paid resources and any bundles."
+    else:
+        desc = "Browse The Teacher Vault USA by topic: grade 3–5 science, elementary math, school plays and seasonal collections."
+        lede = "Find resources by topic. Each collection lists the free downloads first, then the paid resources and any bundles."
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Resources by topic", "url": SITE + url, "inLanguage": r["lang"],
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + pg["url"], "name": pg["h1"]} for i, pg in enumerate(landing[region])]}}
+    out = head(title, desc, url, landing[region][0]["image"], region, extra='<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False),
+               alt_url="/us/resources" if region == "uk" else "/resources")
+    out += shell_open("landing-hub")
+    cards = "".join('<li class="lp-hub-card"><a href="%s"><img src="%s" alt="" width="120" height="120" loading="lazy" decoding="async"><span><strong>%s</strong><span>%s</span></span></a></li>'
+                    % (E(pg["url"]), E(pg["image"]), E(pg["h1"]), E(pg["desc"].split(". ")[0] + ".")) for pg in landing[region])
+    out += """  <section class="section lp-hero"><div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="%s">Home</a> / <span aria-current="page">Resources by topic</span></nav>
+      <h1>Resources by topic</h1><p class="lede">%s</p></div></section>
+  <section class="section paper-section"><div class="container"><ul class="lp-hub">%s</ul>
+  <p class="pp-shoplink"><a class="btn btn--ghost" href="%s">Browse the full shop</a></p></div></section>
+""" % (home, E(lede), cards, r["shop"])
+    out += shell_close(region, "landing_hub")
+    return out
 
 
 # ---------------------------------------------------------------- JSON-LD
@@ -422,14 +605,23 @@ def product_page(p, items, catlist):
     sample_top = ('<a class="pp-sample-link" href="%s" download>Free sample (PDF) — try it before you buy</a>' % E(p["sample"])) if p.get("sample") else ""
     files_html = ('<h2>What you download</h2><ul class="tick-list">%s</ul>' % li(d["files"])) if d.get("files") else ""
     sections_html = "".join('<h2>%s</h2><div class="pp-section">%s</div>' % (E(x["title"]), x["html"]) for x in (d.get("sections") or []))
-    look = ('<p class="pp-look">%d real pages from the resource. Select a page to enlarge it.</p>' % len(previews)) if previews and p["resourceType"] != "Teacher app" else ""
+    if p.get("bundle"):
+        look = ('<p class="pp-look">The bundle cover and the cover of each product in it. Select an image to enlarge it.</p>') if previews else ""
+    else:
+        look = ('<p class="pp-look">%d real pages from the resource. Select a page to enlarge it.</p>' % len(previews)) if previews and p["resourceType"] != "Teacher app" else ""
     sample = ""
     if p.get("sample"):
         sample = ('<div class="pp-sample"><div><h2>Try a free sample</h2><p>%s Download it, print it and try it with your class before you buy.</p></div>'
                   '<a class="btn btn--ghost" href="%s" download>Download the free sample (PDF)</a></div>') % (E(p.get("sampleNote") or ""), E(p["sample"]))
+    is_bundle = bool(p.get("bundle"))
+    includes_html = bundle_table(p, items) if is_bundle else '<h2>What&rsquo;s included</h2><ul class="tick-list">%s</ul>' % li(d.get("includes") or [p["summary"]])
+    bundle_line = bundle_buyline(p, items) if is_bundle else ""
+    callout = "" if is_bundle else bundle_callout(p, items)
     rel = related(p, items)
-    rel_html = ('<section class="section paper-section"><div class="container"><div class="section-head"><h2>You might also like</h2></div>%s</div></section>'
-                % grid(rel)) if rel else ""
+    topics = topic_links(p, LANDING)
+    topics_html = ('<p class="pp-topics">Browse more: %s</p>' % ", ".join('<a href="%s">%s resources</a>' % (E(u), E(l)) for u, l in topics)) if topics else ""
+    rel_html = ('<section class="section paper-section"><div class="container"><div class="section-head"><h2>You might also like</h2></div>%s%s</div></section>'
+                % (grid(rel), topics_html)) if rel else ""
     faq = d.get("faq") or generic_faq(p)
     faq_html = "".join('<details class="pp-faq"><summary>%s</summary><p>%s</p></details>' % (E(q), E(a)) for q, a in faq)
     catlinks = " ".join('<a class="pp-tag" href="%s?cat=%s">%s</a>' % (r["shop"], E(c), E(cat_label(c, region, catlist))) for c in p["categories"])
@@ -439,7 +631,7 @@ def product_page(p, items, catlist):
       <div class="pp-grid">
         <div class="pp-gallery">
           <button type="button" class="pp-main" data-full="%(image)s" data-alt="%(coveralt)s" aria-label="Enlarge the cover image"><img src="%(image)s" alt="%(coveralt)s" width="%(cw)s" height="%(ch)s" fetchpriority="high" decoding="async"></button>
-          <ul class="pp-thumbs" aria-label="Preview pages (select to enlarge)">%(thumbs)s</ul>
+          <ul class="pp-thumbs%(thumbcls)s" aria-label="Preview pages (select to enlarge)">%(thumbs)s</ul>
           %(look)s
         </div>
         <div class="pp-info">
@@ -448,11 +640,13 @@ def product_page(p, items, catlist):
           <p class="lede">%(summary)s</p>
           <div class="pp-buybox">
             <p class="pp-price">%(price)s <span>one-off payment</span></p>
+            %(bundle_line)s
             %(buy)s
             %(sample_top)s
             <p class="pp-tax">%(tax)s</p>
             <ul class="pp-assure"><li>Instant digital download</li><li>No subscription</li><li>%(lic_short)s</li></ul>
           </div>
+          %(callout)s
           <dl class="pp-facts">%(facts)s</dl>
         </div>
       </div>
@@ -462,7 +656,7 @@ def product_page(p, items, catlist):
     <div class="container pp-body">
       <div class="pp-main-col">
         %(intro)s
-        <h2>What&rsquo;s included</h2><ul class="tick-list">%(includes)s</ul>
+        %(includes)s
         %(objectives)s
         %(curriculum)s
         %(differentiation)s
@@ -486,7 +680,7 @@ def product_page(p, items, catlist):
            thumbs=thumbs, catlinks=catlinks, summary=E(p["summary"]), price=E(money(p)), buy=buy_button(p),
            buy2=buy_button(p, "Buy now", "btn btn--primary"), tax=E(tax_note(p)), licence=r["licence"], LicenceCap=r["licence"].capitalize(),
            facts=facts_html, intro=('<p class="pp-intro">%s</p>' % E(d["intro"])) if d.get("intro") else "",
-           includes=li(d.get("includes") or [p["summary"]]),
+           includes=includes_html, bundle_line=bundle_line, callout=callout, thumbcls=" pp-thumbs--bundle" if is_bundle else "",
            objectives=('<h2>Learning objectives</h2><ul class="tick-list">%s</ul>' % li(d["objectives"])) if d.get("objectives") else "",
            curriculum=('<h2>Curriculum links</h2><ul class="tick-list">%s</ul>' % li(d["curriculum"])) if d.get("curriculum") else "",
            differentiation=('<h2>Differentiation</h2><ul class="tick-list">%s</ul>' % li(d["differentiation"])) if d.get("differentiation") else "",
@@ -541,9 +735,10 @@ def extras_block(p, items):
     rel = related(p, items)
     faq = "".join('<details class="pp-faq"><summary>%s</summary><p>%s</p></details>' % (E(q), E(a)) for q, a in ((p.get("details") or {}).get("faq") or []) + generic_faq(p))
     gal = gallery_block(p)
+    callout = bundle_callout(p, items)
     return ("""<!--catalogue:extras:start--><section class="section catalogue-extras" aria-label="Buying information">
     <div class="container">
-      """ + gal + """
+      """ + callout.replace("%", "%%") + gal + """
       <div class="pp-infobar">
         <div class="pp-panel"><h2>Price and tax</h2><p><strong>%(price)s</strong>, one-off payment. %(tax)s</p></div>
         <div class="pp-panel"><h2>Instant download</h2><p>Pay securely on Gumroad, our online store, and the download link appears straight away on screen and by email. Nothing is posted.</p></div>
@@ -693,6 +888,8 @@ def write_generated(f, new, report):
 
 
 def main():
+    global LANDING
+    LANDING = load_landing()
     catlist = cats()
     report = []
     allitems = {}
@@ -710,6 +907,16 @@ def main():
         update_home(region, items, catlist, report)
     update_store(allitems["us"], report)
     urls = [("/shop", TODAY), ("/us/shop", TODAY), ("/news", TODAY), ("/us/news", TODAY)]
+    for region in ("uk", "us"):
+        if not LANDING.get(region):
+            continue
+        hub = "/resources" if region == "uk" else "/us/resources"
+        write_generated(page_file(hub), landing_hub(region, LANDING), report)
+        urls.append((hub, TODAY))
+        for pg in LANDING[region]:
+            html_out, _ = landing_page(region, pg, allitems[region], LANDING)
+            write_generated(page_file(pg["url"]), html_out, report)
+            urls.append((pg["url"], TODAY))
     for region in ("uk", "us"):
         urls += [(p["url"], p["added"]) for p in visible(allitems[region]) if "#" not in p["url"]]
     update_sitemap(urls, report)

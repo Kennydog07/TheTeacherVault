@@ -8,7 +8,7 @@
   "url": "/us/grades-3-5-earth-space-science-diagrams",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grades-3-5-earth-space-science-diagrams",
-  "price": "14.00",
+  "price": "14.99",
   "currency": "USD",
   "categories": [
    "illustrated",
@@ -142,7 +142,7 @@
   "url": "/us/grades-3-5-life-science-diagrams",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grades-3-5-life-science-diagrams",
-  "price": "21.00",
+  "price": "14.99",
   "currency": "USD",
   "categories": [
    "illustrated",
@@ -276,7 +276,7 @@
   "url": "/us/grades-3-5-physical-science-diagrams",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grades-3-5-physical-science-diagrams",
-  "price": "19.00",
+  "price": "14.99",
   "currency": "USD",
   "categories": [
    "illustrated",
@@ -641,7 +641,7 @@
   "url": "/us/grade-3-fractions-worksheets",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-3-fractions-worksheets",
-  "price": "3.00",
+  "price": "3.99",
   "currency": "USD",
   "categories": [
    "maths"
@@ -757,7 +757,7 @@
   "url": "/us/grade-2-money-word-problems",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-2-money-word-problems",
-  "price": "2.00",
+  "price": "2.99",
   "currency": "USD",
   "categories": [
    "maths"
@@ -872,7 +872,7 @@
   "url": "/us/grade-3-winter-math-review",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/grade-3-winter-math-review",
-  "price": "2.75",
+  "price": "2.99",
   "currency": "USD",
   "categories": [
    "maths",
@@ -1351,7 +1351,7 @@
   "url": "/us/black-history-month-reading-grades-2-3",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/black-history-month-reading-grades-2-3",
-  "price": "6.00",
+  "price": "5.99",
   "currency": "USD",
   "categories": [
    "english",
@@ -1476,7 +1476,7 @@
   "url": "/us/presidents-day-reading-grade-2",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/presidents-day-reading-grade-2",
-  "price": "2.50",
+  "price": "3.99",
   "currency": "USD",
   "categories": [
    "english",
@@ -1592,7 +1592,7 @@
   "url": "/us/groundhog-day-reading-grade-2",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/groundhog-day-reading-grade-2",
-  "price": "4.00",
+  "price": "3.99",
   "currency": "USD",
   "categories": [
    "english",
@@ -1707,7 +1707,7 @@
   "url": "/us/100th-day-of-school-grade-2",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/100th-day-of-school-grade-2",
-  "price": "4.95",
+  "price": "4.99",
   "currency": "USD",
   "categories": [
    "maths",
@@ -2168,7 +2168,7 @@
   "url": "/us/thanksgiving-kids-table-pack",
   "page": "template",
   "buyUrl": "https://teachervault.gumroad.com/l/us-thanksgiving-kids-table",
-  "price": "6.99",
+  "price": "5.99",
   "currency": "USD",
   "categories": [
    "seasonal"
@@ -3901,12 +3901,12 @@
  {
   "id": "original-plays-bundle-us",
   "storeKey": "all-5-original-plays-bundle-us",
-  "status": "coming-soon",
+  "status": "live",
   "title": "All 5 Original School Plays Bundle",
-  "summary": "Five original school plays in one bundle: a play for every grade from kindergarten up. Coming soon.",
-  "url": "/us/school-plays#bundle",
-  "page": "existing",
-  "buyUrl": "",
+  "summary": "All five original Teacher Vault school plays in one download: The Odd Sock, The Moon Who Was Scared of the Dark, Trash Day Rebellion!, Lost and Found and Unit 7 Wants a Birthday.",
+  "url": "/us/school-plays-bundle",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/us-school-plays-bundle",
   "price": "34.99",
   "currency": "USD",
   "categories": [
@@ -3915,13 +3915,12 @@
   ],
   "subject": "Drama",
   "resourceType": "Bundle",
-  "format": "PDF + audio",
+  "format": "PDF",
   "pages": null,
   "gradeBands": [
    "K",
    "1-2",
-   "3-5",
-   "6-8"
+   "3-5"
   ],
   "grades": [
    "K",
@@ -3929,19 +3928,322 @@
    "2",
    "3",
    "4",
-   "5",
-   "6",
-   "7",
-   "8"
+   "5"
   ],
   "ageMin": 5,
-  "ageMax": 14,
-  "image": "/images/us-products/plays/the-odd-sock.webp",
-  "previews": [],
+  "ageMax": 11,
+  "image": "/images/products/original-plays-bundle-us/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/original-plays-bundle-us/bundle-wide.webp",
+    "thumb": "/images/products/original-plays-bundle-us/bundle-wide-thumb.webp",
+    "alt": "All 5 Original School Plays Bundle: the 5 products in the bundle"
+   },
+   {
+    "src": "/images/products/play-the-odd-sock-us/cover.webp",
+    "thumb": "/images/products/play-the-odd-sock-us/cover.webp",
+    "alt": "Cover of The Odd Sock (School Play)"
+   },
+   {
+    "src": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/cover.webp",
+    "thumb": "/images/products/play-the-moon-who-was-scared-of-the-dark-us/cover.webp",
+    "alt": "Cover of The Moon Who Was Scared of the Dark (School Play)"
+   },
+   {
+    "src": "/images/products/play-trash-day-rebellion/cover.webp",
+    "thumb": "/images/products/play-trash-day-rebellion/cover.webp",
+    "alt": "Cover of Trash Day Rebellion! (School Play)"
+   },
+   {
+    "src": "/images/products/play-lost-and-found/cover.webp",
+    "thumb": "/images/products/play-lost-and-found/cover.webp",
+    "alt": "Cover of Lost and Found (School Play)"
+   },
+   {
+    "src": "/images/products/play-unit-7-wants-a-birthday-us/cover.webp",
+    "thumb": "/images/products/play-unit-7-wants-a-birthday-us/cover.webp",
+    "alt": "Cover of Unit 7 Wants a Birthday (School Play)"
+   }
+  ],
   "sample": null,
   "lowInk": false,
   "value": true,
   "featured": false,
-  "added": "2026-12-01"
+  "bundle": [
+   "play-the-odd-sock",
+   "play-the-moon-who-was-scared-of-the-dark",
+   "play-trash-day-rebellion",
+   "play-lost-and-found",
+   "play-unit-7-wants-a-birthday"
+  ],
+  "added": "2026-12-01",
+  "details": {
+   "intro": "All five original Teacher Vault school plays (US editions, US Letter) in one download.",
+   "includes": [
+    "The Odd Sock (School Play) (19 pages): A funny, warm-hearted play about being different, for Pre-K, Kindergarten and Grade 1.",
+    "The Moon Who Was Scared of the Dark (School Play) (20 pages): A gentle play about facing fears with friends.",
+    "Trash Day Rebellion! (School Play) (19 pages): A funny play about caring for our planet.",
+    "Lost and Found (School Play) (21 pages): The lost and found box comes alive, and everything in it is trying to get home.",
+    "Unit 7 Wants a Birthday (School Play) (21 pages): A classroom robot takes everything literally until the class teaches it what really makes someone special."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 5 products, plus a Start-Here file."
+   ]
+  },
+  "seo": {
+   "title": "All 5 Original School Plays Bundle | 5 Resources in One Download | The Teacher Vault USA",
+   "description": "All five original Teacher Vault school plays in one download: The Odd Sock, The Moon Who Was Scared of the Dark, Trash Day Rebellion!, Lost and Found and Unit 7 Wants a Birthday."
+  },
+  "newsletterCampaign": "bundle_original_plays_bundle_us"
+ },
+ {
+  "id": "grades-3-5-illustrated-science-collection",
+  "storeKey": "grades-3-5-illustrated-science-collection",
+  "status": "live",
+  "title": "Grades 3–5 Illustrated Science Collection: Earth & Space, Life and Physical Science",
+  "summary": "All three Grades 3–5 illustrated science diagram sets (Earth & Space, Life and Physical Science), with labeling sheets, answer keys, posters and NGSS connections.",
+  "url": "/us/grades-3-5-illustrated-science-collection",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/grades-3-5-illustrated-science-collection",
+  "price": "31.99",
+  "currency": "USD",
+  "categories": [
+   "bundles",
+   "illustrated",
+   "science"
+  ],
+  "subject": "Science",
+  "resourceType": "Bundle",
+  "format": "PDF",
+  "pages": null,
+  "gradeBands": [
+   "3-5"
+  ],
+  "grades": [
+   "3",
+   "4",
+   "5"
+  ],
+  "ageMin": 8,
+  "ageMax": 11,
+  "image": "/images/products/grades-3-5-illustrated-science-collection/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/grades-3-5-illustrated-science-collection/bundle-wide.webp",
+    "thumb": "/images/products/grades-3-5-illustrated-science-collection/bundle-wide-thumb.webp",
+    "alt": "Grades 3–5 Illustrated Science Collection: the 3 products in the bundle"
+   },
+   {
+    "src": "/images/us-products/grades-3-5-earth-space-science-diagrams.webp",
+    "thumb": "/images/us-products/grades-3-5-earth-space-science-diagrams.webp",
+    "alt": "Cover of Grades 3–5 Earth & Space Science Illustrated Diagrams"
+   },
+   {
+    "src": "/images/us-products/grades-3-5-life-science-diagrams.webp",
+    "thumb": "/images/us-products/grades-3-5-life-science-diagrams.webp",
+    "alt": "Cover of Grades 3–5 Life Science Illustrated Diagrams"
+   },
+   {
+    "src": "/images/us-products/grades-3-5-physical-science-diagrams.webp",
+    "thumb": "/images/us-products/grades-3-5-physical-science-diagrams.webp",
+    "alt": "Cover of Grades 3–5 Physical Science Illustrated Diagrams"
+   }
+  ],
+  "sample": null,
+  "lowInk": false,
+  "value": true,
+  "featured": false,
+  "bundle": [
+   "grades-3-5-earth-space-science-diagrams",
+   "grades-3-5-life-science-diagrams",
+   "grades-3-5-physical-science-diagrams"
+  ],
+  "added": "2027-01-01",
+  "details": {
+   "intro": "All three Grades 3–5 illustrated science diagram sets in one download: Earth and space science, life science and physical science.",
+   "includes": [
+    "Grades 3–5 Earth & Space Science Illustrated Diagrams (39 pages): 9 illustrated diagrams, 9 Level 1 and 9 Level 2 labeling sheets, explained answer keys, 3 posters and an NGSS connections page.",
+    "Grades 3–5 Life Science Illustrated Diagrams (39 pages): 9 illustrated diagrams, 9 Level 1 and 9 Level 2 labeling sheets, explained answer keys, 3 posters and an NGSS connections page.",
+    "Grades 3–5 Physical Science Illustrated Diagrams (39 pages): 9 illustrated diagrams, 9 Level 1 and 9 Level 2 labeling sheets, explained answer keys, 3 posters and an NGSS connections page."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 3 products, plus a Start-Here file."
+   ]
+  },
+  "seo": {
+   "title": "Grades 3–5 Illustrated Science Collection | 3 Resources in One Download | The Teacher Vault USA",
+   "description": "All three Grades 3–5 illustrated science diagram sets (Earth & Space, Life and Physical Science), with labeling sheets, answer keys, posters and NGSS connections."
+  },
+  "newsletterCampaign": "bundle_grades_3_5_illustrated_science_collection"
+ },
+ {
+  "id": "elementary-math-practice-collection",
+  "storeKey": "elementary-math-practice-collection",
+  "status": "live",
+  "title": "Elementary Math Practice Collection: 2nd Grade Money, 3rd Grade Fractions and Multiplication Facts",
+  "summary": "Three elementary math printables: 2nd Grade Money Worksheets, 3rd Grade Fractions Worksheets and the Screen-Free Multiplication Facts Pack.",
+  "url": "/us/elementary-math-practice-collection",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/elementary-math-practice-collection",
+  "price": "7.99",
+  "currency": "USD",
+  "categories": [
+   "bundles",
+   "maths"
+  ],
+  "subject": "Math",
+  "resourceType": "Bundle",
+  "format": "PDF",
+  "pages": null,
+  "gradeBands": [
+   "1-2",
+   "3-5"
+  ],
+  "grades": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "ageMin": 7,
+  "ageMax": 11,
+  "image": "/images/products/elementary-math-practice-collection/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/elementary-math-practice-collection/bundle-wide.webp",
+    "thumb": "/images/products/elementary-math-practice-collection/bundle-wide-thumb.webp",
+    "alt": "Elementary Math Practice Collection: the 3 products in the bundle"
+   },
+   {
+    "src": "/images/products/grade-2-money-word-problems/cover.webp",
+    "thumb": "/images/products/grade-2-money-word-problems/cover.webp",
+    "alt": "Cover of 2nd Grade Money Worksheets"
+   },
+   {
+    "src": "/images/products/grade-3-fractions-worksheets/cover.webp",
+    "thumb": "/images/products/grade-3-fractions-worksheets/cover.webp",
+    "alt": "Cover of 3rd Grade Fractions Worksheets"
+   },
+   {
+    "src": "/images/products/screen-free-multiplication-facts-pack/cover.webp",
+    "thumb": "/images/products/screen-free-multiplication-facts-pack/cover.webp",
+    "alt": "Cover of Screen-Free Multiplication Facts Pack"
+   }
+  ],
+  "sample": null,
+  "lowInk": false,
+  "value": true,
+  "featured": false,
+  "bundle": [
+   "grade-2-money-word-problems",
+   "grade-3-fractions-worksheets",
+   "screen-free-multiplication-facts-pack"
+  ],
+  "added": "2027-01-01",
+  "details": {
+   "intro": "Three elementary math printables for Grades 2–5: money, fractions and multiplication facts.",
+   "includes": [
+    "2nd Grade Money Worksheets (34 pages): 20 worksheets on counting coins, bills and money word problems, with Core and Stretch levels and answer keys.",
+    "3rd Grade Fractions Worksheets (32 pages): 20 worksheets on equal parts, fractions on a number line, equivalent and comparing fractions, a fraction wall anchor chart and explained answer keys.",
+    "Screen-Free Multiplication Facts Pack (22 pages): Six weeks of practice for the 2s through 12s and related division facts: six screen-free games, 12 practice sheets, a progress tracker and answer keys."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 3 products, plus a Start-Here file."
+   ]
+  },
+  "seo": {
+   "title": "Elementary Math Practice Collection | 3 Resources in One Download | The Teacher Vault USA",
+   "description": "Three elementary math printables: 2nd Grade Money Worksheets, 3rd Grade Fractions Worksheets and the Screen-Free Multiplication Facts Pack."
+  },
+  "newsletterCampaign": "bundle_elementary_math_practice_collection"
+ },
+ {
+  "id": "teacher-productivity-pro-bundle-us",
+  "storeKey": "teacher-productivity-pro-bundle-us",
+  "status": "live",
+  "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+  "summary": "Five offline teacher apps (US edition) in one download: Report Writer Pro, Mark My Class Pro, Feedback Fixer Pro, Rubric Generator Pro and Task Twist Pro.",
+  "url": "/us/teacher-productivity-pro-bundle",
+  "page": "template",
+  "buyUrl": "https://teachervault.gumroad.com/l/teacher-productivity-pro-bundle-us",
+  "price": "16.99",
+  "currency": "USD",
+  "categories": [
+   "bundles",
+   "productivity"
+  ],
+  "subject": "Teacher productivity",
+  "resourceType": "Bundle",
+  "format": "Offline HTML apps",
+  "pages": null,
+  "gradeBands": [
+   "Teachers"
+  ],
+  "grades": [],
+  "ageMin": null,
+  "ageMax": null,
+  "image": "/images/products/teacher-productivity-pro-bundle-us/bundle.webp",
+  "previews": [
+   {
+    "src": "/images/products/teacher-productivity-pro-bundle-us/bundle-wide.webp",
+    "thumb": "/images/products/teacher-productivity-pro-bundle-us/bundle-wide-thumb.webp",
+    "alt": "Teacher Productivity Pro Bundle: the 5 products in the bundle"
+   },
+   {
+    "src": "/images/us-products/report-writer-pro.webp",
+    "thumb": "/images/us-products/report-writer-pro.webp",
+    "alt": "Cover of Report Writer Pro"
+   },
+   {
+    "src": "/images/us-products/mark-my-class-pro.webp",
+    "thumb": "/images/us-products/mark-my-class-pro.webp",
+    "alt": "Cover of Mark My Class Pro"
+   },
+   {
+    "src": "/images/us-products/feedback-fixer-pro.webp",
+    "thumb": "/images/us-products/feedback-fixer-pro.webp",
+    "alt": "Cover of Feedback Fixer Pro"
+   },
+   {
+    "src": "/images/us-products/rubric-generator-pro.webp",
+    "thumb": "/images/us-products/rubric-generator-pro.webp",
+    "alt": "Cover of Rubric Generator Pro"
+   },
+   {
+    "src": "/images/us-products/task-twist-pro.webp",
+    "thumb": "/images/us-products/task-twist-pro.webp",
+    "alt": "Cover of Task Twist Pro"
+   }
+  ],
+  "sample": null,
+  "lowInk": false,
+  "value": true,
+  "featured": false,
+  "bundle": [
+   "report-writer-pro",
+   "mark-my-class-pro",
+   "feedback-fixer-pro",
+   "rubric-generator-pro",
+   "task-twist-pro"
+  ],
+  "added": "2027-01-01",
+  "details": {
+   "intro": "Five offline teacher apps (US edition) that help with report cards, grading, feedback, rubrics and differentiation.",
+   "includes": [
+    "Report Writer Pro (Offline HTML app + Start Here guide): Report card comments for a whole class, written in US grade-level language and ready to edit.",
+    "Mark My Class Pro (Offline HTML app + Start Here guide): Turns assessment scores into class insight, showing misconceptions and reteaching priorities.",
+    "Feedback Fixer Pro (Offline HTML app + Start Here guide): Generates structured student feedback, for individuals or whole classes.",
+    "Rubric Generator Pro (Offline HTML app + Start Here guide): Builds editable rubrics with up to 8 criteria, custom level labels, weightings and a score calculator.",
+    "Task Twist Pro (Offline HTML app + Start Here guide): Turns one classroom task into several levels of support and challenge."
+   ],
+   "files": [
+    "One ZIP download with a folder for each of the 5 products, plus a Start-Here file."
+   ]
+  },
+  "seo": {
+   "title": "Teacher Productivity Pro Bundle | 5 Resources in One Download | The Teacher Vault USA",
+   "description": "Five offline teacher apps (US edition) in one download: Report Writer Pro, Mark My Class Pro, Feedback Fixer Pro, Rubric Generator Pro and Task Twist Pro."
+  },
+  "newsletterCampaign": "bundle_teacher_productivity_pro_bundle_us"
  }
 ]
