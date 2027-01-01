@@ -1,0 +1,625 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "The Teacher Vault — new resources",
+ "home_page_url": "https://theteachervault.com/",
+ "feed_url": "https://theteachervault.com/feed.json",
+ "language": "en-GB",
+ "items": [
+  {
+   "id": "https://theteachervault.com/teacher-productivity-pro-bundle",
+   "url": "https://theteachervault.com/teacher-productivity-pro-bundle",
+   "title": "Teacher Productivity Pro Bundle: Five Offline Teacher Apps",
+   "summary": "Five offline teacher apps in one download: Report Writer Pro, Mark My Class Pro, Feedback Fixer Pro, Rubric Generator Pro and Task Twist Pro.",
+   "image": "https://theteachervault.com/images/products/teacher-productivity-pro-bundle/bundle.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "bundles",
+    "productivity"
+   ],
+   "_price": {
+    "amount": "14.16",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/primary-english-literacy-collection",
+   "url": "https://theteachervault.com/primary-english-literacy-collection",
+   "title": "Primary English and Literacy Collection: Grammar, Punctuation, Phonics, Spellings and Reading",
+   "summary": "Six English resources from Year 1 to Upper KS2: grammar and punctuation toolkits, the Year 1 Phonics Screening Check toolkit, Year 1 and Year 2 spellings, and Year 2 reading practice papers.",
+   "image": "https://theteachervault.com/images/products/primary-english-literacy-collection/bundle.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "bundles",
+    "english"
+   ],
+   "_price": {
+    "amount": "19.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks1-phonics-reading-collection",
+   "url": "https://theteachervault.com/ks1-phonics-reading-collection",
+   "title": "KS1 Phonics and Reading Collection: Phonics Check, Spellings and Reading Papers",
+   "summary": "Four KS1 resources: the Year 1 Phonics Screening Check toolkit, Year 1 and Year 2 weekly spellings and tests, and Year 2 reading practice papers.",
+   "image": "https://theteachervault.com/images/products/ks1-phonics-reading-collection/bundle.webp",
+   "date_published": "2027-01-01T09:00:00+00:00",
+   "tags": [
+    "bundles",
+    "english"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks2-science-diagrams-rocks-earth-space",
+   "url": "https://theteachervault.com/ks2-science-diagrams-rocks-earth-space",
+   "title": "KS2 Science Illustrated Diagrams: Rocks, Earth & Space",
+   "summary": "Eight watercolour-style KS2 science diagrams (rocks, fossils, soil, volcanoes, the water cycle, the solar system, Sun, Earth and Moon, and day and night) with two levels of labelling sheet, answer keys, three posters and a low-ink edition.",
+   "image": "https://theteachervault.com/images/printables/ks2-science-diagrams-rocks-earth-space.webp",
+   "date_published": "2026-12-28T09:00:00+00:00",
+   "tags": [
+    "illustrated",
+    "science"
+   ],
+   "_price": {
+    "amount": "7.49",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y1-weekly-spellings",
+   "url": "https://theteachervault.com/y1-weekly-spellings",
+   "title": "Year 1 Weekly Spellings & Tests",
+   "summary": "A full year of Year 1 spelling: 36 weekly practice pages covering the Year 1 Appendix 1 spellings and all 45 common exception words, weekly tests with dictation, read-aloud scripts and three termly check-ups.",
+   "image": "https://theteachervault.com/images/products/y1-weekly-spellings/cover.webp",
+   "date_published": "2026-12-21T09:00:00+00:00",
+   "tags": [
+    "english"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y2-weekly-spellings",
+   "url": "https://theteachervault.com/y2-weekly-spellings",
+   "title": "Year 2 Weekly Spellings & Tests",
+   "summary": "A full year of Year 2 spelling: 30 weekly practice pages covering every Year 2 rule and all 64 common exception words, weekly tests with dictation, read-aloud scripts and three KS1-style practice tests.",
+   "image": "https://theteachervault.com/images/products/y2-weekly-spellings/cover.webp",
+   "date_published": "2026-12-15T09:00:00+00:00",
+   "tags": [
+    "english"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y2-reading-practice-papers",
+   "url": "https://theteachervault.com/y2-reading-practice-papers",
+   "title": "Year 2 Reading Practice Papers",
+   "summary": "Two full sets of Year 2 reading practice papers in the optional KS1 SATs style (Paper 1 and Paper 2), every question labelled 1a–1e, mark schemes with reasons, gap grids and Fix-it pages.",
+   "image": "https://theteachervault.com/images/products/y2-reading-practice-papers/cover.webp",
+   "date_published": "2026-12-14T09:00:00+00:00",
+   "tags": [
+    "english",
+    "revision"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y2-arithmetic-practice-papers",
+   "url": "https://theteachervault.com/y2-arithmetic-practice-papers",
+   "title": "Year 2 Arithmetic Practice Papers",
+   "summary": "Six Year 2 arithmetic practice papers in three sets for January to May, in the optional KS1 SATs Paper 1 format, with answers and methods, gap grids and 13 Fix-it practice pages.",
+   "image": "https://theteachervault.com/images/products/y2-arithmetic-practice-papers/cover.webp",
+   "date_published": "2026-12-11T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "revision"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks2-christmas-spag-mini-tests",
+   "url": "https://theteachervault.com/ks2-christmas-spag-mini-tests",
+   "title": "KS2 Christmas SPaG Mini-Tests",
+   "summary": "Four short Christmas SPaG sessions for each of Years 3, 4, 5 and 6: 128 grammar and punctuation questions, 64 statutory-list spellings, explained answers and a gap finder for every year group.",
+   "image": "https://theteachervault.com/images/products/ks2-christmas-spag-mini-tests/cover.webp",
+   "date_published": "2026-12-07T09:00:00+00:00",
+   "tags": [
+    "english",
+    "seasonal",
+    "revision"
+   ],
+   "_price": {
+    "amount": "2.92",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks1-christmas-reading-comprehension",
+   "url": "https://theteachervault.com/ks1-christmas-reading-comprehension",
+   "title": "KS1 Christmas & Winter Reading Comprehension",
+   "summary": "Eight festive and winter reading texts, each written twice for Year 1 and Year 2, with KS1-style questions labelled 1a–1e, explained answers, a class skills tracker and a low-ink version.",
+   "image": "https://theteachervault.com/images/products/ks1-christmas-reading-comprehension/cover.webp",
+   "date_published": "2026-12-04T09:00:00+00:00",
+   "tags": [
+    "english",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "2.49",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y6-evolution-inheritance-toolkit",
+   "url": "https://theteachervault.com/y6-evolution-inheritance-toolkit",
+   "title": "Year 6 Evolution & Inheritance Toolkit",
+   "summary": "A complete Year 6 Evolution and inheritance unit: six sessions with teacher pages, Support, Core and Stretch worksheets, answers that explain why, before-and-after checks, two practicals and 16 display slides.",
+   "image": "https://theteachervault.com/images/products/y6-evolution-inheritance-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "science"
+   ],
+   "_price": {
+    "amount": "7.49",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y6-classifying-living-things-toolkit",
+   "url": "https://theteachervault.com/y6-classifying-living-things-toolkit",
+   "title": "Year 6 Classifying Living Things Toolkit",
+   "summary": "A complete Year 6 classification unit: six sessions with teacher pages, Support, Core and Stretch worksheets, answers that explain why, before-and-after checks, two practicals and 16 display slides.",
+   "image": "https://theteachervault.com/images/products/y6-classifying-living-things-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "science"
+   ],
+   "_price": {
+    "amount": "11.66",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y5-earth-and-space-toolkit",
+   "url": "https://theteachervault.com/y5-earth-and-space-toolkit",
+   "title": "Year 5 Earth & Space Toolkit",
+   "summary": "A complete Year 5 Earth and space unit: six sessions with teacher pages, Support, Core and Stretch worksheets, answers that explain why, before-and-after checks, two practicals and 16 display slides.",
+   "image": "https://theteachervault.com/images/products/y5-earth-and-space-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "science"
+   ],
+   "_price": {
+    "amount": "11.66",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y4-states-of-matter-toolkit",
+   "url": "https://theteachervault.com/y4-states-of-matter-toolkit",
+   "title": "Year 4 States of Matter Toolkit",
+   "summary": "A complete Year 4 States of matter unit: six sessions with teacher pages, Support, Core and Stretch worksheets, answers that explain why, before-and-after checks, two practicals and 16 display slides.",
+   "image": "https://theteachervault.com/images/products/y4-states-of-matter-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "science"
+   ],
+   "_price": {
+    "amount": "7.49",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y3-light-toolkit",
+   "url": "https://theteachervault.com/y3-light-toolkit",
+   "title": "Year 3 Light Toolkit",
+   "summary": "A complete Year 3 Light unit: six sessions with teacher pages, Support, Core and Stretch worksheets, answers that explain why, before-and-after checks, two practicals and 16 display slides.",
+   "image": "https://theteachervault.com/images/products/y3-light-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "science"
+   ],
+   "_price": {
+    "amount": "7.49",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y3-animals-including-humans-toolkit",
+   "url": "https://theteachervault.com/y3-animals-including-humans-toolkit",
+   "title": "Year 3 Animals, Including Humans Toolkit",
+   "summary": "A complete Year 3 Animals, including humans unit: six sessions with teacher pages, Support, Core and Stretch worksheets, answers that explain why, before-and-after checks, two practicals and 16 display slides.",
+   "image": "https://theteachervault.com/images/products/y3-animals-including-humans-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "science"
+   ],
+   "_price": {
+    "amount": "7.49",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/y1-phonics-screening-check-toolkit",
+   "url": "https://theteachervault.com/y1-phonics-screening-check-toolkit",
+   "title": "Year 1 Phonics Screening Check Toolkit",
+   "summary": "Four mock phonics screening checks, eight practice sheets, score sheets and a gap finder for Year 1 (and Year 2 retakes). Teacher book, pupil book and low-ink versions. Practice materials, not official STA papers.",
+   "image": "https://theteachervault.com/images/products/y1-phonics-screening-check-toolkit/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "english",
+    "revision"
+   ],
+   "_price": {
+    "amount": "4.16",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks2-christmas-maths-mysteries",
+   "url": "https://theteachervault.com/ks2-christmas-maths-mysteries",
+   "title": "KS2 Christmas Maths Mysteries",
+   "summary": "A festive maths whodunnit written at four levels for Years 3, 4, 5 and 6. Five clues of real maths, a built-in self-check, answers with working and low-ink versions.",
+   "image": "https://theteachervault.com/images/products/ks2-christmas-maths-mysteries/cover.webp",
+   "date_published": "2026-12-01T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "2.08",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/upper-ks2-grammar-toolkit",
+   "url": "https://theteachervault.com/upper-ks2-grammar-toolkit",
+   "title": "Upper KS2 Grammar Toolkit",
+   "summary": "98 printable A4 pages to teach every Year 5–6 grammar objective, with Support, Core and Stretch sheets, answers that explain why, before-and-after checks and 18 display slides.",
+   "image": "https://theteachervault.com/images/products/upper-ks2-grammar-toolkit/cover.webp",
+   "date_published": "2026-11-12T09:00:00+00:00",
+   "tags": [
+    "english"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/thanksgiving-kids-table-pack",
+   "url": "https://theteachervault.com/thanksgiving-kids-table-pack",
+   "title": "Thanksgiving Kids’ Table Activity Pack",
+   "summary": "Keep the kids’ table happy, busy and grateful this Thanksgiving: an 11-page printable A4 PDF with table bingo, a placemat, word search, maze, gratitude cards and a full answer key.",
+   "image": "https://theteachervault.com/images/products/thanksgiving-kids-table-pack/cover.webp",
+   "date_published": "2026-11-11T09:00:00+00:00",
+   "tags": [
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "4.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks2-punctuation-toolkit",
+   "url": "https://theteachervault.com/ks2-punctuation-toolkit",
+   "title": "KS2 Punctuation Toolkit",
+   "summary": "53 printable A4 pages to teach, practise and check every KS2 punctuation objective, with Support, Core and Stretch sheets, health checks and answer keys that explain why.",
+   "image": "https://theteachervault.com/images/products/ks2-punctuation-toolkit/cover.webp",
+   "date_published": "2026-11-11T09:00:00+00:00",
+   "tags": [
+    "english"
+   ],
+   "_price": {
+    "amount": "5.82",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/cold-day-indoor-activity-pack",
+   "url": "https://theteachervault.com/cold-day-indoor-activity-pack",
+   "title": "Cold Day Indoor Activity Pack",
+   "summary": "Turn a stuck-indoors day into a brilliant one: a 12-page printable A4 PDF of screen-free activities with boredom busters, kitchen science, a weather log, word search, maze and family bingo.",
+   "image": "https://theteachervault.com/images/products/cold-day-indoor-activity-pack/cover.webp",
+   "date_published": "2026-11-11T09:00:00+00:00",
+   "tags": [
+    "seasonal",
+    "classroom"
+   ],
+   "_price": {
+    "amount": "4.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/christmas-countdown-planner-2026",
+   "url": "https://theteachervault.com/christmas-countdown-planner-2026",
+   "title": "6-Week Christmas Countdown Planner 2026",
+   "summary": "Six weeks to Christmas, one calm plan: an 11-page printable A4 planner for Christmas 2026 with weekly checklists, Royal Mail UK posting dates, a card tracker, online order tracker and December calendar.",
+   "image": "https://theteachervault.com/images/products/christmas-countdown-planner-2026/cover.webp",
+   "date_published": "2026-11-11T09:00:00+00:00",
+   "tags": [
+    "seasonal"
+   ],
+   "_price": {
+    "amount": "5.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/screen-free-times-tables-pack",
+   "url": "https://theteachervault.com/screen-free-times-tables-pack",
+   "title": "Screen-Free Times Tables Pack",
+   "summary": "Six weeks of screen-free times tables practice for Years 3–6: a 22-page printable PDF plus an editable Word file, with games, a parent tracker and answer keys.",
+   "image": "https://theteachervault.com/images/products/screen-free-times-tables-pack/cover.webp",
+   "date_published": "2026-11-08T09:00:00+00:00",
+   "tags": [
+    "maths"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/ks3-maths-gap-finder",
+   "url": "https://theteachervault.com/ks3-maths-gap-finder",
+   "title": "KS3 Maths Gap Finder",
+   "summary": "Printable KS3 maths diagnostic checks for Number, Algebra, Geometry and Statistics, with misconception answer keys and a class tracker to decide whether to reteach or move on.",
+   "image": "https://theteachervault.com/images/products/ks3-maths-gap-finder/cover.webp",
+   "date_published": "2026-11-02T09:00:00+00:00",
+   "tags": [
+    "maths",
+    "revision"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/a-christmas-carol",
+   "url": "https://theteachervault.com/school-plays/a-christmas-carol",
+   "title": "A Christmas Carol (School Play)",
+   "summary": "A 30-minute adaptation of Dickens's A Christmas Carol for Years 5–6 (ages 9–11). Over 30 real Dickens quotations in the correct staves, 6 carols and songs, and a cast of 20–32.",
+   "image": "https://theteachervault.com/images/school-plays/a-christmas-carol.webp",
+   "date_published": "2026-10-28T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/unit-7-wants-a-birthday",
+   "url": "https://theteachervault.com/school-plays/unit-7-wants-a-birthday",
+   "title": "Unit 7 Wants a Birthday (School Play)",
+   "summary": "A big-hearted 25–30 minute comedy for Years 5 and 6 (ages 9–11) about a literal-minded classroom robot. Script, 5 songs and computing and AI links.",
+   "image": "https://theteachervault.com/images/school-plays/unit-7-wants-a-birthday.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/the-pied-piper-of-hamelin",
+   "url": "https://theteachervault.com/school-plays/the-pied-piper-of-hamelin",
+   "title": "The Pied Piper of Hamelin (School Play)",
+   "summary": "A 25-minute musical play for Years 3–6 (ages 7–11) about keeping promises. 7 songs, a live recorder tune, class percussion and a choice of two endings. Cast of 20–32.",
+   "image": "https://theteachervault.com/images/school-plays/the-pied-piper-of-hamelin.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/the-odd-sock",
+   "url": "https://theteachervault.com/school-plays/the-odd-sock",
+   "title": "The Odd Sock (School Play)",
+   "summary": "A 15-minute school play for Reception and Year 1 about a stripy sock who learns you don't have to match to be friends. Perfect for Odd Socks Day and Anti-Bullying Week.",
+   "image": "https://theteachervault.com/images/school-plays/the-odd-sock.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/the-moon-who-was-scared-of-the-dark",
+   "url": "https://theteachervault.com/school-plays/the-moon-who-was-scared-of-the-dark",
+   "title": "The Moon Who Was Scared of the Dark (School Play)",
+   "summary": "A gentle 15-minute winter school play for Reception to Year 2: a non-religious nativity alternative about a Moon who is scared of the dark. Script, songs and staging ideas.",
+   "image": "https://theteachervault.com/images/school-plays/the-moon-who-was-scared-of-the-dark.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/the-busy-inn",
+   "url": "https://theteachervault.com/school-plays/the-busy-inn",
+   "title": "The Busy Inn (School Play)",
+   "summary": "A traditional nativity play for Reception to Year 2 (ages 4–7). The Christmas story told by the Busy Inn family, with 4 classic carols and 3 new songs. About 20 minutes, cast of 20–40.",
+   "image": "https://theteachervault.com/images/school-plays/the-busy-inn.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/run-run-gingerbread-man",
+   "url": "https://theteachervault.com/school-plays/run-run-gingerbread-man",
+   "title": "Run, Run, Gingerbread Man (School Play)",
+   "summary": "A 15-minute Gingerbread Man play for Nursery to Year 1 (ages 3–6), with a whole-cast chase chant, 3 new songs and an optional gentler ending. Cast of 15–30.",
+   "image": "https://theteachervault.com/images/school-plays/run-run-gingerbread-man.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/lost-property",
+   "url": "https://theteachervault.com/school-plays/lost-property",
+   "title": "Lost Property (School Play)",
+   "summary": "A funny, heartfelt 25-minute school play for Years 3–6 (ages 7–11), with a bonus Year 6 leavers' ending. Script, 5 songs and a flexible cast list.",
+   "image": "https://theteachervault.com/images/school-plays/lost-property.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/jack-and-the-beanstalk",
+   "url": "https://theteachervault.com/school-plays/jack-and-the-beanstalk",
+   "title": "Jack and the Beanstalk (School Play)",
+   "summary": "A 20-minute Christmas school panto for Years 1–3 (ages 5–8). A villain to boo, a Dame, a pantomime cow, \"He's behind you!\" and 6 songs to traditional tunes. Cast of 20–30.",
+   "image": "https://theteachervault.com/images/school-plays/jack-and-the-beanstalk.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays/bin-day-rebellion",
+   "url": "https://theteachervault.com/school-plays/bin-day-rebellion",
+   "title": "Bin Day Rebellion! (School Play)",
+   "summary": "A 20-minute recycling comedy for Years 2 and 3 (ages 6–8). Elm Street's rubbish goes on strike until the children learn to sort it. Script, 4 songs and staging ideas.",
+   "image": "https://theteachervault.com/images/school-plays/bin-day-rebellion.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays"
+   ],
+   "_price": {
+    "amount": "9.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/school-plays",
+   "url": "https://theteachervault.com/school-plays",
+   "title": "All 5 Original School Plays Bundle",
+   "summary": "Five original school plays: The Odd Sock, The Moon Who Was Scared of the Dark, Bin Day Rebellion!, Lost Property and Unit 7 Wants a Birthday, a play for every year group from Reception to Year 6.",
+   "image": "https://theteachervault.com/images/school-plays/the-odd-sock.webp",
+   "date_published": "2026-10-27T09:00:00+00:00",
+   "tags": [
+    "plays",
+    "bundles"
+   ],
+   "_price": {
+    "amount": "29.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/teacher-apps/task-twist-lite",
+   "url": "https://theteachervault.com/teacher-apps/task-twist-lite",
+   "title": "Task Twist Pro",
+   "summary": "Turn one classroom task into Support, Core and Challenge versions in seconds — free, offline, no login.",
+   "image": "https://theteachervault.com/images/task-twist-lite.jpg",
+   "date_published": "2026-09-01T09:00:00+00:00",
+   "tags": [
+    "productivity",
+    "classroom"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/rubric-generator",
+   "url": "https://theteachervault.com/rubric-generator",
+   "title": "Rubric Generator Pro",
+   "summary": "Free marking rubric generator — enter an assignment brief and get a ready-to-use rubric with grading-band descriptors. Pro adds editable criteria and CSV export.",
+   "image": "https://theteachervault.com/images/rubric-generator.jpg",
+   "date_published": "2026-08-24T09:00:00+00:00",
+   "tags": [
+    "productivity"
+   ],
+   "_price": {
+    "amount": "3.32",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/report-writer",
+   "url": "https://theteachervault.com/report-writer",
+   "title": "Report Writer Pro",
+   "summary": "Free teacher report writer — turn rough notes into clear, consistent pupil reports in minutes. Optional Pro upgrade adds batch writing for a full class.",
+   "image": "https://theteachervault.com/images/report-writer-lite.jpg",
+   "date_published": "2026-08-24T09:00:00+00:00",
+   "tags": [
+    "productivity"
+   ],
+   "_price": {
+    "amount": "4.99",
+    "currency": "GBP"
+   }
+  },
+  {
+   "id": "https://theteachervault.com/mark-my-class",
+   "url": "https://theteachervault.com/mark-my-class",
+   "title": "Mark My Class Pro",
+   "summary": "Free tool to total pupil assessment marks and see class averages instantly. Pro adds misconception detection and reteach priorities.",
+   "image": "https://theteachervault.com/images/mark-my-class-lite.jpg",
+   "date_published": "2026-08-24T09:00:00+00:00",
+   "tags": [
+    "productivity",
+    "classroom"
+   ],
+   "_price": {
+    "amount": "4.99",
+    "currency": "GBP"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2625 @@
+{
+ "generated": "2027-01-01",
+ "note": "Made by tools/scan_files.py from the production folders. Do not edit by hand.",
+ "products": {
+  "uk:ks2-science-diagrams-rocks-earth-space": {
+   "source": [
+    "marketplace-distribution/ks2-science-diagrams-rocks-earth-space/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4632559,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 10182456
+    },
+    {
+     "name": "KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space-The-Teacher-Vault.zip:/KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space.pdf",
+     "type": "pdf",
+     "bytes": 6417900,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space-The-Teacher-Vault.zip:/KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4632559,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1485
+    },
+    {
+     "name": "KS2-Science-Illustrated-Diagrams-Rocks-Earth-Space.pdf",
+     "type": "pdf",
+     "bytes": 6417900,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1485
+    }
+   ]
+  },
+  "uk:y3-animals-including-humans-toolkit": {
+   "source": [
+    "marketplace-distribution/y3-animals-including-humans-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 394169,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1509
+    },
+    {
+     "name": "Y3-Animals-Including-Humans-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2457278,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y3-Animals-Including-Humans-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1094063,
+     "pages": 43,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y3-light-toolkit": {
+   "source": [
+    "marketplace-distribution/y3-light-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 423092,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1631
+    },
+    {
+     "name": "Y3-Light-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2465936,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "Y3-Light-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1070184,
+     "pages": 44,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y4-states-of-matter-toolkit": {
+   "source": [
+    "marketplace-distribution/y4-states-of-matter-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 343698,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1501
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2359441,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 3404235
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit-The-Teacher-Vault.zip:/Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 343698,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1501
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit-The-Teacher-Vault.zip:/Y4-States-of-Matter-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2359441,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit-The-Teacher-Vault.zip:/Y4-States-of-Matter-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 995276,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y4-States-of-Matter-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 995276,
+     "pages": 43,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y5-earth-and-space-toolkit": {
+   "source": [
+    "marketplace-distribution/y5-earth-and-space-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 428831,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1501
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2501878,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 3735344
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1501
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit-The-Teacher-Vault.zip:/Y5-Earth-and-Space-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1104813,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit-The-Teacher-Vault.zip:/Y5-Earth-and-Space-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2501878,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit-The-Teacher-Vault.zip:/Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 428831,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Y5-Earth-and-Space-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1104813,
+     "pages": 44,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y6-classifying-living-things-toolkit": {
+   "source": [
+    "marketplace-distribution/y6-classifying-living-things-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 417282,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1726
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2423296,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 3625850
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit-The-Teacher-Vault.zip:/Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 417282,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1726
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit-The-Teacher-Vault.zip:/Y6-Classifying-Living-Things-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2423296,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit-The-Teacher-Vault.zip:/Y6-Classifying-Living-Things-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1061558,
+     "pages": 43,
+     "paper": "A4"
+    },
+    {
+     "name": "Y6-Classifying-Living-Things-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1061558,
+     "pages": 43,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y6-evolution-inheritance-toolkit": {
+   "source": [
+    "marketplace-distribution/y6-evolution-inheritance-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 348136,
+     "pages": 16,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1362
+    },
+    {
+     "name": "Y6-Evolution-Inheritance-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2489523,
+     "pages": 45,
+     "paper": "A4"
+    },
+    {
+     "name": "Y6-Evolution-Inheritance-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1055532,
+     "pages": 45,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:upper-ks2-grammar-toolkit": {
+   "source": [
+    "marketplace-distribution/upper-ks2-grammar-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 3,
+   "files": [
+    {
+     "name": "Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 396272,
+     "pages": 18,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1668
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 5313198,
+     "pages": 98,
+     "paper": "A4"
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 7170952
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit-The-Teacher-Vault.zip:/Upper-KS2-Grammar-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 2022583,
+     "pages": 98,
+     "paper": "A4"
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit-The-Teacher-Vault.zip:/Upper-KS2-Grammar-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 5313198,
+     "pages": 98,
+     "paper": "A4"
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit-The-Teacher-Vault.zip:/Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 396272,
+     "pages": 18,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1668
+    },
+    {
+     "name": "Upper-KS2-Grammar-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 2022583,
+     "pages": 98,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:ks2-punctuation-toolkit": {
+   "source": [
+    "marketplace-distribution/ks2-punctuation-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "KS2-Punctuation-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2894004,
+     "pages": 53,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Punctuation-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1179133,
+     "pages": 53,
+     "paper": "A4"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1336
+    }
+   ]
+  },
+  "uk:ks2-christmas-spag-mini-tests": {
+   "source": [
+    "marketplace-distribution/ks2-christmas-spag-mini-tests/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "KS2-Christmas-SPaG-Mini-Tests-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1077701,
+     "pages": 18,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Christmas-SPaG-Mini-Tests-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 722492,
+     "pages": 18,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Christmas-SPaG-Mini-Tests-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 755712,
+     "pages": 19,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Christmas-SPaG-Mini-Tests-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 378216,
+     "pages": 19,
+     "paper": "A4"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1726
+    }
+   ]
+  },
+  "uk:ks2-christmas-maths-mysteries": {
+   "source": [
+    "marketplace-distribution/ks2-christmas-maths-mysteries/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "KS2-Christmas-Maths-Mysteries-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1930279,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Christmas-Maths-Mysteries-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 1168292,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Christmas-Maths-Mysteries-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 459520,
+     "pages": 11,
+     "paper": "A4"
+    },
+    {
+     "name": "KS2-Christmas-Maths-Mysteries-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 290598,
+     "pages": 11,
+     "paper": "A4"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1806
+    }
+   ]
+  },
+  "uk:ks1-christmas-reading-comprehension": {
+   "source": [
+    "marketplace-distribution/ks1-christmas-reading-comprehension/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "KS1-Christmas-Winter-Reading-Comprehension-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2186779,
+     "pages": 48,
+     "paper": "A4"
+    },
+    {
+     "name": "KS1-Christmas-Winter-Reading-Comprehension.pdf",
+     "type": "pdf",
+     "bytes": 956331,
+     "pages": 48,
+     "paper": "A4"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1538
+    }
+   ]
+  },
+  "uk:y1-phonics-screening-check-toolkit": {
+   "source": [
+    "marketplace-distribution/y1-phonics-screening-check-toolkit/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1524
+    },
+    {
+     "name": "Y1-Phonics-Check-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 414215,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "Y1-Phonics-Check-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 503564,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "Y1-Phonics-Check-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1636461,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "Y1-Phonics-Check-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 877035,
+     "pages": 30,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y1-weekly-spellings": {
+   "source": [
+    "marketplace-distribution/y1-weekly-spellings/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2515
+    },
+    {
+     "name": "Year-1-Weekly-Spellings-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3573458,
+     "pages": 66,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-1-Weekly-Spellings-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 2338130,
+     "pages": 66,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-1-Weekly-Spellings-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1136496,
+     "pages": 31,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-1-Weekly-Spellings-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 428156,
+     "pages": 31,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y2-weekly-spellings": {
+   "source": [
+    "marketplace-distribution/y2-weekly-spellings/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2494
+    },
+    {
+     "name": "Year-2-Weekly-Spellings-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3051304,
+     "pages": 55,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Weekly-Spellings-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 2035680,
+     "pages": 55,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Weekly-Spellings-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1046594,
+     "pages": 28,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Weekly-Spellings-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 421066,
+     "pages": 28,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y2-reading-practice-papers": {
+   "source": [
+    "marketplace-distribution/y2-reading-practice-papers/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2647
+    },
+    {
+     "name": "Year-2-Reading-Practice-Papers-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1749515,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Reading-Practice-Papers-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 722623,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Reading-Practice-Papers-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 649046,
+     "pages": 15,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Reading-Practice-Papers-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 381291,
+     "pages": 15,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:y2-arithmetic-practice-papers": {
+   "source": [
+    "marketplace-distribution/y2-arithmetic-practice-papers/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 4,
+   "files": [
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2558
+    },
+    {
+     "name": "Year-2-Arithmetic-Practice-Papers-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2434519,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Arithmetic-Practice-Papers-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 1461619,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Arithmetic-Practice-Papers-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 635515,
+     "pages": 15,
+     "paper": "A4"
+    },
+    {
+     "name": "Year-2-Arithmetic-Practice-Papers-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 368095,
+     "pages": 15,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:screen-free-times-tables-pack": {
+   "source": [
+    "marketplace-distribution/screen-free-times-tables-pack/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Screen-Free-Times-Tables-Pack-Years-3-6.docx",
+     "type": "docx",
+     "bytes": 56123
+    },
+    {
+     "name": "Screen-Free-Times-Tables-Pack-Years-3-6.pdf",
+     "type": "pdf",
+     "bytes": 876486,
+     "pages": 22,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:ks3-maths-gap-finder": {
+   "source": [
+    "marketplace-distribution/ks3-maths-gap-finder/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "KS3-Maths-Gap-Finder-The-Teacher-Vault.pdf",
+     "type": "pdf",
+     "bytes": 2529568,
+     "pages": 12,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:christmas-countdown-planner-2026": {
+   "source": [
+    "marketplace-distribution/christmas-countdown-planner-2026/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "6-Week-Christmas-Countdown-Planner-2026.pdf",
+     "type": "pdf",
+     "bytes": 301546,
+     "pages": 11,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:cold-day-indoor-activity-pack": {
+   "source": [
+    "marketplace-distribution/cold-day-indoor-activity-pack/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Cold-Day-Indoor-Activity-Pack.pdf",
+     "type": "pdf",
+     "bytes": 334528,
+     "pages": 12,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:thanksgiving-kids-table-pack": {
+   "source": [
+    "marketplace-distribution/thanksgiving-kids-table-pack/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Kids-Table-Thanksgiving-Activity-Pack.pdf",
+     "type": "pdf",
+     "bytes": 245343,
+     "pages": 11,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:report-writer-pro": {
+   "source": [
+    "marketplace-distribution/report-writer-pro/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Report-Writer-PRO-Download.zip",
+     "type": "zip",
+     "bytes": 34253
+    },
+    {
+     "name": "Report-Writer-PRO-Download.zip:Teacher_Report_Writer_Pro/Teacher Report Writer Pro.html",
+     "type": "html",
+     "bytes": 119658
+    },
+    {
+     "name": "Report-Writer-PRO-Download.zip:Teacher_Report_Writer_Pro/README - Start Here.txt",
+     "type": "txt",
+     "bytes": 994
+    },
+    {
+     "name": "Report-Writer-Pro-Guide.pdf",
+     "type": "pdf",
+     "bytes": 112355,
+     "pages": 1,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:lesson-planner-pro": {
+   "source": [
+    "marketplace-distribution/lesson-planner-pro/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Lesson-Planner-PRO-Download.zip",
+     "type": "zip",
+     "bytes": 216184
+    },
+    {
+     "name": "Lesson-Planner-PRO-Download.zip:/Lesson Planner Pro.html",
+     "type": "html",
+     "bytes": 337322
+    },
+    {
+     "name": "Lesson-Planner-PRO-Download.zip:/README - Start Here.txt",
+     "type": "txt",
+     "bytes": 928
+    },
+    {
+     "name": "Lesson-Planner-Pro-Guide.pdf",
+     "type": "pdf",
+     "bytes": 117730,
+     "pages": 1,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:mark-my-class-pro": {
+   "source": [
+    "marketplace-distribution/mark-my-class-pro/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Mark-My-Class-Pro-Download.zip",
+     "type": "zip",
+     "bytes": 75069
+    },
+    {
+     "name": "Mark-My-Class-Pro-Download.zip:/Mark My Class Pro.html",
+     "type": "html",
+     "bytes": 135227
+    },
+    {
+     "name": "Mark-My-Class-Pro-Download.zip:/README - Start Here.txt",
+     "type": "txt",
+     "bytes": 895
+    },
+    {
+     "name": "Mark-My-Class-Pro-Guide.pdf",
+     "type": "pdf",
+     "bytes": 98973,
+     "pages": 1,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:feedback-fixer-pro": {
+   "source": [
+    "marketplace-distribution/feedback-fixer-pro/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Feedback-Fixer-Pro-Guide.pdf",
+     "type": "pdf",
+     "bytes": 138455,
+     "pages": 1,
+     "paper": "A4"
+    },
+    {
+     "name": "Teacher-Vault-Feedback-Fixer-Pro.zip",
+     "type": "zip",
+     "bytes": 73628
+    },
+    {
+     "name": "Teacher-Vault-Feedback-Fixer-Pro.zip:/Teacher-Vault-Feedback-Fixer-Pro.html",
+     "type": "html",
+     "bytes": 270538
+    },
+    {
+     "name": "Teacher-Vault-Feedback-Fixer-Pro.zip:/README.txt",
+     "type": "txt",
+     "bytes": 1768
+    }
+   ]
+  },
+  "uk:rubric-generator-pro": {
+   "source": [
+    "marketplace-distribution/rubric-generator-pro/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Rubric-Generator-Pro-Guide.pdf",
+     "type": "pdf",
+     "bytes": 78508,
+     "pages": 1,
+     "paper": "A4"
+    },
+    {
+     "name": "Rubric-Generator-Pro-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 20465
+    },
+    {
+     "name": "Rubric-Generator-Pro-The-Teacher-Vault.zip:/Rubric Generator Pro.html",
+     "type": "html",
+     "bytes": 45248
+    },
+    {
+     "name": "Rubric-Generator-Pro-The-Teacher-Vault.zip:/README.txt",
+     "type": "txt",
+     "bytes": 1337
+    }
+   ]
+  },
+  "uk:task-twist-pro": {
+   "source": [
+    "marketplace-distribution/task-twist-pro/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "Task-Twist-Pro-Guide.pdf",
+     "type": "pdf",
+     "bytes": 136075,
+     "pages": 1,
+     "paper": "A4"
+    },
+    {
+     "name": "Teacher-Vault-Task-Twist-Pro.zip",
+     "type": "zip",
+     "bytes": 33084
+    },
+    {
+     "name": "Teacher-Vault-Task-Twist-Pro.zip:/Teacher-Vault-Task-Twist-Pro.html",
+     "type": "html",
+     "bytes": 101953
+    },
+    {
+     "name": "Teacher-Vault-Task-Twist-Pro.zip:/README.txt",
+     "type": "txt",
+     "bytes": 1506
+    }
+   ]
+  },
+  "uk:play-a-christmas-carol": {
+   "source": [
+    "marketplace-distribution/play-a-christmas-carol/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "a-christmas-carol.pdf",
+     "type": "pdf",
+     "bytes": 2086946,
+     "pages": 45,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-bin-day-rebellion": {
+   "source": [
+    "marketplace-distribution/play-bin-day-rebellion/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "bin-day-rebellion.pdf",
+     "type": "pdf",
+     "bytes": 1746542,
+     "pages": 37,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-jack-and-the-beanstalk": {
+   "source": [
+    "marketplace-distribution/play-jack-and-the-beanstalk/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "jack-and-the-beanstalk.pdf",
+     "type": "pdf",
+     "bytes": 1619598,
+     "pages": 40,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-lost-property": {
+   "source": [
+    "marketplace-distribution/play-lost-property/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "lost-property.pdf",
+     "type": "pdf",
+     "bytes": 1760969,
+     "pages": 41,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-run-run-gingerbread-man": {
+   "source": [
+    "marketplace-distribution/play-run-run-gingerbread-man/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "run-run-gingerbread-man.pdf",
+     "type": "pdf",
+     "bytes": 5338935,
+     "pages": 32,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-the-busy-inn": {
+   "source": [
+    "marketplace-distribution/play-the-busy-inn/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "the-busy-inn.pdf",
+     "type": "pdf",
+     "bytes": 6096980,
+     "pages": 41,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-the-moon-who-was-scared-of-the-dark": {
+   "source": [
+    "marketplace-distribution/play-the-moon-who-was-scared-of-the-dark/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "the-moon-who-was-scared-of-the-dark.pdf",
+     "type": "pdf",
+     "bytes": 4920258,
+     "pages": 35,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-the-odd-sock": {
+   "source": [
+    "marketplace-distribution/play-the-odd-sock/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "the-odd-sock.pdf",
+     "type": "pdf",
+     "bytes": 4520404,
+     "pages": 33,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-the-pied-piper-of-hamelin": {
+   "source": [
+    "marketplace-distribution/play-the-pied-piper-of-hamelin/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "the-pied-piper-of-hamelin.pdf",
+     "type": "pdf",
+     "bytes": 2258261,
+     "pages": 42,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:play-unit-7-wants-a-birthday": {
+   "source": [
+    "marketplace-distribution/play-unit-7-wants-a-birthday/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "unit-7-wants-a-birthday.pdf",
+     "type": "pdf",
+     "bytes": 2340942,
+     "pages": 40,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:original-plays-bundle": {
+   "source": [
+    "marketplace-distribution/original-plays-bundle/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "School-Play-Bundle-5-Original-Plays-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 10426094
+    },
+    {
+     "name": "School-Play-Bundle-5-Original-Plays-The-Teacher-Vault.zip:/the-odd-sock.pdf",
+     "type": "pdf",
+     "bytes": 4520404,
+     "pages": 33,
+     "paper": "A4"
+    },
+    {
+     "name": "School-Play-Bundle-5-Original-Plays-The-Teacher-Vault.zip:/the-moon-who-was-scared-of-the-dark.pdf",
+     "type": "pdf",
+     "bytes": 4920258,
+     "pages": 35,
+     "paper": "A4"
+    },
+    {
+     "name": "School-Play-Bundle-5-Original-Plays-The-Teacher-Vault.zip:/bin-day-rebellion.pdf",
+     "type": "pdf",
+     "bytes": 1746542,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "School-Play-Bundle-5-Original-Plays-The-Teacher-Vault.zip:/lost-property.pdf",
+     "type": "pdf",
+     "bytes": 1760969,
+     "pages": 41,
+     "paper": "A4"
+    },
+    {
+     "name": "School-Play-Bundle-5-Original-Plays-The-Teacher-Vault.zip:/unit-7-wants-a-birthday.pdf",
+     "type": "pdf",
+     "bytes": 2340942,
+     "pages": 40,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:primary-english-literacy-collection": {
+   "source": [
+    "phase2/bundles/uk-primary-english-literacy-collection/uk-primary-english-literacy-collection-the-teacher-vault.zip"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 29121555
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2658
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:01 Upper KS2 Grammar Toolkit/Display-Slides.pdf",
+     "type": "pdf",
+     "bytes": 396272,
+     "pages": 18,
+     "paper": "16:9 slides"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:01 Upper KS2 Grammar Toolkit/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1668
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:01 Upper KS2 Grammar Toolkit/Upper-KS2-Grammar-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 5313198,
+     "pages": 98,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:01 Upper KS2 Grammar Toolkit/Upper-KS2-Grammar-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 2022583,
+     "pages": 98,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:02 KS2 Punctuation Toolkit/KS2-Punctuation-Toolkit-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2894004,
+     "pages": 53,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:02 KS2 Punctuation Toolkit/KS2-Punctuation-Toolkit.pdf",
+     "type": "pdf",
+     "bytes": 1179133,
+     "pages": 53,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:02 KS2 Punctuation Toolkit/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1336
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:03 Year 1 Phonics Screening Check Toolkit/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1524
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:03 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 414215,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:03 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 503564,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:03 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1636461,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:03 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 877035,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:04 Year 1 Weekly Spellings and Tests/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2515
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:04 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3573458,
+     "pages": 66,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:04 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 2338130,
+     "pages": 66,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:04 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1136496,
+     "pages": 31,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:04 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 428156,
+     "pages": 31,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:05 Year 2 Weekly Spellings and Tests/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2494
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:05 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3051304,
+     "pages": 55,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:05 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 2035680,
+     "pages": 55,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:05 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1046594,
+     "pages": 28,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:05 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 421066,
+     "pages": 28,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:06 Year 2 Reading Practice Papers/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2647
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:06 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1749515,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:06 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 722623,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:06 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 649046,
+     "pages": 15,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-primary-english-literacy-collection-the-teacher-vault.zip:06 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 381291,
+     "pages": 15,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:ks1-phonics-reading-collection": {
+   "source": [
+    "phase2/bundles/uk-ks1-phonics-reading-collection/uk-ks1-phonics-reading-collection-the-teacher-vault.zip"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 18351245
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2241
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:01 Year 1 Phonics Screening Check Toolkit/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1524
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:01 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 414215,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:01 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 503564,
+     "pages": 44,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:01 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1636461,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:01 Year 1 Phonics Screening Check Toolkit/Y1-Phonics-Check-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 877035,
+     "pages": 30,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:02 Year 1 Weekly Spellings and Tests/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2515
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:02 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3573458,
+     "pages": 66,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:02 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 2338130,
+     "pages": 66,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:02 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1136496,
+     "pages": 31,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:02 Year 1 Weekly Spellings and Tests/Year-1-Weekly-Spellings-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 428156,
+     "pages": 31,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:03 Year 2 Weekly Spellings and Tests/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2494
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:03 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3051304,
+     "pages": 55,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:03 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 2035680,
+     "pages": 55,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:03 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1046594,
+     "pages": 28,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:03 Year 2 Weekly Spellings and Tests/Year-2-Weekly-Spellings-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 421066,
+     "pages": 28,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:04 Year 2 Reading Practice Papers/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2647
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:04 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Pupil-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1749515,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:04 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Pupil-Book.pdf",
+     "type": "pdf",
+     "bytes": 722623,
+     "pages": 37,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:04 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Teacher-Book-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 649046,
+     "pages": 15,
+     "paper": "A4"
+    },
+    {
+     "name": "uk-ks1-phonics-reading-collection-the-teacher-vault.zip:04 Year 2 Reading Practice Papers/Year-2-Reading-Practice-Papers-Teacher-Book.pdf",
+     "type": "pdf",
+     "bytes": 381291,
+     "pages": 15,
+     "paper": "A4"
+    }
+   ]
+  },
+  "uk:teacher-productivity-pro-bundle": {
+   "source": [
+    "phase2/bundles/uk-teacher-productivity-pro-bundle/uk-teacher-productivity-pro-bundle-the-teacher-vault.zip",
+    "phase2/bundles/us-teacher-productivity-pro-bundle/us-teacher-productivity-pro-bundle-the-teacher-vault.zip"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 237390
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1485
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:01 Report Writer Pro/Teacher_Report_Writer_Pro/README - Start Here.txt",
+     "type": "txt",
+     "bytes": 994
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:01 Report Writer Pro/Teacher_Report_Writer_Pro/Teacher Report Writer Pro.html",
+     "type": "html",
+     "bytes": 119658
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:02 Mark My Class Pro/Mark My Class Pro.html",
+     "type": "html",
+     "bytes": 135227
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:02 Mark My Class Pro/README - Start Here.txt",
+     "type": "txt",
+     "bytes": 895
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:03 Feedback Fixer Pro/README.txt",
+     "type": "txt",
+     "bytes": 1768
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:03 Feedback Fixer Pro/Teacher-Vault-Feedback-Fixer-Pro.html",
+     "type": "html",
+     "bytes": 270538
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:04 Rubric Generator Pro/README.txt",
+     "type": "txt",
+     "bytes": 1337
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:04 Rubric Generator Pro/Rubric Generator Pro.html",
+     "type": "html",
+     "bytes": 45248
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:05 Task Twist Pro/README.txt",
+     "type": "txt",
+     "bytes": 1506
+    },
+    {
+     "name": "uk-teacher-productivity-pro-bundle-the-teacher-vault.zip:05 Task Twist Pro/Teacher-Vault-Task-Twist-Pro.html",
+     "type": "html",
+     "bytes": 101953
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 57109
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1610
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:01 Report Writer Pro/Report Writer Pro/Report Writer Pro.html",
+     "type": "html",
+     "bytes": 30828
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:01 Report Writer Pro/Report Writer Pro/Start Here.txt",
+     "type": "txt",
+     "bytes": 1236
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:02 Mark My Class Pro/Mark My Class Pro/Mark My Class Pro.html",
+     "type": "html",
+     "bytes": 27571
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:02 Mark My Class Pro/Mark My Class Pro/Start Here.txt",
+     "type": "txt",
+     "bytes": 1235
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:03 Feedback Fixer Pro/Feedback Fixer Pro/Feedback Fixer Pro.html",
+     "type": "html",
+     "bytes": 29311
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:03 Feedback Fixer Pro/Feedback Fixer Pro/Start Here.txt",
+     "type": "txt",
+     "bytes": 1233
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:04 Rubric Generator Pro/Rubric Generator Pro/Rubric Generator Pro.html",
+     "type": "html",
+     "bytes": 28427
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:04 Rubric Generator Pro/Rubric Generator Pro/Start Here.txt",
+     "type": "txt",
+     "bytes": 1219
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:05 Task Twist Pro/Task Twist Pro/Start Here.txt",
+     "type": "txt",
+     "bytes": 1263
+    },
+    {
+     "name": "us-teacher-productivity-pro-bundle-the-teacher-vault.zip:05 Task Twist Pro/Task Twist Pro/Task Twist Pro.html",
+     "type": "html",
+     "bytes": 33005
+    }
+   ]
+  },
+  "us:grades-3-5-earth-space-science-diagrams": {
+   "source": [
+    "marketplace-distribution/grades-3-5-earth-space-science-diagrams/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Grades-3-5-Earth-Space-Science-Diagrams-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 9635907
+    },
+    {
+     "name": "Grades-3-5-Earth-Space-Science-Diagrams-The-Teacher-Vault.zip:/Grades-3-5-Earth-Space-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 6189882,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Earth-Space-Science-Diagrams-The-Teacher-Vault.zip:/Grades-3-5-Earth-Space-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4225392,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Earth-Space-Science-Diagrams-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1561
+    },
+    {
+     "name": "Grades-3-5-Earth-Space-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4225392,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Earth-Space-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 6189882,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1561
+    }
+   ]
+  },
+  "us:grades-3-5-life-science-diagrams": {
+   "source": [
+    "marketplace-distribution/grades-3-5-life-science-diagrams/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Grades-3-5-Life-Science-Diagrams-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 8900272
+    },
+    {
+     "name": "Grades-3-5-Life-Science-Diagrams-The-Teacher-Vault.zip:/Grades-3-5-Life-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 5675616,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Life-Science-Diagrams-The-Teacher-Vault.zip:/Grades-3-5-Life-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4021190,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Life-Science-Diagrams-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1647
+    },
+    {
+     "name": "Grades-3-5-Life-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4021190,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Life-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 5675616,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1647
+    }
+   ]
+  },
+  "us:grades-3-5-physical-science-diagrams": {
+   "source": [
+    "marketplace-distribution/grades-3-5-physical-science-diagrams/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Grades-3-5-Physical-Science-Diagrams-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 8157357
+    },
+    {
+     "name": "Grades-3-5-Physical-Science-Diagrams-The-Teacher-Vault.zip:/Grades-3-5-Physical-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 5420198,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Physical-Science-Diagrams-The-Teacher-Vault.zip:/Grades-3-5-Physical-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3634578,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Physical-Science-Diagrams-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1583
+    },
+    {
+     "name": "Grades-3-5-Physical-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3634578,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grades-3-5-Physical-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 5420198,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1583
+    }
+   ]
+  },
+  "us:grade-3-fractions-worksheets": {
+   "source": [
+    "teachervault-daily/products/grade-3-fractions-worksheets/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "3rd-Grade-Fractions-Worksheets-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1459211,
+     "pages": 32,
+     "paper": "Letter"
+    },
+    {
+     "name": "3rd-Grade-Fractions-Worksheets.pdf",
+     "type": "pdf",
+     "bytes": 738991,
+     "pages": 32,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2075
+    }
+   ]
+  },
+  "us:grade-2-money-word-problems": {
+   "source": [
+    "teachervault-daily/products/grade-2-money-word-problems/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "2nd-Grade-Money-Worksheets-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4007564,
+     "pages": 34,
+     "paper": "Letter"
+    },
+    {
+     "name": "2nd-Grade-Money-Worksheets.pdf",
+     "type": "pdf",
+     "bytes": 3232441,
+     "pages": 34,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 3170
+    }
+   ]
+  },
+  "us:grade-3-winter-math-review": {
+   "source": [
+    "teachervault-daily/products/grade-3-winter-math-review/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Grade-3-Winter-Math-Review-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1215161,
+     "pages": 21,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grade-3-Winter-Math-Review.pdf",
+     "type": "pdf",
+     "bytes": 771822,
+     "pages": 21,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1398
+    }
+   ]
+  },
+  "us:grade-2-winter-break-packet": {
+   "source": [
+    "teachervault-daily/products/grade-2-winter-break-packet/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Grade-2-Winter-Break-Packet-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1504508,
+     "pages": 37,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grade-2-Winter-Break-Packet.pdf",
+     "type": "pdf",
+     "bytes": 657555,
+     "pages": 37,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1346
+    }
+   ]
+  },
+  "us:grade-2-winter-fluency-passages": {
+   "source": [
+    "teachervault-daily/products/grade-2-winter-fluency-passages/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Grade-2-Winter-Fluency-Passages-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1586520,
+     "pages": 36,
+     "paper": "Letter"
+    },
+    {
+     "name": "Grade-2-Winter-Fluency-Passages.pdf",
+     "type": "pdf",
+     "bytes": 746068,
+     "pages": 36,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 1289
+    }
+   ]
+  },
+  "us:mlk-reading-passages-grades-2-3": {
+   "source": [
+    "marketplace-distribution/mlk-reading-passages-grades-2-3/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "MLK-Reading-Passages-Grades-2-3-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1543692,
+     "pages": 38,
+     "paper": "Letter"
+    },
+    {
+     "name": "MLK-Reading-Passages-Grades-2-3-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 2072618
+    },
+    {
+     "name": "MLK-Reading-Passages-Grades-2-3-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2216
+    },
+    {
+     "name": "MLK-Reading-Passages-Grades-2-3-The-Teacher-Vault.zip:/MLK-Reading-Passages-Grades-2-3.pdf",
+     "type": "pdf",
+     "bytes": 631872,
+     "pages": 38,
+     "paper": "Letter"
+    },
+    {
+     "name": "MLK-Reading-Passages-Grades-2-3-The-Teacher-Vault.zip:/MLK-Reading-Passages-Grades-2-3-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1543692,
+     "pages": 38,
+     "paper": "Letter"
+    },
+    {
+     "name": "MLK-Reading-Passages-Grades-2-3.pdf",
+     "type": "pdf",
+     "bytes": 631872,
+     "pages": 38,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2216
+    }
+   ]
+  },
+  "us:black-history-month-reading-grades-2-3": {
+   "source": [
+    "marketplace-distribution/black-history-month-reading-grades-2-3/files"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Black-History-Month-Reading-Grades-2-3-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2333322,
+     "pages": 58,
+     "paper": "Letter"
+    },
+    {
+     "name": "Black-History-Month-Reading-Grades-2-3-The-Teacher-Vault.zip",
+     "type": "zip",
+     "bytes": 3067428
+    },
+    {
+     "name": "Black-History-Month-Reading-Grades-2-3-The-Teacher-Vault.zip:/Black-History-Month-Reading-Grades-2-3.pdf",
+     "type": "pdf",
+     "bytes": 876638,
+     "pages": 58,
+     "paper": "Letter"
+    },
+    {
+     "name": "Black-History-Month-Reading-Grades-2-3-The-Teacher-Vault.zip:/Black-History-Month-Reading-Grades-2-3-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 2333322,
+     "pages": 58,
+     "paper": "Letter"
+    },
+    {
+     "name": "Black-History-Month-Reading-Grades-2-3-The-Teacher-Vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2785
+    },
+    {
+     "name": "Black-History-Month-Reading-Grades-2-3.pdf",
+     "type": "pdf",
+     "bytes": 876638,
+     "pages": 58,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2785
+    }
+   ]
+  },
+  "us:presidents-day-reading-grade-2": {
+   "source": [
+    "teachervault-daily/products/presidents-day-reading-grade-2/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Presidents-Day-Reading-Grade-2-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1512134,
+     "pages": 35,
+     "paper": "Letter"
+    },
+    {
+     "name": "Presidents-Day-Reading-Grade-2.pdf",
+     "type": "pdf",
+     "bytes": 631914,
+     "pages": 35,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2454
+    }
+   ]
+  },
+  "us:groundhog-day-reading-grade-2": {
+   "source": [
+    "teachervault-daily/products/groundhog-day-reading-grade-2/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "Groundhog-Day-Reading-Grade-2-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1489513,
+     "pages": 34,
+     "paper": "Letter"
+    },
+    {
+     "name": "Groundhog-Day-Reading-Grade-2.pdf",
+     "type": "pdf",
+     "bytes": 636867,
+     "pages": 34,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2404
+    }
+   ]
+  },
+  "us:100th-day-of-school-grade-2": {
+   "source": [
+    "teachervault-daily/products/100th-day-of-school-grade-2/customer-download"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 2,
+   "files": [
+    {
+     "name": "100th-Day-of-School-Pack-Grade-2-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1991767,
+     "pages": 32,
+     "paper": "Letter"
+    },
+    {
+     "name": "100th-Day-of-School-Pack-Grade-2.pdf",
+     "type": "pdf",
+     "bytes": 1098620,
+     "pages": 32,
+     "paper": "Letter"
+    },
+    {
+     "name": "Start-Here.txt",
+     "type": "txt",
+     "bytes": 2427
+    }
+   ]
+  },
+  "us:play-lost-and-found": {
+   "source": [
+    "phase2/bundle-build/stage/us-school-plays-bundle/04 Lost and Found/lost-and-found-us.pdf"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "lost-and-found-us.pdf",
+     "type": "pdf",
+     "bytes": 272368,
+     "pages": 21,
+     "paper": "Letter"
+    }
+   ]
+  },
+  "us:play-the-moon-who-was-scared-of-the-dark": {
+   "source": [
+    "phase2/bundle-build/stage/us-school-plays-bundle/02 The Moon Who Was Scared of the Dark/the-moon-who-was-scared-of-the-dark-us.pdf"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "the-moon-who-was-scared-of-the-dark-us.pdf",
+     "type": "pdf",
+     "bytes": 260404,
+     "pages": 20,
+     "paper": "Letter"
+    }
+   ]
+  },
+  "us:play-the-odd-sock": {
+   "source": [
+    "phase2/bundle-build/stage/us-school-plays-bundle/01 The Odd Sock/the-odd-sock-us.pdf"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "the-odd-sock-us.pdf",
+     "type": "pdf",
+     "bytes": 260812,
+     "pages": 19,
+     "paper": "Letter"
+    }
+   ]
+  },
+  "us:play-trash-day-rebellion": {
+   "source": [
+    "phase2/bundle-build/stage/us-school-plays-bundle/03 Trash Day Rebellion/trash-day-rebellion-us.pdf"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "trash-day-rebellion-us.pdf",
+     "type": "pdf",
+     "bytes": 267387,
+     "pages": 19,
+     "paper": "Letter"
+    }
+   ]
+  },
+  "us:play-unit-7-wants-a-birthday": {
+   "source": [
+    "phase2/bundle-build/stage/us-school-plays-bundle/05 Unit 7 Wants a Birthday/unit-7-wants-a-birthday-us.pdf"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 1,
+   "files": [
+    {
+     "name": "unit-7-wants-a-birthday-us.pdf",
+     "type": "pdf",
+     "bytes": 279083,
+     "pages": 21,
+     "paper": "Letter"
+    }
+   ]
+  },
+  "us:original-plays-bundle-us": {
+   "source": [
+    "phase2/bundles/us-school-plays-bundle/us-school-plays-bundle-the-teacher-vault.zip"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": false,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 920251
+    },
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1303
+    },
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip:01 The Odd Sock/the-odd-sock-us.pdf",
+     "type": "pdf",
+     "bytes": 260812,
+     "pages": 19,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip:02 The Moon Who Was Scared of the Dark/the-moon-who-was-scared-of-the-dark-us.pdf",
+     "type": "pdf",
+     "bytes": 260404,
+     "pages": 20,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip:03 Trash Day Rebellion/trash-day-rebellion-us.pdf",
+     "type": "pdf",
+     "bytes": 267387,
+     "pages": 19,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip:04 Lost and Found/lost-and-found-us.pdf",
+     "type": "pdf",
+     "bytes": 272368,
+     "pages": 21,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-school-plays-bundle-the-teacher-vault.zip:05 Unit 7 Wants a Birthday/unit-7-wants-a-birthday-us.pdf",
+     "type": "pdf",
+     "bytes": 279083,
+     "pages": 21,
+     "paper": "Letter"
+    }
+   ]
+  },
+  "us:grades-3-5-illustrated-science-collection": {
+   "source": [
+    "phase2/bundles/us-grades-3-5-illustrated-science-collection/us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 26695218
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1666
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:01 Grades 3-5 Earth and Space Science Illustrated Diagrams/Grades-3-5-Earth-Space-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4225392,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:01 Grades 3-5 Earth and Space Science Illustrated Diagrams/Grades-3-5-Earth-Space-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 6189882,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:01 Grades 3-5 Earth and Space Science Illustrated Diagrams/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1561
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:02 Grades 3-5 Life Science Illustrated Diagrams/Grades-3-5-Life-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4021190,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:02 Grades 3-5 Life Science Illustrated Diagrams/Grades-3-5-Life-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 5675616,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:02 Grades 3-5 Life Science Illustrated Diagrams/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1647
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:03 Grades 3-5 Physical Science Illustrated Diagrams/Grades-3-5-Physical-Science-Illustrated-Diagrams-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 3634578,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:03 Grades 3-5 Physical Science Illustrated Diagrams/Grades-3-5-Physical-Science-Illustrated-Diagrams.pdf",
+     "type": "pdf",
+     "bytes": 5420198,
+     "pages": 39,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-grades-3-5-illustrated-science-collection-the-teacher-vault.zip:03 Grades 3-5 Physical Science Illustrated Diagrams/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1583
+    }
+   ]
+  },
+  "us:elementary-math-practice-collection": {
+   "source": [
+    "phase2/bundles/us-elementary-math-practice-collection/us-elementary-math-practice-collection-the-teacher-vault.zip"
+   ],
+   "scanned": "2027-01-01",
+   "audio": false,
+   "lowInk": true,
+   "pdfCount": 0,
+   "files": [
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip",
+     "type": "zip",
+     "bytes": 10160447
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:/Start-Here.txt",
+     "type": "txt",
+     "bytes": 1414
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:01 2nd Grade Money Worksheets/2nd-Grade-Money-Worksheets-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 4007564,
+     "pages": 34,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:01 2nd Grade Money Worksheets/2nd-Grade-Money-Worksheets.pdf",
+     "type": "pdf",
+     "bytes": 3232441,
+     "pages": 34,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:01 2nd Grade Money Worksheets/Start-Here.txt",
+     "type": "txt",
+     "bytes": 3170
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:02 3rd Grade Fractions Worksheets/3rd-Grade-Fractions-Worksheets-Low-Ink.pdf",
+     "type": "pdf",
+     "bytes": 1459211,
+     "pages": 32,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:02 3rd Grade Fractions Worksheets/3rd-Grade-Fractions-Worksheets.pdf",
+     "type": "pdf",
+     "bytes": 738991,
+     "pages": 32,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:02 3rd Grade Fractions Worksheets/Start-Here.txt",
+     "type": "txt",
+     "bytes": 2075
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:03 Screen-Free Multiplication Facts Pack/screen-free-multiplication-facts-pack-low-ink.pdf",
+     "type": "pdf",
+     "bytes": 932484,
+     "pages": 22,
+     "paper": "Letter"
+    },
+    {
+     "name": "us-elementary-math-practice-collection-the-teacher-vault.zip:03 Screen-Free Multiplication Facts Pack/screen-free-multiplication-facts-pack.pdf",
+     "type": "pdf",
+     "bytes": 920494,
+     "pages": 22,
+     "paper": "Letter"
+    }
+   ]
+  }
+ }
+}

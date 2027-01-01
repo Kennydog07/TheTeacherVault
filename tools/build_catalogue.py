@@ -445,12 +445,13 @@ def head(title, desc, url, image, region, extra="", og_type="website", alt_url=N
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap">
 <link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="%(brand)s: new resources" href="%(feed)s">
 %(extra)s
 <script src="/region.js"></script>
 <script defer src="/analytics.js"></script>
 </head>
 """) % dict(lang=r["lang"], title=E(title), desc=E(desc), canon=E(SITE + url), alts=alts, og_type=og_type,
-             image=E(SITE + image), locale=r["lang"].replace("-", "_"), extra=extra)
+             image=E(SITE + image), locale=r["lang"].replace("-", "_"), extra=extra, brand=E(r["brand"]), feed="/feed.xml" if region == "uk" else "/us/feed.xml")
 
 
 def shell_open(page_id):

@@ -9,8 +9,15 @@ Product JSON-LD, the us/store.js Buy buttons and sitemap.xml are all built from 
 | data/products-uk.json | Every UK product (GBP) |
 | data/products-us.json | Every US product (USD) |
 | data/categories.json | Shop categories, with a UK and a US label |
-| tools/build_catalogue.py | Builds everything from the files above. Python 3, no packages, no network |
-| scripts/validate-catalogue.py | Checks the catalogue, artwork and live Gumroad links and prices |
+| tools/publish.py | **The one command to run.** Runs every step below in order and stops on the first failure |
+| tools/build_catalogue.py | Builds pages, shop, filters, homepage sections, landing pages, sitemap and JSON-LD. No packages, no network |
+| tools/scan_files.py | Records each product's real files (pages, paper size, audio, low-ink) in data/product-files.json |
+| tools/publication.py | Gives every product a permanent uid and keeps its publication record in data/publication.json |
+| tools/feeds.py | RSS/JSON feeds and ready-to-post Pinterest files (data/pinterest/). Posts nothing |
+| scripts/validate-catalogue.py | BLOCKING pre-publish validator (also run by Netlify on every deploy) |
+| tools/qa.py + QA.md | Educational QA checklist and report (qa/qa-report.md) |
+| data/publication.json | Central publication record: uid, date added, site, Gumroad, TES and Pinterest status |
+| data/product-files.json | Manifest of the real product files (made by tools/scan_files.py) |
 | data/README.md | Every field in a catalogue entry, explained |
 
 Never edit these by hand, because the build script overwrites them: shop.html, us/shop.html,
@@ -39,14 +46,25 @@ catalogue:NAME:start and catalogue:NAME:end HTML comment markers.
    - "added": today's date (YYYY-MM-DD). Newest entries come first in the shop and on the homepage.
    - US entries also need "storeKey" (use the id).
    - Only claim what the product really has (low-ink version, page count, standards). For AI-made
-     artwork say "watercolour-style illustrations created with AI image tools, then edited, labelled
-     and reviewed". Never write "hand-painted".
-4. Build: python3 tools/build_catalogue.py
-   (writes the product page, both shop pages and indexes, homepage sections, us/store.js, sitemap.xml)
-5. Bake the header and footer into the new page for crawlers: python3 tools/prerender_static.py
-6. Check: python3 scripts/validate-catalogue.py  -- fix every ERROR. Warnings about missing previews on
-   older products can be ignored.
-7. Commit, open a PR, merge. Netlify deploys main automatically.
+     artwork say "watercolour-style illustrations created with AI image tools, then edited and
+     labelled". Never write "hand-painted", and never say a person reviewed or checked it.
+4. Put the customer files where tools/scan_files.py looks for them (default
+   /workspace/marketplace-distribution/ID/files/ or /workspace/teachervault-daily/products/ID/customer-download/).
+5. Publish everything with ONE command:
+
+       python3 tools/publish.py
+
+   It scans the real files, adds the permanent uid and publication record, builds the product page, shop,
+   filters, New releases, related products, topic landing pages, sitemap, JSON-LD, RSS/JSON feeds and the
+   Pinterest pin files, bakes the header/footer, runs the blocking validator and writes the QA report.
+   If it prints PUBLISH STOPPED, fix the ERROR it shows and run it again.
+   To show the new product on a topic landing page, add its id to the right group in data/landing-pages.json
+   before running it.
+6. Read qa/qa-report.md for the new product. "needs human review" items are for a person to check; the
+   report never means anyone has reviewed it.
+7. Commit, open a PR, merge. Netlify runs the validator again and only deploys if it passes.
+8. Post the pin by hand from data/pinterest/pin-briefs-uk.md (or -us.md) and pins-uk.csv, then set
+   platforms.pinterest.status to "posted" (with the date) in data/publication.json.
 
 You no longer need to hand-write a product page, add a card to a key-stage/grade listing page,
 add a What's New ticker entry (the ticker has been removed), edit us/store.js or edit sitemap.xml.
@@ -126,3 +144,67 @@ The build (`tools/build_catalogue.py`) writes these pages, the two hub pages (`/
   - A buy click is not a sale.
 - **Summary**: `GET /api/event-summary?days=30` with `Authorization: Bearer <TV_STATS_TOKEN>`. The token is a secret Netlify environment variable. The endpoint returns 404 without the token.
 - Cloudflare Web Analytics is **not** used. If you ever add another analytics tool, update `privacy.html` first.
+
+
+## Publication records and permanent IDs
+
+data/publication.json has one record per product per region, keyed "uk:ID" or "us:ID":
+
+- **uid**: the permanent unique ID, for example TV-UK-0038 or TV-US-0012. It is given once, when the product
+  first appears, and never changes or gets reused. If a product is removed from the catalogue, the
+  record keeps its uid and gets a "removed" date.
+- **added** and **status**: copied from the catalogue.
+- **platforms.site**: the product page URL and its status.
+- **platforms.gumroad**: the buy link and whether it's live.
+- **platforms.tes**: the TES resource ID, URL, status and date. These come from
+  marketplace-distribution/status.json and tes-published.log. US products show "not-applicable", because
+  TES listings are UK only.
+- **platforms.pinterest**: one of
+  - not-prepared
+  - brief-ready (a brief and CSV row exist, nothing posted)
+  - pin-image-prepared (a designed pin image exists in teachervault-daily/pinterest)
+  - posted (set this by hand after posting)
+
+Run python3 tools/publication.py, or tools/publish.py, to add records and refresh the statuses. When the
+outside sources can't be found, the last known values are kept.
+
+## Pre-publish validator (blocking)
+
+python3 scripts/validate-catalogue.py --strict is run by tools/publish.py and by Netlify on every deploy
+(netlify.toml). Any ERROR stops the deploy, and the live site stays as it was.
+
+Errors:
+- duplicate ids, URLs or titles;
+- a UK product not in GBP or a US product not in USD;
+- a product page that doesn't show the catalogue price;
+- a UK template page without the ex-VAT note and the correct VAT-inclusive figure;
+- a US page showing £ or VAT;
+- missing cover, preview, thumbnail or sample files;
+- template products with no previews;
+- live products without a Gumroad link, or with a link that returns 404/410;
+- broken internal links anywhere on the site;
+- products without a publication record;
+- claims that contradict the real files in data/product-files.json: "audio" without audio files, a page
+  count that matches none of the PDFs, low-ink claimed but missing, or A4/Letter contradicting the PDFs.
+
+Warnings only: a catalogue price that differs from the live Gumroad price, network problems, and
+out-of-date generated files.
+
+Add --offline to skip the Gumroad checks, for example on a machine without internet access. Setting
+TV_VALIDATE_OFFLINE=1 does the same.
+
+Products whose files aren't in data/product-files.json can only be checked for audio claims; the other
+claims about them are "not checkable". To make them checkable, put their files in the scan folders and
+re-run tools/scan_files.py.
+
+## Feeds and Pinterest files
+
+tools/feeds.py writes:
+- /feed.xml, /feed.json, /us/feed.xml and /us/feed.json: the 40 newest live products;
+- data/pinterest/pins-uk.csv and pins-us.csv: Pinterest bulk-upload format;
+- data/pinterest/pin-briefs-uk.md and pin-briefs-us.md: title, description, alt text, link, image,
+  suggested board and keywords;
+- JPEG pin images in images/pins/.
+
+The wording comes only from the catalogue entry. Nothing is posted automatically. The suggested board names
+are placeholders, so change them to match the real boards before a bulk upload.
